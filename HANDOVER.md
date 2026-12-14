@@ -13,8 +13,10 @@ with the files*, not feature wishlists.
   Its source data has 22 zero-elevation trackpoints near Trondheim (GPS
   dropout); they were interpolated during import.
 - `oslo_eidsvoll.html` — a **single self-contained** Leaflet map viewer for the
-  Oslo→Eidsvoll track. All code, data, and styles are inline. This is where most
-  work happens.
+  Oslo→Eidsvoll track. All code, data, and styles are inline.
+- `oslo_trondheim.html` — full-route map viewer (Oslo→Trondheim, 643 km, 552
+  POIs). Same architecture as `oslo_eidsvoll.html` but with basemap toggle,
+  numbered buttons (1-6), and centered scale bar.
 - `oslo_eidsvoll.zip` — the gpx zipped (Outdooractive imports `.zip` of `.gpx`).
 - Git repo with short imperative commit messages (e.g. "Add POI to Oslo Eidsvoll
   map"). Match that style.
