@@ -539,7 +539,7 @@ function addOfflineControl(map) {
 }
 
 function addBasemapControl(map) {
-  const ctrl = L.control({ position: "topright" });
+  const ctrl = L.control({ position: "topleft" });
   ctrl.onAdd = function () {
     const div = L.DomUtil.create("div", "leaflet-bar locate-control");
     div.style.padding = "4px";
