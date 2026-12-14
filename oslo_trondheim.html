@@ -551,24 +551,11 @@ function addBasemapControl(map) {
   ctrl.onAdd = function () {
     const div = L.DomUtil.create("div", "leaflet-bar locate-control");
     div.style.padding = "4px";
-    const a = L.DomUtil.create("a", "", div);
-    a.href = "#";
-    a.title = "Switch basemap";
-    a.setAttribute("role", "button");
-    a.innerHTML =
-      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
-      'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
-      '<rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>' +
-      '<circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>';
-    let idx = BASEMAPS.findIndex(function (b) { return b.id === (map._currentBasemapId || DEFAULT_BASEMAP); });
-    if (idx < 0) idx = 0;
-    L.DomEvent.on(a, "click", function (e) {
-      L.DomEvent.stop(e);
-      idx = (idx + 1) % BASEMAPS.length;
-      const bm = BASEMAPS[idx];
+    div.style.display = "flex";
+    div.style.flexDirection = "column";
+    div.style.gap = "2px";
+    const switchTo = function (bm) {
       map._currentBasemapId = bm.id;
-      a.title = "Basemap: " + bm.name + " (click to switch)";
-      // Remove old tile layer, add new one
       if (map._tileLayer) map.removeLayer(map._tileLayer);
       map._tileLayer = new CachedTileLayer(bm.url, {
         attribution: bm.attribution,
@@ -577,10 +564,41 @@ function addBasemapControl(map) {
         storeId: bm.id,
         grayscale: bm.grayscale
       }).addTo(map);
-      // Send to back so track/POIs stay on top
       map._tileLayer.bringToBack();
+      // Update button styles to show active state
+      const buttons = div.querySelectorAll("a");
+      buttons.forEach(function (btn, i) {
+        if (BASEMAPS[i].id === bm.id) {
+          btn.style.background = "#e94560";
+          btn.style.color = "#fff";
+        } else {
+          btn.style.background = "";
+          btn.style.color = "";
+        }
+      });
+    };
+    BASEMAPS.forEach(function (bm, i) {
+      const a = L.DomUtil.create("a", "", div);
+      a.href = "#";
+      a.title = bm.name;
+      a.setAttribute("role", "button");
+      a.textContent = String(i + 1);
+      a.style.width = "22px";
+      a.style.height = "22px";
+      a.style.lineHeight = "22px";
+      a.style.textAlign = "center";
+      a.style.fontWeight = "bold";
+      a.style.fontSize = "13px";
+      a.style.cursor = "pointer";
+      if (bm.id === (map._currentBasemapId || DEFAULT_BASEMAP)) {
+        a.style.background = "#e94560";
+        a.style.color = "#fff";
+      }
+      L.DomEvent.on(a, "click", function (e) {
+        L.DomEvent.stop(e);
+        switchTo(bm);
+      });
     });
-    a.title = "Basemap: " + BASEMAPS[idx].name + " (click to switch)";
     return div;
   };
   ctrl.addTo(map);
