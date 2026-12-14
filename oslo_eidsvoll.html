@@ -473,6 +473,24 @@ function addOfflineControl(map) {
   ctrl.addTo(map);
 }
 
+function addZoomLabel(map) {
+  const ctrl = L.control({ position: "bottomright" });
+  ctrl.onAdd = function () {
+    const div = L.DomUtil.create("div", "leaflet-bar");
+    div.style.padding = "2px 8px";
+    div.style.background = "rgba(255,255,255,0.8)";
+    div.style.font = "12px sans-serif";
+    const update = function () {
+      div.textContent = "z" + map.getZoom();
+    };
+    map.on("zoomend", update);
+    update();
+    div._update = update;
+    return div;
+  };
+  ctrl.addTo(map);
+}
+
 function initMap() {
   const map = L.map("map", { zoomControl: true });
   new CachedTileLayer(TILE_URL, {
@@ -481,6 +499,9 @@ function initMap() {
 
   // Scale ruler in the bottom-left corner (metric, updates with zoom).
   L.control.scale({ position: "bottomleft", imperial: false, maxWidth: 160 }).addTo(map);
+
+  // Zoom level readout in the bottom-right corner.
+  addZoomLabel(map);
 
   drawTrack(map, trackPoints);
 
