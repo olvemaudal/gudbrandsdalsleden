@@ -252,11 +252,41 @@ function makeDotIcon(color) {
 }
 
 function drawTrack(map, points) {
-  for (let i = 0; i < points.length - 1; i++) {
-    L.polyline([[points[i][0], points[i][1]],
-                [points[i + 1][0], points[i + 1][1]]],
-               { color: "#2563eb", weight: 3, opacity: 0.9 }).addTo(map);
-  }
+  // Draw a "corridor": two thin lines offset perpendicular to the track
+  // (~CORRIDOR_OFFSET_M each side, so ~2*offset apart). At low zoom they
+  // visually merge into a single line; zoomed in you see the map detail
+  // between them.
+  const CORRIDOR_OFFSET_M = 10;
+  const M_PER_DEG_LAT = 111320;
+  const offsetLine = function (side) {
+    const out = [];
+    for (let i = 0; i < points.length; i++) {
+      // Local direction: use previous/next non-duplicate points.
+      let a = points[Math.max(0, i - 1)];
+      let b = points[Math.min(points.length - 1, i + 1)];
+      if (a[0] === b[0] && a[1] === b[1]) {
+        // Duplicate neighbors: find any distinct point nearby.
+        for (let j = i + 1; j < points.length; j++) {
+          if (points[j][0] !== points[i][0] || points[j][1] !== points[i][1]) { b = points[j]; break; }
+        }
+        for (let j = i - 1; j >= 0; j--) {
+          if (points[j][0] !== points[i][0] || points[j][1] !== points[i][1]) { a = points[j]; break; }
+        }
+      }
+      const dy = b[0] - a[0], dx = b[1] - a[1];
+      const len = Math.sqrt(dx * dx + dy * dy);
+      if (len === 0) { out.push([points[i][0], points[i][1]]); continue; }
+      // Perpendicular in meters, then convert back to degrees.
+      const cosLat = Math.cos(points[i][0] / 180 * Math.PI) || 1e-9;
+      const px = (-dy / len) * side * CORRIDOR_OFFSET_M / (M_PER_DEG_LAT * cosLat);
+      const py = (dx / len) * side * CORRIDOR_OFFSET_M / M_PER_DEG_LAT;
+      out.push([points[i][0] + py, points[i][1] + px]);
+    }
+    return out;
+  };
+  const style = { color: "#2563eb", weight: 1.5, opacity: 0.85 };
+  L.polyline(offsetLine(1), style).addTo(map);
+  L.polyline(offsetLine(-1), style).addTo(map);
 }
 
 function findNearest(points, ll) {
