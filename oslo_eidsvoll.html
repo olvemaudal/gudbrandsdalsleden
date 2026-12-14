@@ -17,6 +17,18 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
    rasterizes a filtered pane at its initial size and scales it on resize. */
 .leaflet-tile { filter: grayscale(1); }
 
+/* POI name labels (shown at zoom >= 15) */
+.leaflet-tooltip.poi-label {
+  background: rgba(22, 33, 62, 0.85);
+  border: none;
+  border-radius: 3px;
+  color: #e0e0e0;
+  font-size: 11px;
+  padding: 1px 5px;
+  box-shadow: none;
+}
+.leaflet-tooltip.poi-label::before { display: none; }
+
 .info-panel {
   position: absolute;
   top: 10px;
@@ -183,6 +195,8 @@ function clearPosition() {
   if (posCircle) { posCircle.remove(); posCircle = null; }
 }
 
+const POI_LABEL_MIN_ZOOM = 15;
+
 function showPoiInfo(poi) {
   let html = '<div class="info-line"><span class="cell"><i>POI</i>' + escapeHtml(poi.name) + '</span></div>';
   if (poi.type) html += '<div class="info-line"><span class="cell"><i>Type</i>' + escapeHtml(poi.type) + '</span></div>';
@@ -193,13 +207,28 @@ function showPoiInfo(poi) {
 }
 
 function addPois(map) {
+  const markers = [];
   _pois.forEach(function (poi) {
     // bubblingMouseEvents:false keeps the dot click from also triggering the map click.
-    L.circleMarker([poi.lat, poi.lon], {
+    const m = L.circleMarker([poi.lat, poi.lon], {
       radius: 4, color: "#fff", weight: 1, fillColor: "#e11d48", fillOpacity: 0.95,
       bubblingMouseEvents: false
     }).addTo(map).on("click", function () { clearPosition(); showPoiInfo(poi); });
+    // Name label, shown only at zoom >= POI_LABEL_MIN_ZOOM (toggled below).
+    m.bindTooltip(escapeHtml(poi.name), {
+      permanent: true, direction: "right", offset: [6, 0],
+      className: "poi-label", opacity: 1
+    });
+    markers.push(m);
   });
+  const updateLabels = function () {
+    const show = map.getZoom() >= POI_LABEL_MIN_ZOOM;
+    markers.forEach(function (m) {
+      if (show) m.openTooltip(); else m.closeTooltip();
+    });
+  };
+  map.on("zoomend", updateLabels);
+  updateLabels();
 }
 
 // ---- "Locate me" button: shows a thin red circle at your current position ----
