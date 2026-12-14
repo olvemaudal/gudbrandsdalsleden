@@ -13,9 +13,8 @@
 html, body { height: 100%; width: 100%; overflow: hidden; }
 body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #1a1a2e; color: #e0e0e0; }
 #map { position: fixed; top: 0; right: 0; bottom: 0; left: 0; }
-/* Apply the grayscale to individual tiles, not the whole pane: Firefox
-   rasterizes a filtered pane at its initial size and scales it on resize. */
-.leaflet-tile { filter: grayscale(1); }
+/* Grayscale is now applied per-tile in JS (see CachedTileLayer) so that
+   different basemaps can have different color treatments. */
 
 /* POI name labels (shown at zoom >= 15) */
 .leaflet-tooltip.poi-label {
@@ -334,29 +333,60 @@ function findNearest(points, ll) {
   return bd < 1000000 ? bi : -1;
 }
 
-// ---- Offline tile cache (IndexedDB): stores viewed tiles + a 5 km buffer ----
+// ---- Basemap definitions ----
+// Each basemap: id, name, url template, attribution, maxZoom, grayscale flag.
+const BASEMAPS = [
+  { id: "gray",     name: "Gray (default)",
+    url: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+    attribution: "&copy; <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a>",
+    maxZoom: 19, grayscale: true },
+  { id: "color",    name: "Color",
+    url: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+    attribution: "&copy; <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a>",
+    maxZoom: 19, grayscale: false },
+  { id: "satellite", name: "Satellite",
+    url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    attribution: "&copy; Esri, Maxar, Earthstar Geographics",
+    maxZoom: 19, grayscale: false },
+  { id: "terrain",  name: "Terrain",
+    url: "https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",
+    attribution: "&copy; <a href='https://openstreetmap.org/copyright'>OpenStreetMap</a>, <a href='https://opentopomap.org'>OpenTopoMap</a> (CC-BY-SA)",
+    maxZoom: 17, grayscale: false }
+];
+const DEFAULT_BASEMAP = "gray";
+
+// ---- Offline tile cache (IndexedDB): per-basemap object stores ----
 const OFFLINE_MIN_Z = 10, OFFLINE_MAX_Z = 16;
 const TILE_URL = "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png";
 
 function openTileDB() {
   return new Promise(function (resolve, reject) {
-    const req = indexedDB.open("tileCache-oslo-eidsvoll", 1);
-    req.onupgradeneeded = function () { req.result.createObjectStore("tiles"); };
+    const req = indexedDB.open("tileCache-gudbrandsdalsleden", 2);
+    req.onupgradeneeded = function (e) {
+      const db = req.result;
+      // v1 had a single "tiles" store; v2 has one store per basemap id.
+      if (e.oldVersion < 2) {
+        if (!db.objectStoreNames.contains("tiles")) db.createObjectStore("tiles");
+        BASEMAPS.forEach(function (bm) {
+          if (!db.objectStoreNames.contains(bm.id)) db.createObjectStore(bm.id);
+        });
+      }
+    };
     req.onsuccess = function () { resolve(req.result); };
     req.onerror = function () { reject(req.error); };
   });
 }
-function idbGet(db, key) {
+function idbGet(db, store, key) {
   return new Promise(function (resolve, reject) {
-    const r = db.transaction("tiles", "readonly").objectStore("tiles").get(key);
+    const r = db.transaction(store, "readonly").objectStore(store).get(key);
     r.onsuccess = function () { resolve(r.result); };
     r.onerror = function () { reject(r.error); };
   });
 }
-function idbPut(db, key, val) {
+function idbPut(db, store, key, val) {
   return new Promise(function (resolve, reject) {
-    const tx = db.transaction("tiles", "readwrite");
-    tx.objectStore("tiles").put(val, key);
+    const tx = db.transaction(store, "readwrite");
+    tx.objectStore(store).put(val, key);
     tx.oncomplete = function () { resolve(); };
     tx.onerror = function () { reject(tx.error); };
   });
@@ -392,11 +422,14 @@ function tilesAlongTrack(minZ, maxZ) {
 }
 
 // Tile layer that serves tiles from IndexedDB and caches every tile it fetches.
+// storeId: which basemap's object store to use. grayscale: apply CSS filter.
 const CachedTileLayer = L.TileLayer.extend({
+  options: { storeId: "gray", grayscale: true },
   createTile: function (coords, done) {
     const img = document.createElement("img");
     img.alt = "";
     img.setAttribute("role", "presentation");
+    if (this.options.grayscale) img.style.filter = "grayscale(1)";
     const url = this.getTileUrl(coords);
     const key = coords.z + "/" + coords.x + "/" + coords.y;
     function show(src, revoke) {
@@ -408,12 +441,12 @@ const CachedTileLayer = L.TileLayer.extend({
       try {
         const db = dbPromise ? await dbPromise : null;
         if (db) {
-          const cached = await idbGet(db, key);
+          const cached = await idbGet(db, this.options.storeId, key);
           if (cached) { show(URL.createObjectURL(cached), true); return; }
           const resp = await fetch(url, { mode: "cors" });
           if (resp.ok) {
             const blob = await resp.blob();
-            idbPut(db, key, blob).catch(function () {});
+            idbPut(db, this.options.storeId, key, blob).catch(function () {});
             show(URL.createObjectURL(blob), true);
             return;
           }
@@ -426,10 +459,11 @@ const CachedTileLayer = L.TileLayer.extend({
 });
 
 // Fetch the given tiles (throttled, low concurrency) into the cache.
-function downloadTiles(tiles, onProgress) {
+function downloadTiles(tiles, basemapId, onProgress) {
   return (async function () {
     const db = dbPromise ? await dbPromise : null;
     if (!db) throw new Error("Tile cache unavailable");
+    const bm = BASEMAPS.find(function (b) { return b.id === basemapId; }) || BASEMAPS[0];
     const subs = ["a", "b", "c"];
     let done = 0, stored = 0, qi = 0;
     async function worker() {
@@ -437,12 +471,13 @@ function downloadTiles(tiles, onProgress) {
         const t = tiles[qi++];
         const key = t.z + "/" + t.x + "/" + t.y;
         try {
-          if (await idbGet(db, key)) { stored++; }
+          if (await idbGet(db, basemapId, key)) { stored++; }
           else {
-            const url = "https://" + subs[(t.x + t.y) % 3] +
-              ".tile.openstreetmap.org/" + t.z + "/" + t.x + "/" + t.y + ".png";
+            const url = bm.url
+              .replace("{s}", subs[(t.x + t.y) % 3])
+              .replace("{z}", t.z).replace("{x}", t.x).replace("{y}", t.y);
             const resp = await fetch(url, { mode: "cors" });
-            if (resp.ok) { await idbPut(db, key, await resp.blob()); stored++; }
+            if (resp.ok) { await idbPut(db, basemapId, key, await resp.blob()); stored++; }
           }
         } catch (e) { /* skip failed tile */ }
         done++;
@@ -483,11 +518,12 @@ function addOfflineControl(map) {
       const mb = Math.round(tiles.length * 20 / 1024);
       if (!window.confirm(
         "Cache the whole trail offline: " + tiles.length + " tiles (\u2248" + mb +
-        " MB), zoom " + OFFLINE_MIN_Z + "\u2013" + OFFLINE_MAX_Z + ".\n" +
+        " MB), zoom " + OFFLINE_MIN_Z + "\u2013" + OFFLINE_MAX_Z + " (" + currentBm + ").\n" +
         "This may take a few minutes. Continue?"
       )) return;
       L.DomUtil.addClass(div, "locating");
-      downloadTiles(tiles, function (d, total) {
+      const currentBm = map._currentBasemapId || DEFAULT_BASEMAP;
+      downloadTiles(tiles, currentBm, function (d, total) {
         offlineStatus("caching " + d + " / " + total + " tiles\u2026");
       }).then(function (res) {
         L.DomUtil.removeClass(div, "locating");
@@ -497,6 +533,46 @@ function addOfflineControl(map) {
         offlineStatus(err.message);
       });
     });
+    return div;
+  };
+  ctrl.addTo(map);
+}
+
+function addBasemapControl(map) {
+  const ctrl = L.control({ position: "topright" });
+  ctrl.onAdd = function () {
+    const div = L.DomUtil.create("div", "leaflet-bar locate-control");
+    div.style.padding = "4px";
+    const a = L.DomUtil.create("a", "", div);
+    a.href = "#";
+    a.title = "Switch basemap";
+    a.setAttribute("role", "button");
+    a.innerHTML =
+      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+      'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+      '<rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>' +
+      '<circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>';
+    let idx = BASEMAPS.findIndex(function (b) { return b.id === (map._currentBasemapId || DEFAULT_BASEMAP); });
+    if (idx < 0) idx = 0;
+    L.DomEvent.on(a, "click", function (e) {
+      L.DomEvent.stop(e);
+      idx = (idx + 1) % BASEMAPS.length;
+      const bm = BASEMAPS[idx];
+      map._currentBasemapId = bm.id;
+      a.title = "Basemap: " + bm.name + " (click to switch)";
+      // Remove old tile layer, add new one
+      if (map._tileLayer) map.removeLayer(map._tileLayer);
+      map._tileLayer = new CachedTileLayer(bm.url, {
+        attribution: bm.attribution,
+        maxZoom: bm.maxZoom,
+        crossOrigin: true,
+        storeId: bm.id,
+        grayscale: bm.grayscale
+      }).addTo(map);
+      // Send to back so track/POIs stay on top
+      map._tileLayer.bringToBack();
+    });
+    a.title = "Basemap: " + BASEMAPS[idx].name + " (click to switch)";
     return div;
   };
   ctrl.addTo(map);
@@ -522,8 +598,14 @@ function addZoomLabel(map) {
 
 function initMap() {
   const map = L.map("map", { zoomControl: true });
-  new CachedTileLayer(TILE_URL, {
-    attribution: "\u00a9 OSM", maxZoom: 19, crossOrigin: true
+  const defaultBm = BASEMAPS.find(function (b) { return b.id === DEFAULT_BASEMAP; }) || BASEMAPS[0];
+  map._currentBasemapId = defaultBm.id;
+  map._tileLayer = new CachedTileLayer(defaultBm.url, {
+    attribution: defaultBm.attribution,
+    maxZoom: defaultBm.maxZoom,
+    crossOrigin: true,
+    storeId: defaultBm.id,
+    grayscale: defaultBm.grayscale
   }).addTo(map);
 
   // Scale ruler in the bottom-left corner (metric, updates with zoom).
@@ -537,6 +619,7 @@ function initMap() {
   addPois(map);
   addLocateControl(map);
   addOfflineControl(map);
+  addBasemapControl(map);
 
   const start = trackPoints[0];
   const end = trackPoints[trackPoints.length - 1];
