@@ -268,7 +268,7 @@ function addAnchorControl(map, onSet) {
     const div = L.DomUtil.create("div", "leaflet-bar locate-control");
     const a = L.DomUtil.create("a", "", div);
     a.href = "#";
-    a.title = "Set anchor at current position";
+    a.title = "Place/move/remove anchor at current position";
     a.setAttribute("role", "button");
     a.textContent = "\u2693";
     a.style.fontSize = "16px";
@@ -691,8 +691,9 @@ function initMap() {
   map.on("moveend", updateCenterDot);
   map.on("click", function () { clearPosition(); });
 
-  // Anchor (purple dot, Lillehammer by default); the left button moves it to
-  // the current center-dot position.
+  // Anchor (purple dot); none at start. The left button places it at the
+  // current center-dot position, moves it on later presses, and removes it when
+  // the center dot is on top of the anchor.
   let anchorDot = null, anchorIdx = null;
   function setAnchor(idx) {
     if (idx == null || idx < 0) return;
@@ -703,8 +704,15 @@ function initMap() {
       .bindTooltip("Anchor", { direction: "top", offset: [0, -10] }).addTo(map);
     renderCenterInfo(centerIdx, anchorIdx);
   }
-  setAnchor(findNearest(trackPoints, { lat: 61.1153, lng: 10.4660 })); // Lillehammer
-  addAnchorControl(map, function () { setAnchor(centerIdx); });
+  function removeAnchor() {
+    anchorIdx = null;
+    if (anchorDot) { anchorDot.remove(); anchorDot = null; }
+    renderCenterInfo(centerIdx, anchorIdx);
+  }
+  addAnchorControl(map, function () {
+    if (centerIdx != null && centerIdx === anchorIdx) removeAnchor();
+    else setAnchor(centerIdx);
+  });
   updateCenterDot();
 
   return map;
