@@ -155,10 +155,19 @@ function cell(label, value) {
   return '<span class="cell"><i>' + label + '</i>' + value + '</span>';
 }
 
-function renderCenterInfo(idx) {
-  const line1 = cell("Start", formatDist(stats.cumDist[idx])) +
-                cell("End", formatDist(stats.totalDist - stats.cumDist[idx]));
-  infoPanel.innerHTML = '<div class="info-line">' + line1 + '</div>';
+function renderCenterInfo(idx, anchorIdx) {
+  let html = "";
+  if (idx != null && idx >= 0) {
+    html += '<div class="info-line">' +
+      cell("Start", formatDist(stats.cumDist[idx])) +
+      cell("End", formatDist(stats.totalDist - stats.cumDist[idx])) + '</div>';
+  }
+  if (anchorIdx != null && anchorIdx >= 0) {
+    html += '<div class="info-line">' +
+      cell("Anchor Start", formatDist(stats.cumDist[anchorIdx])) +
+      cell("Anchor End", formatDist(stats.totalDist - stats.cumDist[anchorIdx])) + '</div>';
+  }
+  infoPanel.innerHTML = html;
   infoPanel.classList.add("visible");
 }
 
@@ -251,6 +260,27 @@ function addLocateControl(map) {
       escapeHtml(e.message || "unavailable") + '</span></div>';
     infoPanel.classList.add("visible");
   });
+}
+
+// Left-side anchor button: places/moves the anchor at the current center-dot position.
+function addAnchorControl(map, onSet) {
+  const ctrl = L.control({ position: "topleft" });
+  ctrl.onAdd = function () {
+    const div = L.DomUtil.create("div", "leaflet-bar locate-control");
+    const a = L.DomUtil.create("a", "", div);
+    a.href = "#";
+    a.title = "Set anchor at current position";
+    a.setAttribute("role", "button");
+    a.textContent = "\u2693";
+    a.style.fontSize = "16px";
+    a.style.textAlign = "center";
+    L.DomEvent.on(a, "click", function (e) {
+      L.DomEvent.stop(e);
+      onSet();
+    });
+    return div;
+  };
+  ctrl.addTo(map);
 }
 
 function makeDotIcon(color) {
@@ -650,17 +680,32 @@ function initMap() {
   map.fitBounds([[start[0], start[1]], [end[0], end[1]]], { padding: [30, 30] });
 
   // Cyan dot on the path point closest to the map center; updated on pan/zoom.
-  let centerDot = null;
+  let centerDot = null, centerIdx = null;
   function updateCenterDot() {
-    const idx = findNearest(trackPoints, map.getCenter());
-    if (idx < 0) return;
-    const p = trackPoints[idx];
+    centerIdx = findNearest(trackPoints, map.getCenter());
+    if (centerIdx < 0) return;
+    const p = trackPoints[centerIdx];
     if (centerDot) centerDot.setLatLng([p[0], p[1]]);
     else centerDot = L.marker([p[0], p[1]], { icon: makeDotIcon("#22d3ee") }).addTo(map);
-    renderCenterInfo(idx);
+    renderCenterInfo(centerIdx, anchorIdx);
   }
   map.on("moveend", updateCenterDot);
   map.on("click", function () { clearPosition(); });
+
+  // Anchor (purple dot, Lillehammer by default); the left button moves it to
+  // the current center-dot position.
+  let anchorDot = null, anchorIdx = null;
+  function setAnchor(idx) {
+    if (idx == null || idx < 0) return;
+    anchorIdx = idx;
+    const p = trackPoints[idx];
+    if (anchorDot) anchorDot.setLatLng([p[0], p[1]]);
+    else anchorDot = L.marker([p[0], p[1]], { icon: makeDotIcon("#a855f7") })
+      .bindTooltip("Anchor", { direction: "top", offset: [0, -10] }).addTo(map);
+    renderCenterInfo(centerIdx, anchorIdx);
+  }
+  setAnchor(findNearest(trackPoints, { lat: 61.1153, lng: 10.4660 })); // Lillehammer
+  addAnchorControl(map, function () { setAnchor(centerIdx); });
   updateCenterDot();
 
   return map;
