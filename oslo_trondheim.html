@@ -212,12 +212,18 @@ function addPois(map) {
     markers.push(m);
   });
   let labelsOn = false;
-  markers.forEach(function (m) { m.closeTooltip(); });
-  return function toggleLabels() {
-    labelsOn = !labelsOn;
+  const applyLabels = function () {
     markers.forEach(function (m) {
       if (labelsOn) m.openTooltip(); else m.closeTooltip();
     });
+  };
+  // The map has no view until fitBounds at the end of initMap; permanent
+  // tooltips auto-open when the markers are added, so enforce the initial
+  // OFF state once the map is loaded.
+  map.whenReady(applyLabels);
+  return function toggleLabels() {
+    labelsOn = !labelsOn;
+    applyLabels();
     return labelsOn;
   };
 }
