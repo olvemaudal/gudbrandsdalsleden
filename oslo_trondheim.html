@@ -155,12 +155,16 @@ function cell(label, value) {
   return '<span class="cell"><i>' + label + '</i>' + value + '</span>';
 }
 
+function formatKm(m) {
+  return (m / 1000).toFixed(2) + " km";
+}
+
 function renderCenterInfo(idx, anchorIdx) {
   let html = "";
   if (idx != null && idx >= 0) {
     html += '<div class="info-line">' +
-      cell("Start", formatDist(stats.cumDist[idx])) +
-      cell("End", formatDist(stats.totalDist - stats.cumDist[idx])) + '</div>';
+      cell("Oslo", formatKm(stats.cumDist[idx])) +
+      cell("Nidaros", formatKm(stats.totalDist - stats.cumDist[idx])) + '</div>';
   }
   if (idx != null && idx >= 0 && anchorIdx != null && anchorIdx >= 0) {
     const along = Math.abs(stats.cumDist[idx] - stats.cumDist[anchorIdx]);
@@ -269,9 +273,7 @@ function addLabelToggleControl(map, toggleLabels) {
     a.href = "#";
     a.title = "Show/hide POI labels";
     a.setAttribute("role", "button");
-    a.textContent = "\uD83C\uDF37";
-    a.style.fontSize = "15px";
-    a.style.textAlign = "center";
+    a.innerHTML = '<div style="background:#e11d48;width:10px;height:10px;border-radius:50%;border:2px solid #fff;margin:2px auto"></div>';
     L.DomEvent.on(a, "click", function (e) {
       L.DomEvent.stop(e);
       const on = toggleLabels();
