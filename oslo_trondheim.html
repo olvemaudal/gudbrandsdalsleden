@@ -183,8 +183,6 @@ function clearPosition() {
   if (posCircle) { posCircle.remove(); posCircle = null; }
 }
 
-const POI_LABEL_MIN_ZOOM = 15;
-
 function showPoiInfo(poi) {
   let html = '<div class="info-line"><span class="cell"><i>POI</i>' + escapeHtml(poi.name) + '</span></div>';
   if (poi.type) html += '<div class="info-line"><span class="cell"><i>Type</i>' + escapeHtml(poi.type) + '</span></div>';
@@ -202,21 +200,22 @@ function addPois(map) {
       radius: 4, color: "#fff", weight: 1, fillColor: "#e11d48", fillOpacity: 0.95,
       bubblingMouseEvents: false
     }).addTo(map).on("click", function () { clearPosition(); showPoiInfo(poi); });
-    // Name label, shown only at zoom >= POI_LABEL_MIN_ZOOM (toggled below).
+    // Name label, hidden by default; toggled by the label button.
     m.bindTooltip(escapeHtml(poi.name), {
       permanent: true, direction: "right", offset: [6, 0],
       className: "poi-label", opacity: 1
     });
     markers.push(m);
   });
-  const updateLabels = function () {
-    const show = map.getZoom() >= POI_LABEL_MIN_ZOOM;
+  let labelsOn = false;
+  markers.forEach(function (m) { m.closeTooltip(); });
+  return function toggleLabels() {
+    labelsOn = !labelsOn;
     markers.forEach(function (m) {
-      if (show) m.openTooltip(); else m.closeTooltip();
+      if (labelsOn) m.openTooltip(); else m.closeTooltip();
     });
+    return labelsOn;
   };
-  map.on("zoomend", updateLabels);
-  updateLabels();
 }
 
 // ---- "Locate me" button: shows a thin red circle at your current position ----
@@ -259,6 +258,29 @@ function addLocateControl(map) {
       escapeHtml(e.message || "unavailable") + '</span></div>';
     infoPanel.classList.add("visible");
   });
+}
+
+// Left-side label toggle button: shows/hides the POI name labels.
+function addLabelToggleControl(map, toggleLabels) {
+  const ctrl = L.control({ position: "topleft" });
+  ctrl.onAdd = function () {
+    const div = L.DomUtil.create("div", "leaflet-bar locate-control");
+    const a = L.DomUtil.create("a", "", div);
+    a.href = "#";
+    a.title = "Show/hide POI labels";
+    a.setAttribute("role", "button");
+    a.textContent = "\uD83C\uDF37";
+    a.style.fontSize = "15px";
+    a.style.textAlign = "center";
+    L.DomEvent.on(a, "click", function (e) {
+      L.DomEvent.stop(e);
+      const on = toggleLabels();
+      a.style.background = on ? "#e94560" : "";
+      a.style.color = on ? "#fff" : "";
+    });
+    return div;
+  };
+  ctrl.addTo(map);
 }
 
 // Left-side anchor button: places/moves the anchor at the current center-dot position.
@@ -663,10 +685,11 @@ function initMap() {
 
   drawTrack(map, trackPoints);
 
-  addPois(map);
+  const toggleLabels = addPois(map);
   addLocateControl(map);
   addOfflineControl(map);
   addBasemapControl(map);
+  addLabelToggleControl(map, toggleLabels);
 
   const start = trackPoints[0];
   const end = trackPoints[trackPoints.length - 1];
