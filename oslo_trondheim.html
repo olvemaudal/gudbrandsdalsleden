@@ -162,10 +162,9 @@ function renderCenterInfo(idx, anchorIdx) {
       cell("Start", formatDist(stats.cumDist[idx])) +
       cell("End", formatDist(stats.totalDist - stats.cumDist[idx])) + '</div>';
   }
-  if (anchorIdx != null && anchorIdx >= 0) {
-    html += '<div class="info-line">' +
-      cell("Anchor Start", formatDist(stats.cumDist[anchorIdx])) +
-      cell("Anchor End", formatDist(stats.totalDist - stats.cumDist[anchorIdx])) + '</div>';
+  if (idx != null && idx >= 0 && anchorIdx != null && anchorIdx >= 0) {
+    const along = Math.abs(stats.cumDist[idx] - stats.cumDist[anchorIdx]);
+    html += '<div class="info-line">' + cell("Anchor", formatDist(along)) + '</div>';
   }
   infoPanel.innerHTML = html;
   infoPanel.classList.add("visible");
