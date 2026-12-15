@@ -156,7 +156,7 @@ function cell(label, value) {
 }
 
 function formatKm(m) {
-  return (m / 1000).toFixed(2) + " km";
+  return (m / 1000).toFixed(0) + " km";
 }
 
 function renderCenterInfo(idx, anchorIdx) {
@@ -273,7 +273,10 @@ function addLabelToggleControl(map, toggleLabels) {
     a.href = "#";
     a.title = "Show/hide POI labels";
     a.setAttribute("role", "button");
-    a.innerHTML = '<div style="background:#e11d48;width:10px;height:10px;border-radius:50%;border:2px solid #fff;margin:2px auto"></div>';
+    a.style.display = "block";
+    a.style.width = "22px";
+    a.style.height = "22px";
+    a.innerHTML = '<div style="background:#e11d48;width:10px;height:10px;border-radius:50%;border:2px solid #fff;margin:4px auto"></div>';
     L.DomEvent.on(a, "click", function (e) {
       L.DomEvent.stop(e);
       const on = toggleLabels();
