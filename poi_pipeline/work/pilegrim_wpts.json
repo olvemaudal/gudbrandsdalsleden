@@ -1,0 +1,4970 @@
+[
+{
+"lat": 59.903316,
+"lon": 10.7626108,
+"name": "Middelalderparken / Mariakirken",
+"desc": "Rester av middelalderens Oslo og flott parkområde",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/middelalderparken-mariakirken"
+},
+{
+"lat": 59.9045527,
+"lon": 10.7529137,
+"name": "Oslo badstuforening",
+"desc": "Badstuer ved fjorden i Oslo sentrum",
+"sym": "Information",
+"type": "Turistinformasjon",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oslo-badstueforening"
+},
+{
+"lat": 59.9237828,
+"lon": 10.7468242,
+"name": "Gamle Aker kirke",
+"desc": "Velkommen til Gamle Aker kirke - den eldste stående bygningen i Oslo og bygget med inspirasjon av St.Hallvardskatedralen. \nPilgrimstemplet ligger i ...",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gamle-aker-kirke"
+},
+{
+"lat": 59.9125884,
+"lon": 10.7469408,
+"name": "Oslo domkirke",
+"desc": "Velkommen til Oslo domkirke!",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oslo-domkirke"
+},
+{
+"lat": 59.9184515,
+"lon": 10.7441699,
+"name": "St. Olavs katolske kirke",
+"desc": "Velkommen til St.Olav katolske kirke, den eldste katolske menigheten i Norge. På Mariaalteret i kirken finnes Olavsrelivien.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/st-olavs-katolske-kirke"
+},
+{
+"lat": 59.9212574,
+"lon": 10.7286776,
+"name": "Rema 1000 Parkveien",
+"desc": "",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rema-1000-parkveien"
+},
+{
+"lat": 59.9108791,
+"lon": 10.7504869,
+"name": "Oslo sentralstasjon",
+"desc": "Fra Oslo sentralstasjon er det ca 1,5 km til starten av Pilegrimsleden, der den første milesteinen står.\nDu finner veien gjennom å gå den nye byleden ...",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oslo-sentralstasjon"
+},
+{
+"lat": 59.9107306,
+"lon": 10.7513961,
+"name": "Visit Oslo - Tourist informasjon",
+"desc": "Oslos vennlige turistinformasjon har masse å tilby både gjester og osloboere!",
+"sym": "Information",
+"type": "Turistinformasjon",
+"link": "https://www.pilegrimsleden.no/interessepunkter/visit-oslo"
+},
+{
+"lat": 59.9059805,
+"lon": 10.7673626,
+"name": "Middelalderbyen Oslo",
+"desc": "Middelalderbyen er det historiske området som utgjorde den første byen Oslo, fra 1000-tallet til år 1624. Her får du informasjon om området og ...",
+"sym": "Museum",
+"type": "Museum",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oslo-ladegard-middelalderbyen-oslo"
+},
+{
+"lat": 59.9113357,
+"lon": 10.7675456,
+"name": "Grønland kirke",
+"desc": "Velkommen til Grønland kirke!\nPilgrimstemplet ligger i den tyverisikre postkassen. Koden til låsen er: 2030. Sørg for å låse ordentlig før du går.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gronland-kirke"
+},
+{
+"lat": 59.9059365,
+"lon": 10.7680888,
+"name": "Milesteinen i Oslo – startpunkt",
+"desc": "I Gamlebyen i Oslo, ved ruinene av St. Halvardskatedralen, står det en milestein med påskriften «643 km til Nidaros». Dette er starten på ...",
+"sym": "Information",
+"type": "Pilegrimssenter",
+"link": "https://www.pilegrimsleden.no/interessepunkter/milesteinen-i-oslo-start-og-mal"
+},
+{
+"lat": 59.9058949,
+"lon": 10.7684984,
+"name": "St. Hallvardskatedralen i Minneparken",
+"desc": "I Minneparken, eller Ruinparken som parken også blir kalt, ligger restene av noen av de viktigste byggene i middelalder-Oslo",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/minneparken"
+},
+{
+"lat": 59.906341,
+"lon": 10.76945,
+"name": "Oslo Bispegård",
+"desc": "Bispegården ligger midt i det historiske området i Gamlebyen i Oslo, omgitt av ruiner fra tiden da dette var byens sentrum og tyngdepunkt.\nBegynner ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oslo-bispegard"
+},
+{
+"lat": 59.8982804,
+"lon": 10.7735547,
+"name": "Topcamp Ekeberg",
+"desc": "Topcamp Ekeberg ønsker pilegrimer hjertelig velkommen til Oslo!",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/topcamp-ekeberg"
+},
+{
+"lat": 59.9062231,
+"lon": 10.7698344,
+"name": "Pilegrimssenter Oslo",
+"desc": "Pilegrimssenter Oslo har sitt kontor i Bispegården. Her finner du den første Milesteinen rett ved St.Hallvards ruiner. \nAdress: St.Halvards plass 3 ...",
+"sym": "Information",
+"type": "Pilegrimssenter",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimssenter-oslo-besoks-og-informasjonssenter-1"
+},
+{
+"lat": 59.9127812,
+"lon": 10.7694801,
+"name": "St. Hallvard kirke",
+"desc": "Katolsk kirke med prisvinnende arkitektur på Enerhaugen i Oslo",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/st-hallvard-kirke"
+},
+{
+"lat": 59.9180758,
+"lon": 10.7724141,
+"name": "Botanisk hage på Tøyen",
+"desc": "Norges eldste botaniske hage",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/botanisk-hage-pa-toyen"
+},
+{
+"lat": 59.9119094,
+"lon": 10.7816135,
+"name": "Kampen kirke",
+"desc": "Midt blant den lave trehusbebyggelsen på Kampen står den høyreiste kirken. \nPilgrimstemplet ligger i den tyverisikre postkassen bak kirken ved ...",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kampen-kirke"
+},
+{
+"lat": 59.906799,
+"lon": 10.7879723,
+"name": "Vålerenga kirke",
+"desc": "Velkommen til Vålerenga kirke!",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/valerenga"
+},
+{
+"lat": 59.9273939,
+"lon": 10.7668296,
+"name": "Bunks at Rode",
+"desc": "Pilegrimshostel på flotte Rodeløkka i Oslo!",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/bunks-at-rode"
+},
+{
+"lat": 59.9132222,
+"lon": 10.7998499,
+"name": "Kiwi Etterstad",
+"desc": "",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kiwi-etterstad"
+},
+{
+"lat": 59.90836,
+"lon": 10.81861,
+"name": "Bryn stasjon",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/bryn-stasjon"
+},
+{
+"lat": 59.941084,
+"lon": 10.788832,
+"name": "Oslo Vandrerhjem Haraldsheim",
+"desc": "Haraldsheim ligger i trygge og pene omgivelser og med praktfull utsikt over byen og fjorden",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oslo-vandrerhjem-haraldsheim"
+},
+{
+"lat": 59.9196506,
+"lon": 10.8166221,
+"name": "Matkroken Ulven",
+"desc": "Butikken \"Matkroken Ulven\"",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/matvarebutikk-ulven"
+},
+{
+"lat": 59.926065,
+"lon": 10.8123985,
+"name": "Kiwi Ulven",
+"desc": "Matvarubutikk Kiwi Ulven",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kiwi-ulven"
+},
+{
+"lat": 59.921947,
+"lon": 10.8198166,
+"name": "Østre Aker kirke",
+"desc": "Velkommen til Østre Aker kirke!\nPilgrimstemplet ligger i den tyverisikre postkassen. Koden til låsen er: 2030. Sørg for å låse ordentlig før du går.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ostre-aker-kirke"
+},
+{
+"lat": 59.9221295,
+"lon": 10.8198166,
+"name": "Østre Aker pilegrimsherberge",
+"desc": "Velkommen til overnatting på Østre Aker pilegrimsherberge!",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ostre-aker-herberge"
+},
+{
+"lat": 59.9231673,
+"lon": 10.8232498,
+"name": "Ulvenhagen ved Østre Aker kirke",
+"desc": "Bortenfor Østre Aker kirke, på leden ut av byen, vokser det fram en flott nærmiljøhage til glede for store og små.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ulvenhagen-ved-ostre-aker-kirke"
+},
+{
+"lat": 59.9253091,
+"lon": 10.8446954,
+"name": "ATM ved ALNA senter",
+"desc": "",
+"sym": "Shopping Center",
+"type": "Handel og service",
+"link": "https://www.pilegrimsleden.no/interessepunkter/atm-ved-alnabru-senter"
+},
+{
+"lat": 59.932423,
+"lon": 10.835269,
+"name": "Alna Station",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/alna-station"
+},
+{
+"lat": 59.9322694,
+"lon": 10.8565521,
+"name": "Den tyske krigskirkegården på Alfaset",
+"desc": "",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/alfaset-war-cementary"
+},
+{
+"lat": 59.9468484,
+"lon": 10.8593259,
+"name": "St. Johannes Apostel og Evangelist kirke",
+"desc": "Velkommen til St. Johannes kirke!",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/st-johannes-kirke"
+},
+{
+"lat": 59.93354,
+"lon": 10.8715242,
+"name": "IKEA Furuset",
+"desc": "",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ikea-pause"
+},
+{
+"lat": 59.9441324,
+"lon": 10.8703671,
+"name": "Nyland Station",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/nyland-station"
+},
+{
+"lat": 59.9420727,
+"lon": 10.8889961,
+"name": "Furuset kirke",
+"desc": "Velkommen til Furuset kirke!\nRing gjerne på ringeklokken ved kontorinngangen. Er det noen på jobb, så er pilegrimer velkommen inn i ...",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/furuset-kirke"
+},
+{
+"lat": 59.95145,
+"lon": 10.910883,
+"name": "Haugenstua Station",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/haugenstua-station"
+},
+{
+"lat": 59.9621424,
+"lon": 10.9234181,
+"name": "Stovner T-banestasjon",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stovner-t-banestasjon"
+},
+{
+"lat": 59.9617636,
+"lon": 10.928155,
+"name": "Stovnertårnet",
+"desc": "Stovnertårnet slynger seg opp mellom trærne 15 m opp. på toppen har du en flott utsikt over Groruddalen og Oslo by. Dette er Norges lengste tårn med ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stovner"
+},
+{
+"lat": 59.959093,
+"lon": 10.945,
+"name": "Gapahuken \"Kjerringfred\"",
+"desc": "Overnatting i koselig og ubetjent gapahuk",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gapahuken-kjerringfred"
+},
+{
+"lat": 59.9663388,
+"lon": 10.9423496,
+"name": "Gapahuken \"Gubbero\"",
+"desc": "Overnatting i koselig og ubetjent gapahuk med flott utsikt..",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gapahuken-gubbero"
+},
+{
+"lat": 59.96628,
+"lon": 10.951,
+"name": "Gapahuk \"Pilegrimshvile\"",
+"desc": "Velkommen til gapahuk \"Pilegrimshvile\"",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gapahuk-pilegrimshvile"
+},
+{
+"lat": 59.979416,
+"lon": 10.999793,
+"name": "Quality Hotel Olavsgaard",
+"desc": "Quality Hotel Olavsgaard ligger like ved leden og tilbyr pilegrimspriser på overnatting.\nHotellet er bygd i herrgårdsstil og har en intim og koselig ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/quality-hotel-olavsgaard"
+},
+{
+"lat": 59.9893932,
+"lon": 10.9769382,
+"name": "Aaraas Pilegrimsherberge",
+"desc": "Aaraas gård passer fint for overnatting etter den første dagsmarsjen ut av Oslo.\n\nNB: fra 2. juli er det kun mulig med overnatting i ukedagene. Kun ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/aaraas-pilegrimsherberge"
+},
+{
+"lat": 59.99172,
+"lon": 11.02195,
+"name": "Rasteplass før Skedsmo kirke",
+"desc": "Flott rasteplass med utsikt over Skedsmo kirke",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-for-skedsmo-kirke"
+},
+{
+"lat": 59.991527,
+"lon": 11.0280799,
+"name": "Extra Brånåsen",
+"desc": "",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/extra-branasen"
+},
+{
+"lat": 59.993728,
+"lon": 11.045294,
+"name": "Skedsmo kirke",
+"desc": "Velkommen til Skedsmo kirke!",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/skedsmo-kirke"
+},
+{
+"lat": 59.996733,
+"lon": 11.042418,
+"name": "Gravfeltet på Steen-Tærud",
+"desc": "Skedsmo middelalderkirke og jernaldergravfeltet på Sten-Tærud",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gravfeltet-pa-steen-taerud"
+},
+{
+"lat": 59.9999579,
+"lon": 11.0495442,
+"name": "\"Rastebu\" at Farseggen #1",
+"desc": "Gapahuk bygget som gammel melkerampe på vestre Farseggen. Bruk som rasteplass.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gapahuk-1"
+},
+{
+"lat": 60.0004023,
+"lon": 11.056366,
+"name": "Rasteplass ved Farseggen",
+"desc": "Enkel rasteplass med bord",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-ved-farseggen"
+},
+{
+"lat": 59.9987019,
+"lon": 11.0663116,
+"name": "Enkel benk ved Farseggen",
+"desc": "",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/enkel-benk"
+},
+{
+"lat": 59.99799,
+"lon": 11.06965,
+"name": "Rasteplass langs Farseggen",
+"desc": "",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-4"
+},
+{
+"lat": 59.9992729,
+"lon": 11.0822464,
+"name": "Ullereng gård pilegrimsherberge",
+"desc": "På dette flotte pilegrimsherberget kan du bo enten i stabburet, hytten eller låven.\nFra Milesteinen i Oslo til Ullereng er det 26 km. Fra Østre Aker ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ullereng-gard-pilegrimsherberge"
+},
+{
+"lat": 59.9963896,
+"lon": 11.0843414,
+"name": "\"Rastebu\" ved Farseggen #2",
+"desc": "Gapahuk bygget som gammel melkerampe på Farseggen. Bruk som rasteplass.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gapahuk"
+},
+{
+"lat": 59.999813,
+"lon": 11.08682,
+"name": "Leirsund Station",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/leirsund-station"
+},
+{
+"lat": 60.0093522,
+"lon": 11.1114262,
+"name": "Myhrer gård",
+"desc": "På et høydedrag øst for pilegrimsleden midt mellom Leirsund og Frogner, i Lillestrøm kommune, ligger Myhrer gård.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/myhrer-gard"
+},
+{
+"lat": 60.0203414,
+"lon": 11.105461,
+"name": "Frogner kirke og Frogner gamle kirke",
+"desc": "På en høyde i nærheten av Frogner sentrum ligger de to Frognerkirkene. Gamle Frogner kirke kan sees etter avtale.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/frogner-kirke-og-frogner-gamle-kirke"
+},
+{
+"lat": 60.0228995,
+"lon": 11.1032499,
+"name": "Frogner Station",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/frogner-station"
+},
+{
+"lat": 60.0242027,
+"lon": 11.1016451,
+"name": "Kafe Mat og Glede",
+"desc": "Kafè Mat og Glede er en lunsjkafè hvor en sulten vandrer kan stikke innom for et måltid, varm eller kald mat, en kopp kaffe eller et kakestykke.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kafe-mat-og-glede"
+},
+{
+"lat": 60.02446,
+"lon": 11.1025039,
+"name": "Kiwi Frogner",
+"desc": "",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kiwi-frogner"
+},
+{
+"lat": 60.0298929,
+"lon": 11.1142588,
+"name": "Rasteplass benk",
+"desc": "",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-benk"
+},
+{
+"lat": 60.038877,
+"lon": 11.1263155,
+"name": "Lindeberg Station",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/lindeberg-station"
+},
+{
+"lat": 60.0378814,
+"lon": 11.1249762,
+"name": "Rasteplass i Frogner",
+"desc": "Enkel rasteplass med bord",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-i-frogner"
+},
+{
+"lat": 60.0378726,
+"lon": 11.1432213,
+"name": "Fjellheim gård",
+"desc": "Hjertelig velkommen til vår lille gård, midt i naturen på Lindeberg, 150 m fra Pilegrimsleden (se detaljer kart her under).",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/fjellheim-gard"
+},
+{
+"lat": 60.03898,
+"lon": 11.15342,
+"name": "St. Olavsgangen",
+"desc": "Du står ved St Olavsgangen som enlig sagnet sier at kjølen på St. Olavs båt (som kunne\nsegle til vanns og i luften), laget fordypningen i terrenget.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/st-olavsgangen"
+},
+{
+"lat": 60.0427147,
+"lon": 11.1536121,
+"name": "Gapahuk på Lindeberg etter Vilbergfjellet, før Arteid",
+"desc": "Overnatting i ubetjent gapahuk",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gapahuk-pa-lindeberg-etter-vilbergfjellet-for-arteid"
+},
+{
+"lat": 60.0504832,
+"lon": 11.1530332,
+"name": "Arteid Vestre",
+"desc": "Rimelig overnatting i stabbur",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/arteid-vestre"
+},
+{
+"lat": 60.0725701,
+"lon": 11.1352991,
+"name": "Kiwi KB Kløfta",
+"desc": "",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kiwi-kb-klofta"
+},
+{
+"lat": 60.0753348,
+"lon": 11.1386174,
+"name": "Kløfta Station",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/klofta-station"
+},
+{
+"lat": 60.0797402,
+"lon": 11.1548996,
+"name": "Rasteplass ved bensinstasjon",
+"desc": "",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-5"
+},
+{
+"lat": 60.083868,
+"lon": 11.164641,
+"name": "Ullensaker kirke, Romeriksdomen",
+"desc": "Velkommen til Ullensaker kirke!",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ullensaker-kirke-romeriksdomen"
+},
+{
+"lat": 60.1432158,
+"lon": 11.1770046,
+"name": "Jessheim Station",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/jessheim-station"
+},
+{
+"lat": 60.142239,
+"lon": 11.1750773,
+"name": "Rema 1000 Jessheim storsenter",
+"desc": "",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rema-1000-jessheim-storsenter"
+},
+{
+"lat": 60.1448216,
+"lon": 11.1752093,
+"name": "Jessheim kirke",
+"desc": "Jessheim kirke er bygget i mur og oppført i 2017.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/jessheim-kirke"
+},
+{
+"lat": 60.1424665,
+"lon": 11.1617137,
+"name": "Joker Jessheim Hageby",
+"desc": "",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/joker-jessheim-hageby"
+},
+{
+"lat": 60.1493328,
+"lon": 11.1531243,
+"name": "St. Gudmund katolsk kirke",
+"desc": "Velkommen til St.Gudmund katolske kirke i Jessheim!",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/st-gudmund-katolsk-kirke"
+},
+{
+"lat": 60.1469858,
+"lon": 11.1421577,
+"name": "InnomHaug pilegrimsherberge",
+"desc": "Overnatting på gammel slektsgård med historiske omgivelser. Ligger rett ved Raknehaugen og Ljøgodt tjernet badevann. Overnatting i sovesal med inntil ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/innomhaug"
+},
+{
+"lat": 60.1469521,
+"lon": 11.1371324,
+"name": "Raknehaugen",
+"desc": "Nord-Eurpoas største gravhaug reiser seg monumentalt over Ljøgodttjernet.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/raknehaugen"
+},
+{
+"lat": 60.142744,
+"lon": 11.125181,
+"name": "Hovin kirke",
+"desc": "Hovin kirke fra 1695 er Ullensakers eldste kirkebygg og er et landemerke i området.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hovin-kirke"
+},
+{
+"lat": 60.152507,
+"lon": 11.1362958,
+"name": "Gjestehus ved Gardermoen",
+"desc": "Fredelig privat gjestehus, i nærheten av Oslo lufthavn og Jessheim.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gjestehus-i-naerheten-av-oslo-lufthavn"
+},
+{
+"lat": 60.1646831,
+"lon": 11.151907,
+"name": "Thon Hotel Oslo Airport",
+"desc": "Hotellet ligger kun 10 minutter fra terminalen på Oslo Lufthavn Gardermoen, og har 435 velutstyrte rom med god arbeidsplass, inkludert 18 handicaprom ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/thon-hotel-oslo-airport"
+},
+{
+"lat": 60.155795,
+"lon": 11.169186,
+"name": "Enkel Benk ved Nordbytjernet",
+"desc": "Enkel benk uten bord",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/enkel-benk-3"
+},
+{
+"lat": 60.1668242,
+"lon": 11.1572316,
+"name": "Scandic hotell Gardermoen",
+"desc": "Få minutter fra flyplassen – perfekt for deg som er på reisefot. Frokostbuffet fra kl.04.00 og sen middagsservering.  Som gjest har du tilgang til ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/scandic-hotell-gardermoen"
+},
+{
+"lat": 60.167555,
+"lon": 11.146456,
+"name": "Thon Hotel Gardermoen",
+"desc": "Thon Hotel Gardermoen ligger sentralt ved Oslo Lufthavn Gardermoen på Romerike.\nHotellet gir muligheten for billig overnatting i moderne og ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/thon-hotel-gardermoen"
+},
+{
+"lat": 60.19334,
+"lon": 11.0987663,
+"name": "Oslo Lufthavn Gardermoen",
+"desc": "OSL",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oslo-lufthavn-gardermoen"
+},
+{
+"lat": 60.1926574,
+"lon": 11.1570024,
+"name": "Grytehullsjøer ved Elstad Landskapsvernområde",
+"desc": "For nesten elleve tusen år siden var istiden på retur, og brefronten lå over Romerikssletta. Dette skapte en løsmassegeologi som har internasjonal ...",
+"sym": "Park",
+"type": "Naturområde",
+"link": "https://www.pilegrimsleden.no/interessepunkter/grytehullsjoer-ved-elstad-landskapsvernomrade"
+},
+{
+"lat": 60.1940097,
+"lon": 11.1549376,
+"name": "Bauta over John Gjevik",
+"desc": "Stein til minne om henrettelsen av gårdsgutten på Elstad under krigen.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/bauta-over-john-gjevik"
+},
+{
+"lat": 60.1978446,
+"lon": 11.0963701,
+"name": "Oslo Airport and train station - Gardermoen",
+"desc": "Oslo Airport and train station (Gardermoen) is a hub for pilgrims arriving by plane.",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oslo-airport-and-train-station-gardermoen"
+},
+{
+"lat": 60.218843,
+"lon": 11.11722,
+"name": "Trandumskogen",
+"desc": "Under krigen brukte tyskerne Trandumskogen som rettersted og nesten 200 mennesker mistet livet her.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/trandumskogen"
+},
+{
+"lat": 60.235523,
+"lon": 11.165222,
+"name": "Rasteplass ved elv",
+"desc": "Rasteplass med fiske- og bademuligheter i elven",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-ved-elv"
+},
+{
+"lat": 60.2377458,
+"lon": 11.1701499,
+"name": "Risebru Pilegrimsherberge",
+"desc": "Pilegrimsherberge i laftehus på gård fra 1600-tallet",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/risebru-pilegrimsherberge"
+},
+{
+"lat": 60.2500142,
+"lon": 11.1794512,
+"name": "Best Western Leto Arena Hotel",
+"desc": "Best Western Leto Arena tilbyr overnatting i nye og delikate rom.\nFor pilegrimspris, bestill via hotellets e-post: resepsjon@letoarena.no.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/best-western-letohallen-hotel"
+},
+{
+"lat": 60.2583289,
+"lon": 11.1867428,
+"name": "KIWI - Dal",
+"desc": "Dagligvarebutikk",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/butikk-i-dal"
+},
+{
+"lat": 60.2756746,
+"lon": 11.1796403,
+"name": "Råholt kirke",
+"desc": "Råholt kirke er en langkirke fra 1888 i Eidsvoll kommune, Akershus fylke.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/raholt-kirke"
+},
+{
+"lat": 60.286556,
+"lon": 11.1723227,
+"name": "REMA 1000 - Råholdt",
+"desc": "Dagligvarebutikk",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rema-1000-raholdt"
+},
+{
+"lat": 60.2879055,
+"lon": 11.1695029,
+"name": "Eidsvoll verk station",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/eidsvoll-verk-station"
+},
+{
+"lat": 60.300859,
+"lon": 11.17095,
+"name": "Eidsvollbygningen og Eidsvoll Verk",
+"desc": "Eidsvollsbygningen har en lang historie som et framtredende nasjonalsymbol og kulturminne.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/eidsvollbygningen-og-eidsvoll-verk"
+},
+{
+"lat": 60.3017524,
+"lon": 11.1688191,
+"name": "Kammerpikene",
+"desc": "Minihus historiske omgivelser ved Eidsvollsbygningen.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kammerpikene"
+},
+{
+"lat": 60.3014172,
+"lon": 11.1721299,
+"name": "Kafé Standpunkt",
+"desc": "Kafé Standpunkt er et moderne kaffehus, inspirert av kaffehustradisjonen som vokste fram i Europa på 1700-tallet.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kafe-standpunkt"
+},
+{
+"lat": 60.3197741,
+"lon": 11.2458617,
+"name": "Eidsvoll gamle prestegård - STENGT I 2026",
+"desc": "Dessverre så har Eidsvoll gamle prestegård stengt i 2026.\nI Eidsvoll finnes flere overnattinger via Airbnb og Booking, som man kan sjekke.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/eidsvoll-gamle-prestegard"
+},
+{
+"lat": 60.3234315,
+"lon": 11.2442708,
+"name": "Eidsvoll kirke",
+"desc": "Middelalderkirke i Eidsvoll",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/eidsvoll-kirke"
+},
+{
+"lat": 60.329957,
+"lon": 11.2490513,
+"name": "Pilegrimsbåten Skibladner - anløpssted Eidsvoll",
+"desc": "Nyt den langsomme reises kunst om bord på DS Skibladner.",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbaten-skibladner-anlopssted-eidsvoll"
+},
+{
+"lat": 60.3296385,
+"lon": 11.2477795,
+"name": "Eidsvoll Station",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/eidsvoll-station"
+},
+{
+"lat": 60.3285199,
+"lon": 11.2578964,
+"name": "Eidsvoll-Sundet",
+"desc": "Tettsted med butikker for proviant.",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/eidsvoll-sundet-tettsted-siste-sted-a-proviantere-for-hedmark-ta-med-proviant-for-2-dager"
+},
+{
+"lat": 60.3391398,
+"lon": 11.2881304,
+"name": "Tønsaker, gravfelt fra jernalderen",
+"desc": "Her på Tønsåker lå et gravfelt fra jernalder, fra 500 f.Kr. til ca. 1050 e.Kr. På gravfeltet er det spor etter minst 17 gravhauger.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tonsaker-gravfelt-fra-jernalderen"
+},
+{
+"lat": 60.3406255,
+"lon": 11.288535,
+"name": "Haug pilegrimsrast og herberge",
+"desc": "Kjære Pilegrimsvandrer!\nTrenger du en pause, et sted å sove, en matbit eller litt vann på veien, er du/dere velkomne \ntil å ta en rast på Haug. Det ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/haug-pilegrimsrast-og-herberge"
+},
+{
+"lat": 60.3694601,
+"lon": 11.2789336,
+"name": "Solvang overnatting",
+"desc": "Solvang tilbyr enkelt selvbetjent overnatting i ett rom med to liggeplasser, og plass til 2-3 telt.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/solvang-herberge"
+},
+{
+"lat": 60.3772557,
+"lon": 11.2776767,
+"name": "Enkel benk ved Habberstad",
+"desc": "Benk uten bord",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/enkel-benk-ved-habberstad"
+},
+{
+"lat": 60.380585,
+"lon": 11.2759638,
+"name": "Enkel overnatting i gapahuk/hytte",
+"desc": "Gapahuk ved Ljødalstuvegen. NB at det kan være vanskelig å se gapahuken fra veien pga gras på taket.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/enkel-overnatting-i-gapahuk-hytte"
+},
+{
+"lat": 60.3952757,
+"lon": 11.2307964,
+"name": "Minnesund stasjon",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/minnesund-stasjon"
+},
+{
+"lat": 60.4030068,
+"lon": 11.2424986,
+"name": "KIWI - Minnesund",
+"desc": "Butikk og post.\nSe hjemmesiden for åpenttider.",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kiwi-minnesund"
+},
+{
+"lat": 60.4214572,
+"lon": 11.2844075,
+"name": "Kveldsro ved Fløyta",
+"desc": "Nærhet til naturen med fugleliv og dyreliv.\nForhåndsbestilling: mali.sletner@svendby.no.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kveldsro-ved-floyta"
+},
+{
+"lat": 60.4232805,
+"lon": 11.2907763,
+"name": "Rasteplass ved Fløyta",
+"desc": "Badeplass og rasteplass ved vakre Fløyta tilrettelagt av foreningen Minnesund vel.\nI løpet av sesongen er utedoen åpen.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-ved-floyta"
+},
+{
+"lat": 60.4573308,
+"lon": 11.2933901,
+"name": "Lysjøhimet",
+"desc": "Overnatting i liten, ubetjent hytte.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/lysjohimet"
+},
+{
+"lat": 60.4672131,
+"lon": 11.3045241,
+"name": "Benk ved Lysjøen",
+"desc": "HHT Stange har satt ut denne benken ved dette nydelige utsiktspunktet ved Lysjøen",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/benk-ved-lysjoen"
+},
+{
+"lat": 60.4765844,
+"lon": 11.3051891,
+"name": "Rasteplass i Korsvika ved Granerudsjøen",
+"desc": "Pilegrimsbenk med bord plassert ved idylliske Granerudsjøen.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-i-korsvika-ved-granerudsjoen"
+},
+{
+"lat": 60.4766954,
+"lon": 11.305275,
+"name": "Korsvika - Granerudsjøen",
+"desc": "Korsvika",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/korsvika-granerudsjoen"
+},
+{
+"lat": 60.4773639,
+"lon": 11.3091145,
+"name": "Tankeplassen ved Granerudsjøen – der skogen blomstrer",
+"desc": "Langs Pilegrimsleden ved vakre Granerudsjøen finner du en av Innlandets særpregede tankeplasser – steder skapt for ro, refleksjon og nærvær. Her ...",
+"sym": "",
+"type": "Skulptur eller kunst",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tankeplassen-ved-granrudsjoen-der-skogen-blomstrer"
+},
+{
+"lat": 60.4823572,
+"lon": 11.3107467,
+"name": "Badeplass ved Granerudsjøen",
+"desc": "Ved vakre Granerudsjøen i Stange allmenning finner du en hyggelig badeplass med benker og bord.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/badeplass-ved-granerudsjoen"
+},
+{
+"lat": 60.4832465,
+"lon": 11.3158076,
+"name": "Pilegrimsbua ved Granerud",
+"desc": "Velkommen til en hyggelig rasteplass i skogen (Det er skiltet til bua)",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbu"
+},
+{
+"lat": 60.4897749,
+"lon": 11.3239899,
+"name": "Spitalen gamle skolehus",
+"desc": "",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/spitalen-i-stange-almenning"
+},
+{
+"lat": 60.4949114,
+"lon": 11.3223591,
+"name": "Søndre Spitalen og skogfinnene",
+"desc": "Søndre Spitalen og skogfinnene",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sondre-spitalen-og-skogfinnene"
+},
+{
+"lat": 60.4954632,
+"lon": 11.3188569,
+"name": "Spitalen gamle skolehus - vertskap Sannfredstun",
+"desc": "Pilegrimsherberge i Spitalen søndre",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/retreat-og-herberge-i-spitalen-sondre"
+},
+{
+"lat": 60.4977427,
+"lon": 11.2544911,
+"name": "Mjøsli - glamping eller hytter",
+"desc": "Mjøsli tilbyr ulike typer overnatting med høy standard",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/mjosli-glamping-eller-hytter"
+},
+{
+"lat": 60.5255019,
+"lon": 11.3091803,
+"name": "Stange Urskog",
+"desc": "Stange urskog",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stange-urskog"
+},
+{
+"lat": 60.5267052,
+"lon": 11.3085404,
+"name": "Romsetra",
+"desc": "Romsetra",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/romsaetra"
+},
+{
+"lat": 60.5402161,
+"lon": 11.2969532,
+"name": "Filip-koia og historiene om Filip skogfinne",
+"desc": "Filip-koia og historiene om Filip skogfinne",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/filip-koia-og-historiene-om-filip-skogfinne"
+},
+{
+"lat": 60.5489687,
+"lon": 11.2715435,
+"name": "Pilegrimsbenken ved Nilsberg",
+"desc": "Ved Nilsbergvegen står det en pilegrimsbenk med bord",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbenken-ved-nilsberg"
+},
+{
+"lat": 60.551203,
+"lon": 11.2710607,
+"name": "Pilegrimsherberget Millom",
+"desc": "Gården Millom ligger i stille og idylliske omgivelser, og er et godt sted å hvile for slitne pilegrimer. Utenfor stabburet der du skal sove, er en ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsherberget-millom"
+},
+{
+"lat": 60.6100871,
+"lon": 11.2778091,
+"name": "Korsødegården",
+"desc": "Korsødegården",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/korsodegarden"
+},
+{
+"lat": 60.6155356,
+"lon": 11.2690653,
+"name": "Tangen stasjon",
+"desc": "Tangen stasjon i Stange ligger på Dovrebanen. Herfra kan du ta toget mot Hamar og Lillehammer, eller Oslo S.\nStasjonen ligger i kort gangavstand fra ...",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tangen-stasjon"
+},
+{
+"lat": 60.6176685,
+"lon": 11.2673405,
+"name": "Spar Tangen",
+"desc": "Dagligvarebutikk på Tangen. Post i butikk.",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/spar-tangen"
+},
+{
+"lat": 60.617849,
+"lon": 11.2672015,
+"name": "Benker i Tangen sentrum",
+"desc": "På Tangen finner du en Spar-butikk. Utenfor står det benker dersom du trenger en hvil.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/benker-i-tangen-sentrum"
+},
+{
+"lat": 60.6139315,
+"lon": 11.2608196,
+"name": "Tangenodden Camping",
+"desc": "Fin campingplass ved Mjøsa med utleiehytter, uteservering og gode bademuligheter",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tangenodden-camping"
+},
+{
+"lat": 60.6179317,
+"lon": 11.2645725,
+"name": "Tangen kirke",
+"desc": "Tangen kirke",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tangen-kirke"
+},
+{
+"lat": 60.6212118,
+"lon": 11.2524471,
+"name": "Ingeborg Refling Hagens kulturhus Fredheim",
+"desc": "Overnatt i pilegrimsherberge på tunet til Ingeborg Refling Hagens Kulturhus - Fredheim.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/fredheim"
+},
+{
+"lat": 60.6216816,
+"lon": 11.2520603,
+"name": "Ingeborg Refling Hagen kulturhus – Fredheim",
+"desc": "Fredheim var hjemmet til den kjente forfatteren Ingeborg Refling Hagen (1895-1989).",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ingeborg-refling-hagen-kulturhus-fredheim"
+},
+{
+"lat": 60.6638918,
+"lon": 11.1756588,
+"name": "Hytte på Gørdammen",
+"desc": "Koselig overnatting i hytte på Gørdammen.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gordammen-hytte-og-gapahuk"
+},
+{
+"lat": 60.6772771,
+"lon": 11.1638904,
+"name": "Pilegrimsbenken ved Feginsbrekka i Stange vestbygd",
+"desc": "Feginsbrekka (gledens bakke) lå i middelalderen ved Ramset gård. I dag må du nærmere Stange vestbygd før du får samme opplevelsen.,",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/feginsbrekka-1"
+},
+{
+"lat": 60.6795679,
+"lon": 11.1609507,
+"name": "Rå-gårdene",
+"desc": "Rå-gårdene",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ra-gardene"
+},
+{
+"lat": 60.6876998,
+"lon": 11.1664009,
+"name": "Store Re",
+"desc": "Store Re",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/store-re"
+},
+{
+"lat": 60.6916074,
+"lon": 11.1640835,
+"name": "Lille Re",
+"desc": "Lille Re",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/lille-re"
+},
+{
+"lat": 60.6924267,
+"lon": 11.1547709,
+"name": "Såstad",
+"desc": "Såstad",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sastad"
+},
+{
+"lat": 60.6969219,
+"lon": 11.1486125,
+"name": "Hammerstad i Stange",
+"desc": "Hammerstad i Stange - interessante funn",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hammerstad-i-stange"
+},
+{
+"lat": 60.7170176,
+"lon": 11.1913504,
+"name": "Coop Mega Stange",
+"desc": "",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/coop-mega-stange"
+},
+{
+"lat": 60.7096688,
+"lon": 11.1356995,
+"name": "Stange kirke",
+"desc": "Stange kirke i Stange Vestbygd",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stange-kirke-viet-til-olav-den-hellige"
+},
+{
+"lat": 60.7099643,
+"lon": 11.1377917,
+"name": "Pilegrimsbenken ved Stange kirke",
+"desc": "Denne benken er gitt i gave fra en tysk pilegrim",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbenken-ved-stange-kirke"
+},
+{
+"lat": 60.7111175,
+"lon": 11.1358666,
+"name": "Stange prestegård",
+"desc": "Stange prestegård",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stange-prestegard"
+},
+{
+"lat": 60.7230824,
+"lon": 11.1539412,
+"name": "Fokhol Gård",
+"desc": "Overnatting på økologisk gård, vakkert lokalisert i Stange Vestbygd",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/fokhol-gard"
+},
+{
+"lat": 60.7143337,
+"lon": 11.1265497,
+"name": "Fredheims gårdsutsalg",
+"desc": "Fredheims gårdsutsalg ligger på Fredheim Gård, i Stange Vestbygd.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/fredheims-gardsutsalg"
+},
+{
+"lat": 60.7118103,
+"lon": 11.104517,
+"name": "Gillundstranda",
+"desc": "Gillundstranda",
+"sym": "Park",
+"type": "Naturområde",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gillundstranda"
+},
+{
+"lat": 60.7206896,
+"lon": 11.1142588,
+"name": "Huseby gård",
+"desc": "Huseby gård",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/huseby-gard"
+},
+{
+"lat": 60.7294826,
+"lon": 11.1250734,
+"name": "Sakslund",
+"desc": "Sakslund",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sakslund"
+},
+{
+"lat": 60.7323949,
+"lon": 11.1185546,
+"name": "Søndre Elton Gård",
+"desc": "Søndre Elton i Stange Vestbygd er viden kjent for sin jordbærkiosk.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sondre-elton-gard"
+},
+{
+"lat": 60.7378637,
+"lon": 11.1131274,
+"name": "Herkestad gård – overnatting og liten kafé",
+"desc": "Herkestad gård i Stange Vestbygd. Dette er et sted som innbyr til hvile. På denne hyggelige gården kan du også ta deg en liten rast i den lille, og ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/herkestad-gard-i-stange-vestbygd-fra-1820"
+},
+{
+"lat": 60.7379376,
+"lon": 11.094861,
+"name": "Ringnes - og Olav den hellige",
+"desc": "Ringnes gård og Olav den hellige",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ringnes-og-olav-den-hellige"
+},
+{
+"lat": 60.7621526,
+"lon": 11.0896601,
+"name": "Fjetre gård - midelrtidig stengt",
+"desc": "Overnatt i naturskjønne og fredelige omgivelser på en levende gård i Stange Vestbygd.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/fjetre-gard"
+},
+{
+"lat": 60.759434,
+"lon": 11.0808063,
+"name": "Velkommen til Atlungstad Brenneri og Spiseri",
+"desc": "Atlungstad Brenneri er Norges eldste brenneri og er ett opplevelsessenter for norsk mat og drikkekultur. Brenneriet er fortsatt i drift og forteller ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/atlungstad-brenneri"
+},
+{
+"lat": 60.7586363,
+"lon": 11.0800342,
+"name": "Overnatting hos Atlungstad golf",
+"desc": "Her kan du slappe av og overnatte i vakre omgivelser helt nede ved Mjøsa.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/overnatting-hos-atlungstad-golf"
+},
+{
+"lat": 60.7591721,
+"lon": 11.0785275,
+"name": "Pilegrimsbåten Skibladner - anløpssted Atlungstad",
+"desc": "Nyt den langsomme reises kunst om bord på DS Skibladner.",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbaten-skibladner-anlopssted-atlungstad"
+},
+{
+"lat": 60.7615625,
+"lon": 11.0810623,
+"name": "Sveen gård (Airbnb)",
+"desc": "Sveen gård er en fredelig oase for dere som vil koble helt av og sove godt",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sveen-gard"
+},
+{
+"lat": 60.769181,
+"lon": 11.0742694,
+"name": "Gapahuk ved Nordsveodden i Ottestad",
+"desc": "På Nordsveodden ligger det en gapahuk ved Mjøsas bredder",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gapahuk-ved-nordsveodden-i-ottestad"
+},
+{
+"lat": 60.7778082,
+"lon": 11.0949569,
+"name": "Hvilebenk for pilegrimer i Sandvikaveien 37",
+"desc": "Langs Sandvikaveien har privatpersoner satt i stand et lite område for slitne pilegrimer. Her finner du en benk og du er velkommen til å ta deg en ...",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hvilebenk-for-pilegrimer-i-sandvikaveien-37"
+},
+{
+"lat": 60.7887245,
+"lon": 11.1220488,
+"name": "Norsk utvandrermuseum",
+"desc": "Norsk utvandrermuseum",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/migrasjonsmuseet"
+},
+{
+"lat": 60.789148,
+"lon": 11.1290216,
+"name": "Åkersvika naturreservat",
+"desc": "Åkersvika naturreservat",
+"sym": "Park",
+"type": "Naturområde",
+"link": "https://www.pilegrimsleden.no/interessepunkter/akersvika-naturreservat"
+},
+{
+"lat": 60.7839296,
+"lon": 11.1086973,
+"name": "Vikasenteret",
+"desc": "Kjøpesenter med apotek, matbutikk, post i butikk og flere andre butikker og virksomheter.",
+"sym": "Shopping Center",
+"type": "Handel og service",
+"link": "https://www.pilegrimsleden.no/interessepunkter/vikasenteret"
+},
+{
+"lat": 60.793166,
+"lon": 11.0993503,
+"name": "Vikingskipet",
+"desc": "Vikingskipet - Hamar Olympiske anlegg",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/vikingskipet"
+},
+{
+"lat": 60.7951104,
+"lon": 11.099174,
+"name": "Vikingskipet Hotell og Spiseri",
+"desc": "Hamar Vandrerhjem Vikingskipet ligger rett ved Hamar Olympiahall – Vikingskipet.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hamar-vandrerhjem-vikingskipet"
+},
+{
+"lat": 60.796302,
+"lon": 11.0877325,
+"name": "Scandic Hotel Hamar",
+"desc": "Alle Scandic hoteller langs Pilegrimsleden gir 12% rabatt for pilegrimer",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/scandic-hotel-hamar"
+},
+{
+"lat": 60.7919065,
+"lon": 11.077648,
+"name": "Grandsenteret (kjøpesenter)",
+"desc": "Kjøpesenter med matbutikk og apotek",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/grandsenteret-kjopesenter"
+},
+{
+"lat": 60.7889176,
+"lon": 11.0736609,
+"name": "Tjuvholmen",
+"desc": "Tjuvholmen spiller en viktig rolle i Hamars historie. På sørsiden av holmen er det funnet et relativt stort gravminne.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tjuvholmen"
+},
+{
+"lat": 60.7916109,
+"lon": 11.0765302,
+"name": "Hamar stasjon",
+"desc": "Hamar stasjon ligger på Dovrebanen. Herfra kan du ta toget i retning  Lillehammer og Trondheim, eller til Oslo S. Hamar er også utgangsstasjon for ...",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/narvesen-hamar-jernbanestasjon"
+},
+{
+"lat": 60.7926854,
+"lon": 11.0757537,
+"name": "Matkvartalet",
+"desc": "Matkvartalet i Hamar sentrum byr på spesialbutikker og spisesteder, med norsk og internasjonal mat.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/matkvartalet"
+},
+{
+"lat": 60.7926402,
+"lon": 11.0743866,
+"name": "Victoriahaven Restaurant",
+"desc": "Restaurant med uteservering  i Hamar sentrum",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/victoriahaven-restaurant"
+},
+{
+"lat": 60.7938131,
+"lon": 11.0735664,
+"name": "Heim Gastropub",
+"desc": "Lun og folkelig gastropub i Hamar sentrum",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/heim-gastropub"
+},
+{
+"lat": 60.794689,
+"lon": 11.0724598,
+"name": "Kai og Mattis Kafé",
+"desc": "Hyggelig kafé i gågata i Hamar",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kai-og-mattis-kafe"
+},
+{
+"lat": 60.798502,
+"lon": 11.0808903,
+"name": "Seiersted Pensjonat",
+"desc": "Seiersted Pensjonat er et rimelig og hyggelig pensjonat i Hamar.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/seiersted-pensjonat"
+},
+{
+"lat": 60.7927915,
+"lon": 11.0703477,
+"name": "Mjøsfronten i Hamar",
+"desc": "Nyt sommeren i Mjøskanten på Hamar",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/mjosfronten-i-hamar"
+},
+{
+"lat": 60.7966724,
+"lon": 11.0682932,
+"name": "Hamar domkirke",
+"desc": "Hamar Domkirke i sentrum av Hamar.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hamar-domkirke"
+},
+{
+"lat": 60.7958998,
+"lon": 11.0689359,
+"name": "Kirsten Flagstad  museum",
+"desc": "Kirsten Flagstad var en av verdens mest kjente operasangere.",
+"sym": "Museum",
+"type": "Museum",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kirsten-flagstad-museum"
+},
+{
+"lat": 60.7946866,
+"lon": 11.0690472,
+"name": "Thon Partner Hotel - Victoria Hamar",
+"desc": "Sentralt i Hamar, like ved togstasjonen, finner du dette hyggelige hotellet",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/thon-partner-hotel-victoria-hamar"
+},
+{
+"lat": 60.7945439,
+"lon": 11.0671166,
+"name": "Satelitten i Hamar kulturhus",
+"desc": "Kafe og restaurant i lokalene til Hamar kulturhus",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/volume"
+},
+{
+"lat": 60.7945331,
+"lon": 11.0679977,
+"name": "Hamar by",
+"desc": "Hamar er både by og kommune.",
+"sym": "",
+"type": "Sted",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hamar-town"
+},
+{
+"lat": 60.7941932,
+"lon": 11.0667762,
+"name": "Rema 1000 Basarene Hamar",
+"desc": "Matbutikk i Hamar.",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rema-1000-basarene-hamar"
+},
+{
+"lat": 60.7929207,
+"lon": 11.0667102,
+"name": "Pilegrimsbåten Skibladner – anløpssted Hamar",
+"desc": "Nyt den langsomme reises kunst om bord på DS Skibladner.",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbaten-skibladner-anlopssted-hamar"
+},
+{
+"lat": 60.792811,
+"lon": 11.0654855,
+"name": "Flomsteinen ved Mjøsa",
+"desc": "Flomsteinen ved Mjøsa",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/flomsteinen-ved-mjosa"
+},
+{
+"lat": 60.7954335,
+"lon": 11.0645645,
+"name": "St.Torfinn katolske kirke",
+"desc": "Den katolske kirke i Hamar",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/st-torfinn-katolske-kirke"
+},
+{
+"lat": 60.7929305,
+"lon": 11.0620308,
+"name": "Koigen",
+"desc": "Koigen er et populært rekreasjons- og aktivitetsområde ved Mjøsa rett utenfor Hamar sentrum.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/koigen"
+},
+{
+"lat": 60.7924968,
+"lon": 11.0496283,
+"name": "Kunstnerbenken ved furua",
+"desc": "Kunstnerbenken ved furua",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kunstnerbenken-ved-furua"
+},
+{
+"lat": 60.7939991,
+"lon": 11.0445659,
+"name": "Korskirkeruinene i Hamar",
+"desc": "Korskirkeruinene ved Hamarkaupangen",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/korskikreruinene-i-hamar"
+},
+{
+"lat": 60.792798,
+"lon": 11.0429861,
+"name": "Pilegrimssenter Hamar - Pilegrimsherberge",
+"desc": "Pilegrimssenter Hamar tilbyr eget pilegrimsherberge, med rimelig overnatting i flersengsrom",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsherberge-pilegrimssenter-hamar"
+},
+{
+"lat": 60.7928113,
+"lon": 11.042894,
+"name": "Pilegrimssenter Hamar  - Besøks- og informasjonssenter og herberge",
+"desc": "Pilegrimssenter Hamar gir veiledning og tilrettelegger for pilegrimsvandringer gjennom Hamarregionen og videre mot Nidaros.",
+"sym": "Information",
+"type": "Pilegrimssenter",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimssenter-hamar"
+},
+{
+"lat": 60.7920509,
+"lon": 11.0383759,
+"name": "Hamardomen",
+"desc": "Hamardomen er navnet på den gamle Domkirken på Domkirkeodden. Kirken ble bygd på 1100-tallet etter at bispesetet ble opprettet i 1152.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hamardomen-1"
+},
+{
+"lat": 60.7927797,
+"lon": 11.0393801,
+"name": "Domkirkeodden",
+"desc": "Domkirkeodden er både middelaldermuseum og folkemuseum, og den årlige Middelalderfestivalen er museets største arrangement.",
+"sym": "Museum",
+"type": "Museum",
+"link": "https://www.pilegrimsleden.no/interessepunkter/domkirkeodden"
+},
+{
+"lat": 60.7985554,
+"lon": 11.0460706,
+"name": "Maxi Storsenter",
+"desc": "Maxi Storsenter er det nærmeste kjøpesenteret til Pilegrimssenter Hamar.",
+"sym": "Shopping Center",
+"type": "Handel og service",
+"link": "https://www.pilegrimsleden.no/interessepunkter/fattigmann-maxi-hamar"
+},
+{
+"lat": 60.7993934,
+"lon": 11.0271578,
+"name": "Restaurantvogna «Kari-Sofie»",
+"desc": "I sommerhalvåret kan du besøke denne ærverdige og verneverdige restaurantvogna.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/restaurantvogna-kari-sofie"
+},
+{
+"lat": 60.7978639,
+"lon": 11.0255899,
+"name": "Pilegrimsbenken på Domkirkeodden/Martodden",
+"desc": "Når du har passert igjennom museumsområdet, så kommer du til en stor gressplen. Der har vi satt ut en pilegrimsbenk med bord. Her ved stranda kan du ...",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbenken-pa-domkirkeodden"
+},
+{
+"lat": 60.8002338,
+"lon": 11.0266256,
+"name": "Norsk jernbanemuseum",
+"desc": "Norsk jernbanemuseum har en unik samling fra norsk jernbanehistorie.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/norsk-jernbanemuseum"
+},
+{
+"lat": 60.8148736,
+"lon": 11.0237503,
+"name": "Furuberget naturreservat",
+"desc": "Furuberget er en kalksteinsrygg som stikker opp som en skogkledd rygg i jordbrukslandskapet.",
+"sym": "Park",
+"type": "Naturområde",
+"link": "https://www.pilegrimsleden.no/interessepunkter/furuberget"
+},
+{
+"lat": 60.8176084,
+"lon": 11.0192794,
+"name": "Pilegrimsbenken i Furuberget",
+"desc": "Langs leden oppe på Furuberget finner du en pilegrimsbenk med bord. Kanskje du har lyst på en stille stund i skogen? Da er det bare å slå seg ned.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbenken-i-furuberget"
+},
+{
+"lat": 60.8180334,
+"lon": 11.0204029,
+"name": "Gapahuk i Furuberget",
+"desc": "Gapahuken i Furuberget eies av KFUK/KFUM-speidere. Pilegrimer er hjertelig velkomne til å overnatte der.\nHusk å ta med søppel og etterlat stedet ...",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gapahuk-i-furuberget"
+},
+{
+"lat": 60.8173259,
+"lon": 11.0104093,
+"name": "Bygdeborgen i Furuberget",
+"desc": "Bygdeborgen i Furuberget",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/bygdeborgen-i-furuberget"
+},
+{
+"lat": 60.8185958,
+"lon": 11.0186938,
+"name": "Tankeplass \"Vokterne\"",
+"desc": "Kunstverket \"Vokterne\" ved Furuberget er laget av kunstneren Mattias Härenstam.",
+"sym": "",
+"type": "Skulptur eller kunst",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tankeplass-vokterne"
+},
+{
+"lat": 60.8194663,
+"lon": 11.0447107,
+"name": "Hedmarktoppen",
+"desc": "Overnatting i campinghytter, leiligheter, rom i internat eller i telt.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hedmarktoppen"
+},
+{
+"lat": 60.8350473,
+"lon": 11.0091287,
+"name": "Atelier Lefstorvet",
+"desc": "Hyggelig overnattingssted i nærheten av Furnes kirke.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/atelier-lefstorvet"
+},
+{
+"lat": 60.8410404,
+"lon": 11.0216125,
+"name": "Furnes kirke",
+"desc": "Furnes kirke",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/furnes-kirke"
+},
+{
+"lat": 60.8450273,
+"lon": 10.9766116,
+"name": "Pilegrimsleden - FemTolv - terrasse",
+"desc": "Her, på denne hyggelige terassen, er det lov å sette seg ned og ta en liten hvil. Du er hjertelig velkommen!",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsleden-femtolv-terrasse"
+},
+{
+"lat": 60.8766739,
+"lon": 10.9300232,
+"name": "Wood hotel - Frich's hotel og spiseri Brumunddal",
+"desc": "Velkommen til overnatting i verdens høyeste trehus! Wood hotel tilbyr pilegrimsrabatt",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/wood-hotel-frichs-hotel-og-spiseri-brumunddal"
+},
+{
+"lat": 60.8768994,
+"lon": 10.9285383,
+"name": "Pilegrimsbåten Skibladner - anløpssted Brumunddal",
+"desc": "Nyt den langsomme reises kunst om bord på DS Skibladner.",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbaten-skibladner-anlopssted-brumunddal"
+},
+{
+"lat": 60.8799654,
+"lon": 10.9386327,
+"name": "Brumunddal stasjon",
+"desc": "Togstasjonen er i gangavstand fra leden, og sentrum i Brumunddal. Det er jevnlige avnganer i retning Lillehammer og Trondheim, eller Oslo",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/togstasjon-i-brumunddal"
+},
+{
+"lat": 60.8844667,
+"lon": 10.9435148,
+"name": "Mølla storsenter",
+"desc": "Kjøpesenter med matbutikk, apotek, vinmonopol, butikker og andre virksomheter",
+"sym": "Shopping Center",
+"type": "Handel og service",
+"link": "https://www.pilegrimsleden.no/interessepunkter/molla-storsenter-shopping-center"
+},
+{
+"lat": 60.8850108,
+"lon": 10.9415066,
+"name": "Matfatet i Brumunddal",
+"desc": "Matfatet er en kafé og butikk på torget i Brumunddal.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/matfatet-in-brumunddal"
+},
+{
+"lat": 60.8846618,
+"lon": 10.9416003,
+"name": "Brumunddal by",
+"desc": "Brumunddal by og kommunesenter i Ringsaker, ligger ved utløpet av elva Brumunda ved Mjøsa.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/brumunddal-by"
+},
+{
+"lat": 60.8850817,
+"lon": 10.9419986,
+"name": "Bakeriet i Brumunddal",
+"desc": "Populært bakeri beliggende på torvet i Brumunddal sentrum.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/bakeriet-i-brumunddal"
+},
+{
+"lat": 60.8853036,
+"lon": 10.9393926,
+"name": "Brumunddal Sushi Tuan Dat Le",
+"desc": "Sushi restaurant i Brumunddal",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/brumunddal-sushi-tuan-dat-le"
+},
+{
+"lat": 60.8786466,
+"lon": 10.9238343,
+"name": "Mjøsparken i Brumunddal",
+"desc": "Hvorfor ikke besøke Mjøsparken, et nydelig parkområde ved Mjøsas bredder?",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/mjosparken-i-brumunddal"
+},
+{
+"lat": 60.8865532,
+"lon": 10.9360714,
+"name": "Pizzabakeren Brumunddal",
+"desc": "Pizzabakeri i Brumunddal.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pizzabakeren-brumunddal"
+},
+{
+"lat": 60.8879414,
+"lon": 10.9336459,
+"name": "Rema 1000 Fabrikkvegen",
+"desc": "Matbutikk",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rema-1000-fabrikkvegen"
+},
+{
+"lat": 60.8877785,
+"lon": 10.9343708,
+"name": "Extra Fabrikkvegen",
+"desc": "Matbutikk og apotek",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/extra-fabrikkvegen"
+},
+{
+"lat": 60.8795258,
+"lon": 10.8906531,
+"name": "Topcamp Mjøsa - Brumunddal",
+"desc": "Stor campingplass ved Mjøsa, like nord for Brumunddal.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/mjosa-ferie-og-fritidssenter"
+},
+{
+"lat": 60.9192953,
+"lon": 10.8959353,
+"name": "Koss gård",
+"desc": "Koss gård ligger vakkert til ved Pilegrimsleden i Veldre. Her kan du overnatte i rolige omgivelser med en fantastisk utsikt over Mjøsa og omgivelsene ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/koss-gard"
+},
+{
+"lat": 60.9174972,
+"lon": 10.8907509,
+"name": "Veldre kirke",
+"desc": "Veldre kirke",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/veldre-kirke"
+},
+{
+"lat": 60.9145006,
+"lon": 10.8768326,
+"name": "Hvileplass Prestvægen/Storliskrysset",
+"desc": "Benk og bord for pilegrimer. Her kan du ta deg en pust i bakken.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hvileplass-prestvaegen-storliskrysset"
+},
+{
+"lat": 60.9144561,
+"lon": 10.8756752,
+"name": "Prestvægen",
+"desc": "Den gamle Prestvægen som går igjennom Alf Prøysen sitt rike",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/prestvegen"
+},
+{
+"lat": 60.9149296,
+"lon": 10.8653005,
+"name": "Rasteplass ved Prestvægen/Jønsrudsvea",
+"desc": "Hyggelig rasteplass ved husmannsplassen Nordhagenstua, drevet av 4H",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-ved-prestvaegen-jonsrudsvea"
+},
+{
+"lat": 60.917043,
+"lon": 10.8410618,
+"name": "Hvilested med stoler langs Prestvægen",
+"desc": "En liten rasteplass ved Prestvægen. For deg.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hvilested-med-stoler-langs-prestvaegen"
+},
+{
+"lat": 60.9170023,
+"lon": 10.8381948,
+"name": "Furustugua ved Tokstadfurua",
+"desc": "Ved Tokstadfurua er det satt opp et koselig, lite meditasjonshus. Furustugua har sitteplass til to personer og er fin for deg som vil ha ei stille ...",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hvilested-ved-tokstadfurua"
+},
+{
+"lat": 60.9123173,
+"lon": 10.8125991,
+"name": "Frich`s Motell og Spiseri Rudshøgda",
+"desc": "Overnatting i veikro med tradisjonell norsk mat",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/frich-s-motell-og-spiseri-rudshogda"
+},
+{
+"lat": 60.9099538,
+"lon": 10.8141088,
+"name": "OBS Rudshøgda",
+"desc": "Hypermarked på Rudshøgda, med matbutikk, apotek, vinmonopol m.m..",
+"sym": "Shopping Center",
+"type": "Handel og service",
+"link": "https://www.pilegrimsleden.no/interessepunkter/obs-rudshogda"
+},
+{
+"lat": 60.911072,
+"lon": 10.8088193,
+"name": "Bolstad Restaurant",
+"desc": "Kafé og spesialbutikk.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kvarstad-sjokolade"
+},
+{
+"lat": 60.9127172,
+"lon": 10.7918493,
+"name": "Prøysenstua",
+"desc": "Prøysenstua",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/proysenstua"
+},
+{
+"lat": 60.9123175,
+"lon": 10.7912418,
+"name": "Prøysenhuset",
+"desc": "Prøysenhuset",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/proysenhuset-museum"
+},
+{
+"lat": 60.8986901,
+"lon": 10.7629387,
+"name": "Fru G - Hage, interiør og kafé",
+"desc": "Kaféen byr på en unik og sjarmerende atmosfære.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/velkommen-innom-denne-idylliske-kafeen"
+},
+{
+"lat": 60.8998924,
+"lon": 10.7533214,
+"name": "Bautasteinen ved Mariendal",
+"desc": "Bautasteinen ved Mariendal",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/bautasteinen-ved-mariendal"
+},
+{
+"lat": 60.9018402,
+"lon": 10.735729,
+"name": "Sveinhaug gård",
+"desc": "Sveinhaug gård ligger i hjertet av det gamle Ringsaker, vakkert plassert med utsikt over Mjøsa. Gården har mer enn tusen års historie, og dagens ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sveinhaug-gard"
+},
+{
+"lat": 60.902781,
+"lon": 10.7247356,
+"name": "Ringsaker kirke",
+"desc": "Ringsaker kirke er en av landets vakreste og eldste bygninger. Kirken er en steinbasilika og tradisjonen knytter den til Olav den Helliges ...",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ringsaker-kirke-viet-til-olav-den-hellige"
+},
+{
+"lat": 60.9024796,
+"lon": 10.7238972,
+"name": "Pilegrimsstuggua, Ringsaker kirke",
+"desc": "Overnatting på sovesal",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsstuggua"
+},
+{
+"lat": 60.8862349,
+"lon": 10.6767511,
+"name": "Stokke Nedre",
+"desc": "Stokke Nedre har flotte muligheter for overnatting. Overnattingsgjester kan bestille frokostkurv eller komme til felles frokostbord i hovedbygningen.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stokke-nedre"
+},
+{
+"lat": 60.9071478,
+"lon": 10.6966529,
+"name": "Stein Naturreservat",
+"desc": "I tillegg til alle kulturminnene, er deler av Steinsodden fredet som naturreservat.",
+"sym": "Park",
+"type": "Naturområde",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stein-naturreservat"
+},
+{
+"lat": 60.888932,
+"lon": 10.675664,
+"name": "Sveastranda Camping",
+"desc": "Pilegrimsherberge. Rolig camping i idylliske omgivelser 12 km nord for Gjøvik",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sveastranda-camping"
+},
+{
+"lat": 60.9064272,
+"lon": 10.6905341,
+"name": "Mjøskastellet på Steinsholmen",
+"desc": "Mjøskastellet på Steinsholmen",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/mjoskastellet-pa-steinsholmen"
+},
+{
+"lat": 60.9158586,
+"lon": 10.7003821,
+"name": "Steinvik Camping",
+"desc": "Campingplass og hytter ved Mjøsa.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/steinvik-camping-og-hyttegrend"
+},
+{
+"lat": 60.9228367,
+"lon": 10.6909741,
+"name": "Båthavna i Moelv",
+"desc": "I båthavnen i Moelven er det satt ut benker og bord.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/bathavna-i-moelv"
+},
+{
+"lat": 60.924361,
+"lon": 10.6856074,
+"name": "Pilegrimsbåten Skibladner – anløpssted Moelv",
+"desc": "Nyt den langsomme reises kunst om bord på DS Skibladner",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbaten-skibladner-anlopssted-moelv"
+},
+{
+"lat": 60.9297743,
+"lon": 10.700353,
+"name": "Vanntårnet",
+"desc": "Restaurant, kafé og sportsbar i Moelv",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/vanntarnet"
+},
+{
+"lat": 60.9289652,
+"lon": 10.7017866,
+"name": "China House Wei Chen",
+"desc": "Tradisjonell kinesisk restaurant i Moelv",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/china-house"
+},
+{
+"lat": 60.9299461,
+"lon": 10.6986515,
+"name": "Moelv",
+"desc": "Moelv er en småby i Ringsaker kommune, og ligger ved utløpet av Moelva ved Mjøsa.",
+"sym": "Shopping Center",
+"type": "Handel og service",
+"link": "https://www.pilegrimsleden.no/interessepunkter/moelv-1"
+},
+{
+"lat": 60.9297495,
+"lon": 10.6994573,
+"name": "Moelv stasjon",
+"desc": "Moelv stasjon ligger i sentrum av Moelv, ca 2 km fra leden. Herfra kan du ta toget mot Lillehammer og Trondheim, eller mot Oslo S. Det er jevnlige ...",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/moelv-stasjon"
+},
+{
+"lat": 60.931983,
+"lon": 10.6851482,
+"name": "Funn av moelvtillitt (like nord for Moelv)",
+"desc": "Dette området er fredet på grunn av forekomsten av Moelvtillitt (forsteinet morene), en bergart uten sidestykke i det geologiske Oslofeltet.",
+"sym": "Park",
+"type": "Naturområde",
+"link": "https://www.pilegrimsleden.no/interessepunkter/funn-av-moelvtillitt-like-nord-for-moelv"
+},
+{
+"lat": 60.9446809,
+"lon": 10.6880455,
+"name": "Tolvsteinsringen",
+"desc": "Tolvsteinsringen",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tolvsteinsringen"
+},
+{
+"lat": 60.945963,
+"lon": 10.636332,
+"name": "Honne Hotell og Konferansesenter",
+"desc": "Overnatting på hotell med utsikt over Mjøsa",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/honne-hotell-og-konferansesenter"
+},
+{
+"lat": 60.957645,
+"lon": 10.622122,
+"name": "Vertshuset V-E6",
+"desc": "Mat og overnatting ved leden",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/vertshuset-v-e6"
+},
+{
+"lat": 60.9649343,
+"lon": 10.673564,
+"name": "Ringen Rehabiliteringssenter",
+"desc": "Ringen Rehabiliteringssenter ligger vakkert til langs pilegrimsleden, i høyden nord for Moelv sentrum.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ringen-rehabiliteringssenter"
+},
+{
+"lat": 60.9790709,
+"lon": 10.6723083,
+"name": "Tjelde herberge",
+"desc": "Velkommen til en vakker og fredelig perle med flott utsikt over Mjøsa",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tjelde-herberge"
+},
+{
+"lat": 60.9927932,
+"lon": 10.6753465,
+"name": "Rasteplass",
+"desc": "Etter stigningen fra Vea og opp i høyden kan det være godt med en liten hvil. Ved forsamlingslokalet finner du benk og bord.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass"
+},
+{
+"lat": 60.9975877,
+"lon": 10.6092272,
+"name": "Kløvstadhøgda naturreservat",
+"desc": "I den bratte lia nordøst for garden Havik ligger Kløvstadhøgda naturreservat. Her finner du også benk og bord dersom du trenger en hvil eller bare ...",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/klovstadhogda-naturreservat"
+},
+{
+"lat": 61.01231,
+"lon": 10.588852,
+"name": "Velkommen til Olasvehaugen i Brøttum",
+"desc": "Olasvehaugen er en trivelig gård som ligger helt inntil pilegrimsleden. Her kan du senke skuldrene, nyte den gode atmosfæren, lange solgangen og den ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/olasvehaugen"
+},
+{
+"lat": 61.0245197,
+"lon": 10.5536841,
+"name": "Brøttum Camping",
+"desc": "Overnatting i hytter eller i telt i vakkert kulturlandskap nær Pilegrimsleden",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/brottum-camping"
+},
+{
+"lat": 61.0296048,
+"lon": 10.5525742,
+"name": "Joker Brøttum",
+"desc": "Matbutikk med post- og banktjeneste i sentrum av Brøttum. Her finner du benker og bord dersom du trenger en liten rast.",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/joker-brottum"
+},
+{
+"lat": 61.0282621,
+"lon": 10.5496928,
+"name": "Brøttum Kirke",
+"desc": "Brøttum kirke ligger i Brøttum sokn i Ringsaker prosti.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/brottum-kirke"
+},
+{
+"lat": 61.0364407,
+"lon": 10.4874372,
+"name": "Brynn i Bergsengroa",
+"desc": "I Bergsengroa i Brøttum ligger det tidligere hagebruket Brynn.  Her kan du hvile i idylliske omgivelser, med flott utsikt utover Mjøsa.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/overnatting-pa-brynn-i-bergsengroa-i-brottum"
+},
+{
+"lat": 61.0224513,
+"lon": 10.4576106,
+"name": "Furuodden Camping",
+"desc": "Nydelig lokalisert campingplass ved Mjøsa på Biristrand",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/furuodden-camping"
+},
+{
+"lat": 61.0296336,
+"lon": 10.440368,
+"name": "Audenhus - Pilegrimsherberge på Vingrom",
+"desc": "Audenhus er en gammel gård som ligger idyllisk til mellom Biristrand og Vingrom rett ved leden på vestsiden av Mjøsa.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/audenhus-pilegrimsherberge-pa-vingrom"
+},
+{
+"lat": 61.0535293,
+"lon": 10.4693982,
+"name": "Olavskilden i Brøttum",
+"desc": "St. Olavskilden i Brøttum",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/olavskilden-i-brottum"
+},
+{
+"lat": 61.0469041,
+"lon": 10.4334176,
+"name": "Rema 1000 Vingrom",
+"desc": "Dagligvarebutikk i Vingrom. Post i butikk.",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/joker-vingrom"
+},
+{
+"lat": 61.0723821,
+"lon": 10.4300553,
+"name": "Vingrom kirke, Røyne kirkested og Hovgårdene",
+"desc": "Vingrom kirke fra 1908.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/vingrom-kirke-royne-kirkested-og-hovgardene"
+},
+{
+"lat": 61.10498,
+"lon": 10.444487,
+"name": "Pilegrimsbåten Skibladner – anløpssted Lillehammer",
+"desc": "Nyt en langsomme reises kunst om bord på Skibladner, verdens eldste hjuldamper i rutefart.",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbaten-skibladner-anlopssted-lillehammer"
+},
+{
+"lat": 61.1073933,
+"lon": 10.4538984,
+"name": "Tankeplass - \"Inverted Bridge\"",
+"desc": "Kunstverket \"Inverted Bridge\" finner du på Vingnesbrua. Det er skapt av kunstnerduoen L+S: Lutz-Rainer Müller og Stian Ådlandsvik.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tankeplass-vingesbrua-og-lillehammer"
+},
+{
+"lat": 61.1116005,
+"lon": 10.4644867,
+"name": "Lillehammer kirke",
+"desc": "Langkirke i mur fra 1882",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/lillehammer-kirke"
+},
+{
+"lat": 61.1114161,
+"lon": 10.4768586,
+"name": "Maihaugen",
+"desc": "Maihaugen på Lillehammer er et av landets vakreste friluftsmuseer. Museet kan friste med 200 historiske bygninger, spennende utstillinger og gode ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/maihaugen"
+},
+{
+"lat": 61.11465,
+"lon": 10.461495,
+"name": "Lillehammer Vandrerhjem Stasjonen",
+"desc": "HI Lillehammer vandrehjem - Stasjonen. Vandrehjem midt i Lillehammer",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/lillehammer-vandrerhjem-stasjonen"
+},
+{
+"lat": 61.11491,
+"lon": 10.46148,
+"name": "Lillehammer stasjon",
+"desc": "Lillehammer stasjon ligger rett nedenfor Pilegrimsleden. Herfra er det ca 415 km til pilegrimsmålet Nidardomen.",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/lillehammer-stasjon"
+},
+{
+"lat": 61.1159737,
+"lon": 10.4709911,
+"name": "Øvergaard i Lillehammer tilbyr overnatting i sentrum for pilegrimer",
+"desc": "Øvergaard - Bed and Breakfast i Lillehammer sentrum",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/overgaard-i-lillehammer-tilbyr-overnatting-i-sentrum-for-pilegrimer"
+},
+{
+"lat": 61.120206,
+"lon": 10.478296,
+"name": "Birkebeineren Hotel & Apartments",
+"desc": "Overnatting i rolige omgivelser i Olympiaparken",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/birkebeineren-hotel-apartments"
+},
+{
+"lat": 61.122973,
+"lon": 10.468161,
+"name": "Bjerkebæk - Sigrid Undsets hjem",
+"desc": "Besøk Nobelprisvinner Sigrid Undsets hjem",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/bjerkebaek-sigrid-undsets-hjem"
+},
+{
+"lat": 61.1425462,
+"lon": 10.4409719,
+"name": "Skurva bru",
+"desc": "Pilegrimsleden ut fra Lillehammer sentrum følger Gamleveien. Etter ca. en kilometer langs denne kommer du til Skurva bru.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/skurva-bru"
+},
+{
+"lat": 61.225706,
+"lon": 10.43581,
+"name": "Hunderfossen familiepark",
+"desc": "Eventyraktig og aktivitetsfylt park for hele familien",
+"sym": "",
+"type": "Aktivitet",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hunderfossen-familiepark"
+},
+{
+"lat": 61.225709,
+"lon": 10.43614,
+"name": "Hunderfossen Turistsenter",
+"desc": "Overnatting på hotell, hytte eller leilighet med god standard",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hunderfossen-turistsenter"
+},
+{
+"lat": 61.23446,
+"lon": 10.46146,
+"name": "Kaldor Gård - overnatting og utsikt i Hafjell",
+"desc": "Kaldor gård - pilegrimsovernatting med lang historie og utsikt.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kaldor-gard-overnatting-og-utsikt-i-hafjell"
+},
+{
+"lat": 61.2441965,
+"lon": 10.4577559,
+"name": "Nermo Herberge - idyllisk herberge tilknyttet Nermo Hotell i Øyer",
+"desc": "Nermo Herberge er det gamle hovedhuset på Nermo Gård, liggende på tunet rett ved Nermo Hotell — kun 150 meter fra Gudbrandsdalsleden.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/nermo-herberge-idyllisk-herberge-tilknyttet-nermo-hotell-i-oyer"
+},
+{
+"lat": 61.2445343,
+"lon": 10.4566724,
+"name": "Nermo Hotell & Leiligheter",
+"desc": "Nermo Hotell er et familiedrevet hotell med historie",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/nermo-hotell-hytter"
+},
+{
+"lat": 61.2888342,
+"lon": 10.3749132,
+"name": "Skjønsberg Gard - Pilegrimsovernatting i Øyer",
+"desc": "Skjønsberg Gard, pilegrimsovernatting med kafe under Skjønsbergaksla. Overnatt på en historisk gard og hør om segn og overtru.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/skjonsberg-gard-pilegrimsovernatting-i-oyer"
+},
+{
+"lat": 61.2952471,
+"lon": 10.3207402,
+"name": "Tankeplass - \"M.A.U.R.\"",
+"desc": "Skulpturen M.A.U.R. er laget av kunstneren Erik Pirolt. Den står langs Pilegrimsleden ved Kløv i Øyer kommune.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tankeplass-kunst-og-hvile-langs-pilegrimsleden"
+},
+{
+"lat": 61.2996559,
+"lon": 10.3201532,
+"name": "Stalsbergsvea",
+"desc": "Stalsbergsvea - Overnatting med flott utsikt",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stalsbergsvea"
+},
+{
+"lat": 61.3142298,
+"lon": 10.3006571,
+"name": "Tretten",
+"desc": "Tettstedet Tretten er administrerende senter i Øyer kommune",
+"sym": "",
+"type": "Sted",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tretten"
+},
+{
+"lat": 61.3212829,
+"lon": 10.3262794,
+"name": "Kjørkjehaugen",
+"desc": "Kjørkjehaugen er et gammelt kirkested som i dag brukes som friluftskirke.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kjorkjehaugen"
+},
+{
+"lat": 61.3249425,
+"lon": 10.3319628,
+"name": "Borkerud Pilegrimsgård",
+"desc": "Borkerud Pilegrimsgård er et pilegrimssted som tilbyr rekreasjon, refleksjon og hvile",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/borkerud-pilegrimsgard"
+},
+{
+"lat": 61.356544,
+"lon": 10.307185,
+"name": "Glomstad Gjestehus",
+"desc": "Overnatting med panoramautsikt over Gudbrandsdalen",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/glomstad-gjestehus"
+},
+{
+"lat": 61.366904,
+"lon": 10.283343,
+"name": "Mageli Camping og Hytter",
+"desc": "Overnatting i koselig hytte i flotte omgivelser",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/mageli-camping-og-hytter"
+},
+{
+"lat": 61.3687976,
+"lon": 10.2864218,
+"name": "Rolla bru",
+"desc": "Rolla bru er ei steinvhvelvingsbru og er en del av kogevegen i Øyer.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rolla-bru"
+},
+{
+"lat": 61.4540748,
+"lon": 10.2139943,
+"name": "Nordrum Gård",
+"desc": "Overnatting på Nordrum Gård",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/nordrum-gard"
+},
+{
+"lat": 61.4577147,
+"lon": 10.1987808,
+"name": "Tromsa bru",
+"desc": "Tromsa bru Krysningssted for veifarende i mange hundre år og et spektakulært syn.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tromsa-bru"
+},
+{
+"lat": 61.4933686,
+"lon": 10.1809651,
+"name": "Tankeplass - kunst langs Pilegrimsleden - Høgkleiva",
+"desc": "Tankeplass Høgkleiva - Kunstverket: Hovudet, Klokkeporten og Falkesteinen \nKunstverket er en tredelt skulpturell fortelling. Skulpturene er knyttet ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tankeplass-kunst-langs-pilegrimsleden"
+},
+{
+"lat": 61.4933252,
+"lon": 10.1810386,
+"name": "Tankeplass - \"Hovudet, Klokkeporten og Falkesteinen\"",
+"desc": "Kunstprosjekt på Høgkleiva bestående av tre installasjoner laget av kunstneren Ånond Versto: Hovudet, Klokkeporten og Falkesteinen.",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tankeplass-room-for-reflection-hogkleiva"
+},
+{
+"lat": 61.4945035,
+"lon": 10.1800112,
+"name": "Høgkleiva bygdeborg",
+"desc": "Høgkleiva er et kulturminne langs pilegrimsleden med vardested,  fangstanlegg og bygdeborg.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hogkleiva-bygdeborg"
+},
+{
+"lat": 61.5015145,
+"lon": 10.1688644,
+"name": "ELSTAD CAMPING - I VAKRE OMGIVELSER VED GUDBRANDSDALSLÅGEN",
+"desc": "Elstad camping ligger rett ved Ringebu Stavkirke. Overnatting i vakre omgivelser midt i Gudbrandsdalen 800 m fra leden",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/elstad-camping-i-vakre-omgivelser-ved-gudbrandsdalslagen"
+},
+{
+"lat": 61.5015144,
+"lon": 10.1689251,
+"name": "Elstad Camping",
+"desc": "Elstad Camping ligger rett ved Gudbrandsdalslågen i vakre omgivelser.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/elstad-camping-camping-site-on-the-riverbank-of-gudbrandsdalslagen"
+},
+{
+"lat": 61.5058856,
+"lon": 10.1774168,
+"name": "Klokkargården Halstad",
+"desc": "Klokkargården Halstad er en gammel gård som ligger ved leden før Ringebu Stavkirke.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/klokkargarden-halstad"
+},
+{
+"lat": 61.5090688,
+"lon": 10.1698167,
+"name": "Gildesvollen Pilegrimsherberge - overnatting på en historisk plass",
+"desc": "Gildesvollen ligger rett ved Ringebu Stavkirke. Her finner du hvile, ro og stillhet i historiske omgivelser. Åpent 1 mai - 30 september",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gildesvollen-pilegrimsherberge"
+},
+{
+"lat": 61.5093189,
+"lon": 10.1732686,
+"name": "Ringebu Stavkirke",
+"desc": "Den spektakulære stavkirken i Ringebu er av de største i Norge",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ringebu-stavkirke"
+},
+{
+"lat": 61.5090228,
+"lon": 10.1701741,
+"name": "Gildesvollen - gammel kultplass",
+"desc": "Gildesvollen er en kulturhistorisk plass med en tusenårig historie",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gildesvollen-gammel-kultplass"
+},
+{
+"lat": 61.5111157,
+"lon": 10.1730618,
+"name": "Ringebu Prestegard",
+"desc": "Kunstutstilling i Ringebu Prestegard fra 1743",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ringebu-prestegard"
+},
+{
+"lat": 61.5291805,
+"lon": 10.138793,
+"name": "Ringebu togstasjon",
+"desc": "Ringebu togstasjon - tog, buss og taxi",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ringebu-togstasjon"
+},
+{
+"lat": 61.5275291,
+"lon": 10.1347539,
+"name": "Bittes Gjestehus",
+"desc": "Bittes gjestehus tilbyr overnatting for pilegrimer. Overnattingsstedet ligger i nærheten av Ringebu sentrum.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/bittes-gjestehus"
+},
+{
+"lat": 61.53092,
+"lon": 10.138841,
+"name": "Jonsgård Seng & Frokost",
+"desc": "Sveitserstil sentralt i Ringebu",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/jonsgard-seng-frokost"
+},
+{
+"lat": 61.5413047,
+"lon": 10.1250091,
+"name": "Hos Margit",
+"desc": "Hos Margit byr på overnatting litt ovenfor Ringebu sentrum i et lite byggefelt. Her er det en rolig atmosfære og du kan nyte morgen- og ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hos-margit-herberge-ovenfor-ringebu-sentrum"
+},
+{
+"lat": 61.5565497,
+"lon": 10.0611854,
+"name": "Bersveinhølen",
+"desc": "Spektakulært middelalderbrosted",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/bersveinholen"
+},
+{
+"lat": 61.55044,
+"lon": 10.04844,
+"name": "Heimtun Camping. Hytter og teltplass",
+"desc": "Heimtun Camping er en camping plass ca 7 km nord for Ringebu og 0,7 km fra leden, Frya. Tilbyr overnatting i hytter eller teltplass.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/heimtun-camping-hytter-og-teltplass"
+},
+{
+"lat": 61.551186,
+"lon": 10.0430918,
+"name": "Gapahuk Frya",
+"desc": "Gapahuk på Frya",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gapahuk-frya"
+},
+{
+"lat": 61.5483545,
+"lon": 9.9663806,
+"name": "Pilegrimssenter Dale-Gudbrand",
+"desc": "Pilegrimssenter Dale-Gudbrand ligger midt i Gudbrandsdalen og halvveis mellom Oslo og Trondheim. Velkommen innom for en hyggelig prat eller for ...",
+"sym": "Information",
+"type": "Pilegrimssenter",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimssenter-dale-gudbrand"
+},
+{
+"lat": 61.5484761,
+"lon": 9.9664631,
+"name": "Dale-Gudbrand Gård",
+"desc": "Dale-Gudbrands Gård er Oppland sit tusenårssted og tilbyr overnatting med frokost. Det er også muligheter for middagservering.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/dale-gudbrand-gard"
+},
+{
+"lat": 61.5485334,
+"lon": 9.9665523,
+"name": "Pilegrimssenter Dale-Gudbrand",
+"desc": "Informasjon og overnatting på historiske Dale-Gudbrands Gard",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimssenter-dale-gudbrands-gard"
+},
+{
+"lat": 61.5586065,
+"lon": 9.9421696,
+"name": "Sør-Fron kirke",
+"desc": "\"Gudbrandsdalsdomen\" er Gudbrandsdalens største kirke og en av de flotteste 1700-tallskirkene i Norge",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sor-fron-kirke"
+},
+{
+"lat": 61.5759382,
+"lon": 9.892436,
+"name": "Sygard Grytting - middelalderloft",
+"desc": "Overnatt på pilegrimsloft fra 1300-tallet på denne flotte storgården",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sygard-grytting-middelalderloft"
+},
+{
+"lat": 61.59088,
+"lon": 9.840654,
+"name": "Øvre Skar ubetjent herberge med fantastisk utsikt",
+"desc": "Øvre Skar ligger på leden mellom Hundorp og Vinstra ca 12 km fra Pilegrimssenter Dale-Gudbrand. Selvhushold og enkel overnatting.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ovre-skar"
+},
+{
+"lat": 61.5904745,
+"lon": 9.8321629,
+"name": "Gapahuk i Skar",
+"desc": "Gapahuk i Skar, høyt oppe i lia.",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gapahuk-i-skar"
+},
+{
+"lat": 61.5940066,
+"lon": 9.7943402,
+"name": "Per Gynt-gården",
+"desc": "Opplev hjemmet til den historiske Per Gynt og 500 år med norsk historie",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/per-gynt-garden"
+},
+{
+"lat": 61.59415,
+"lon": 9.755116,
+"name": "Vinstra",
+"desc": "Administrasjonssenter i Nord-Fron og opphavsplass for skikkelsen Per Gynt.",
+"sym": "",
+"type": "Sted",
+"link": "https://www.pilegrimsleden.no/interessepunkter/vinstra"
+},
+{
+"lat": 61.595462,
+"lon": 9.74704,
+"name": "Vinstra stasjon",
+"desc": "Med Vinstra som startsted, er det ca. 300 km til pilegrimsmålet Trondheim og man må beregne ca. 16 dagers vandring.",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/vinstra-stasjon"
+},
+{
+"lat": 61.617993,
+"lon": 9.7463869,
+"name": "Støslia - Outdoor shelter",
+"desc": "Søslia - Outdoor shelter for a time to rest",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stoslia-outdoor-shelter"
+},
+{
+"lat": 61.6188219,
+"lon": 9.7456455,
+"name": "Tankeplass - \"Reiser og Ruiner\"",
+"desc": "Tankeplass - kunstverk langs pilegrimsleden, et sted for hvile, refleksjon og kunst",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tankeplass-reiser-og-ruiner-kunstverk-pa-pilegrimsleden"
+},
+{
+"lat": 61.66657,
+"lon": 9.693804,
+"name": "Kirketeigen Rom og Camping",
+"desc": "Kirketeigen camping Overnatting i rolige omgivelser",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kirketeigen-rom-og-camping"
+},
+{
+"lat": 61.6655823,
+"lon": 9.6935463,
+"name": "Kvam kirke",
+"desc": "Kvam kirke ligger midt i Kvam sentrum og er nærmeste nabo til pilegrimsherberget Kirketeigen.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kvam-kirke"
+},
+{
+"lat": 61.6664174,
+"lon": 9.6881819,
+"name": "Kvam",
+"desc": "Tettsted i Nord-Fron kommune i Oppland",
+"sym": "Shopping Center",
+"type": "Handel og service",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kvam"
+},
+{
+"lat": 61.6805397,
+"lon": 9.5678257,
+"name": "Dalum herberge tilbyr enkel overnatting til pilegrimer",
+"desc": "Dalum herberge ligger idylisk til oppunder berget mellom Kvam og Sjoa.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/dalum-herberge-tilbyr-enkel-overnatting-til-pilegrimer"
+},
+{
+"lat": 61.7079031,
+"lon": 9.5521787,
+"name": "Varphaugen Gård",
+"desc": "Overnatting på historisk pilegrimssted",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/varphaugen-gard"
+},
+{
+"lat": 61.771565,
+"lon": 9.533585,
+"name": "Thon Hotell Otta",
+"desc": "Flott hotell i sentrum av Otta med hjemmekoselig atmosfære",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/thon-hotell-otta"
+},
+{
+"lat": 61.7723312,
+"lon": 9.5364976,
+"name": "Dølakjøtt håndverksbakeri - kvalitet og mattradisjon",
+"desc": "Dølakjøtt håndverksbakeri - møte med lokal matkultur underveis på vandringen",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/dolakjott-handverksbakeri-kvalitet-og-mattradisjon"
+},
+{
+"lat": 61.7719774,
+"lon": 9.5249291,
+"name": "Killi Pensjonat tilbyr overnatting i Otta sentrum",
+"desc": "Killi Pensjonat tilbyr overnatting i Otta sentrum",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/killi-pensjonat-tilbyr-overnatting-i-otta-sentrum"
+},
+{
+"lat": 61.7724125,
+"lon": 9.536047,
+"name": "Otta skysstasjon",
+"desc": "Otta Skysstasjon - transportservice for tog, buss og taxi.",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/otta-skysstasjon"
+},
+{
+"lat": 61.8019849,
+"lon": 9.5529878,
+"name": "Sel kirke",
+"desc": "Sel kirke - korskirke fra 1742",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sel-kirke"
+},
+{
+"lat": 61.84548,
+"lon": 9.43461,
+"name": "Jørundgard Viking- og Middelaldersenter",
+"desc": "Jørundgard viking- og middelaldersenter tilbyr overnatting for pilegrimer i historiske omgivelser.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/jorundgard-middelaldersenter"
+},
+{
+"lat": 61.84607,
+"lon": 9.43264,
+"name": "Jørundgård kapell",
+"desc": "Kristin Lavransdatters kirke gjenoppbygget.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/jorundgard-kapell"
+},
+{
+"lat": 61.839352,
+"lon": 9.4086146,
+"name": "ØYGARDEN PILEGRIMSHERBERGE",
+"desc": "Ved foten av Rondane, i Kristin Lavransdatters rike, ligger gården Øygarden. Et historisk tun fra 1700-tallet.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oygarden-pilegrimsherberge"
+},
+{
+"lat": 61.8496705,
+"lon": 9.4208622,
+"name": "Nord-Sel kirke",
+"desc": "Bygget i 1932 i bygdas gamle sentrum: Sel.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/nord-sel-kirke-1"
+},
+{
+"lat": 61.8502323,
+"lon": 9.4179869,
+"name": "Laurgard",
+"desc": "Gammel skyss-stasjon besøkt av flere betydelige forfattere.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/laurgard"
+},
+{
+"lat": 61.859337,
+"lon": 9.4064,
+"name": "Sandbakken Camping - STENGT 2023",
+"desc": "Sandbakken Camping tilbyr overnatting i hytter og telt.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sandbakken-camping"
+},
+{
+"lat": 61.8945335,
+"lon": 9.3932368,
+"name": "Vegalternativ Vollheim",
+"desc": "Fra her hvor du står, kan du følge hovedtraseen for Pilegrimsleden til den krysser Gudbrandsdalslågen ved Vollheim Camping og Hytter. \nDu kan også ...",
+"sym": "",
+"type": "Sted",
+"link": "https://www.pilegrimsleden.no/interessepunkter/vegalternativ-vollheim"
+},
+{
+"lat": 61.9118008,
+"lon": 9.3607324,
+"name": "Dovreskogen Gjestegård",
+"desc": "Dovreskogen gjestegård har åpnet for overnatting hele året.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/dovreskogen-gjestegard"
+},
+{
+"lat": 61.918608,
+"lon": 9.3582674,
+"name": "Vollheim camping og hytter",
+"desc": "Overnatting langs Gudbrandsdalslågens bredder. Koselig kiosk som selger is.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/vollheim-camping-og-hytter"
+},
+{
+"lat": 61.9286771,
+"lon": 9.3168783,
+"name": "Dovreskogen camping",
+"desc": "Pilegrimsovernatting i hytter",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/dovreskogen-camping"
+},
+{
+"lat": 61.98349,
+"lon": 9.25703,
+"name": "Dovre stasjon",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/dovre-stasjon"
+},
+{
+"lat": 61.9843862,
+"lon": 9.2539898,
+"name": "Dovre",
+"desc": "Bygda Dovre ligger nord i Gudbrandsdalen, ved inngangen til Dovrefjell, og er administrasjonssenter i kommunen med samme navn.",
+"sym": "",
+"type": "Sted",
+"link": "https://www.pilegrimsleden.no/interessepunkter/dovre"
+},
+{
+"lat": 61.986379,
+"lon": 9.2503414,
+"name": "Jetta Kafeteria",
+"desc": "Tradisjonsrik kafeteria med godt utvalg av vegetar- og vegan- retter.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/jetta-kafeteria-pa-dovre"
+},
+{
+"lat": 61.9868288,
+"lon": 9.2483425,
+"name": "Coop prix Dovre",
+"desc": "Siste matbutikk før fjellet - husk å proviantere!\n(NB. Det finnes matvarer for salg på Fokstugu og Snøhetta Camping)",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/coop-marked-dovre"
+},
+{
+"lat": 61.9885219,
+"lon": 9.2479992,
+"name": "Dovre kirke",
+"desc": "Karakteristisk korskirke fra 1736. Det største bygget i Norge kledd med skifer.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/dovre-kirke"
+},
+{
+"lat": 61.9988259,
+"lon": 9.2449776,
+"name": "Olavskilde og Bergsengkirka",
+"desc": "Gammelt kirkested fra middelalder med Olavskilde.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/olavskilde-og-bergsengkirka"
+},
+{
+"lat": 61.999492,
+"lon": 9.220914,
+"name": "Toftemo Turiststasjon",
+"desc": "Spis og overnatt på ærverdig skysstasjon m/svømmebasseng",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/toftemo-turiststasjon"
+},
+{
+"lat": 62.003423,
+"lon": 9.2394376,
+"name": "Tofte gård",
+"desc": "Tofte var kongsgård under Harald Hårfagre, og krongods i middelalderen.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tofte-gard"
+},
+{
+"lat": 62.0158705,
+"lon": 9.2236515,
+"name": "Budsjord historisk gard",
+"desc": "Fredet middelaldergård drevet med tradisjonelt og variert husdyrhold fram til 1950-tallet",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/budsjord-historisk-gard"
+},
+{
+"lat": 62.0334246,
+"lon": 9.2212629,
+"name": "Kongevegen over Dovrefjell",
+"desc": "Første fjellovergang i Norge som ble tilrettelagt for kjøretøy.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kongevegen-over-dovrefjell"
+},
+{
+"lat": 62.066081,
+"lon": 9.2234087,
+"name": "Villrein på Dovrefjell",
+"desc": "Ferdsel langs Pilegrimsleden og Kongevegen over Hardbakken til Fokstugu frarådes mellom 1. april og 18. juni grunnet hensyn til villrein. Alle ...",
+"sym": "Park",
+"type": "Naturområde",
+"link": "https://www.pilegrimsleden.no/interessepunkter/villrein-pa-dovrefjell"
+},
+{
+"lat": 62.0692469,
+"lon": 9.2221642,
+"name": "Allmannrøysa",
+"desc": "Påkastrøys på toppen av Hardbakken, 1210 m.o.h.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/allmannroysa"
+},
+{
+"lat": 62.1217073,
+"lon": 9.2728043,
+"name": "Fokstumyra naturreservat",
+"desc": "Et eldorado for fuglekikkere fra hele verden",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/fokstumyra-naturreservat"
+},
+{
+"lat": 62.1140805,
+"lon": 9.2871092,
+"name": "Fokstugu Fjellstue",
+"desc": "Fokstugu Fjellstue - Bemannet fra 19. juni – 30. august, og åpent for selvbetjening fra 31. august til 28 september etter avtale. Se under for mer ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/fokstugu-fjellstue"
+},
+{
+"lat": 62.1123713,
+"lon": 9.2902976,
+"name": "Vegalternativ Fokstugu Fjellstue - Dovrefjell Lodge (Furuhaugli)",
+"desc": "Du kan følge den originale Pilegrimsleden (oransje) til høyre. Alternativt kan du gå rett frem og følge en enklere og tørrere alternativ rute langs ...",
+"sym": "",
+"type": "Sted",
+"link": "https://www.pilegrimsleden.no/interessepunkter/alternative-way-fokstugu-fjellstue-dovrefjell-lodge-furuhaugli"
+},
+{
+"lat": 62.1535067,
+"lon": 9.3706512,
+"name": "Dovrefjell Lodge (Furuhaugli)",
+"desc": "Overnatting i naturskjønne omgivelser",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/furuhaugli-turisthytter"
+},
+{
+"lat": 62.174608,
+"lon": 9.428866,
+"name": "Dovregubbens Hall",
+"desc": "Dra 100 år tilbake til Dovregubbens Hall",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/dovregubbens-hall"
+},
+{
+"lat": 62.1700203,
+"lon": 9.4746219,
+"name": "Pilegrimsbenk Avsjøen sør",
+"desc": "",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbenk-avsjoen"
+},
+{
+"lat": 62.1734932,
+"lon": 9.4810186,
+"name": "Pilegrimsbenk Avsjøen nord",
+"desc": "Pilegrimsbenk for hvilepause og matpakke",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbenk"
+},
+{
+"lat": 62.1957542,
+"lon": 9.5476985,
+"name": "Hageseter Turisthytte",
+"desc": "Sov godt i frisk fjelluft. Moderne hytter med dusj og toalett, midt på vakre Dovrefjell.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hageseter-turisthytte"
+},
+{
+"lat": 62.1963247,
+"lon": 9.5649719,
+"name": "Vesle-Hjerkinn",
+"desc": "Sælehuset på Dovrefjell er det første tilrettelagte overnattingsstedet på fjellovergangen. Stedet forteller om kongelig kappestrid, bygging av ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/vesle-hjerkinn"
+},
+{
+"lat": 62.2149902,
+"lon": 9.578362,
+"name": "Gapahuk ved Hjerkindammen",
+"desc": "Statsskog sin gapahuk ligger flott til ved dammen og er åpen for alle",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gapahuk-ved-hjerkindammen"
+},
+{
+"lat": 62.2221464,
+"lon": 9.5765378,
+"name": "Hjerkinn Fjellstue & Fjellridning",
+"desc": "Hjerkinn Fjellstue på Dovrefjell er Norges eldste familiebedrift. I dag er det 12, 13 og 14 generasjon som ønsker velkommen til skysstasjonen og ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hjerkinn-fjellstue-fjellridning"
+},
+{
+"lat": 62.2219963,
+"lon": 9.5790482,
+"name": "Fjellridning og moskussafari på Hjerkinn Fjellstue",
+"desc": "Ri hest på Dovre og speid etter de forhistoriske moskusene",
+"sym": "",
+"type": "Aktivitet",
+"link": "https://www.pilegrimsleden.no/interessepunkter/fjellridning-og-moskussafari-pa-hjerkinn-fjellstue"
+},
+{
+"lat": 62.2208301,
+"lon": 9.5441801,
+"name": "Basecamp Frich's Hjerkinn",
+"desc": "Overnattingsted med flott beliggenhet, nær Hjerkinn stasjon",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hjerkinnhus-vandrerhjem"
+},
+{
+"lat": 62.2212861,
+"lon": 9.5464122,
+"name": "Pilegrimssenter Dovrefjell (vinter)",
+"desc": "Tips og veiledning før siste etappe til Nidaros",
+"sym": "Information",
+"type": "Pilegrimssenter",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimssenter-dovrefjell"
+},
+{
+"lat": 62.2203336,
+"lon": 9.541622,
+"name": "Hjerkinn",
+"desc": "Hjerkinn er en gammel skysstasjon med tradisjoner tilbake til midt på 1200-tallet.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hjerkinn"
+},
+{
+"lat": 62.2205812,
+"lon": 9.5494045,
+"name": "Snøhetta Camping",
+"desc": "Familiedrevet campingplass med hytter, rom og teltplasser. Kun 10 minutter gange fra jernbanestasjon. Snøhetta camping er et flott utgangspunkt for ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/snohetta-camping"
+},
+{
+"lat": 62.22004,
+"lon": 9.54129,
+"name": "Hjerkinn stasjon",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hjerkinn-stasjon"
+},
+{
+"lat": 62.222509,
+"lon": 9.5677338,
+"name": "Pilegrimssenter Dovrefjell (sommer)",
+"desc": "Åpningstider sommer 2026: Eysteinkyrkja er åpen daglig kl 09:00 - 18:00 i perioden ﻿14. juni - 13.september. \nPilegrimssenteret Dovrefjell er ...",
+"sym": "Information",
+"type": "Pilegrimssenter",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimssenter-dovrefjell-sommer"
+},
+{
+"lat": 62.2225413,
+"lon": 9.569044,
+"name": "Eysteinkyrkja",
+"desc": "Pilegrimskirke på Hjerkinn, Dovrefjell",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/eysteinkyrkja"
+},
+{
+"lat": 62.2557384,
+"lon": 9.601922,
+"name": "Porten",
+"desc": "Det gamle skillet mellom den nordenfjeldske og den søndenfjeldske.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/porten"
+},
+{
+"lat": 62.2787132,
+"lon": 9.5975324,
+"name": "Jøroskloppa rasteplass",
+"desc": "",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/joroskloppa-rasteplass"
+},
+{
+"lat": 62.2801732,
+"lon": 9.5994973,
+"name": "Jøroskloppa",
+"desc": "Historisk Veikryss",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/joroskloppa"
+},
+{
+"lat": 62.3028153,
+"lon": 9.6048769,
+"name": "Kongsvold Fjeldstue",
+"desc": "Kongsvold fjellstue - Norges eldste statseide fjellstue",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kongsvold-fjellstue"
+},
+{
+"lat": 62.3034011,
+"lon": 9.6057522,
+"name": "Kongsvold Fjeldstue",
+"desc": "Kongsvold Fjeldstue er et historisk hotell med tradisjon fra 1100 tallet. De eldste bygningene på stedet er fra 1720. Kongsvold har 32 gjesterom, ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kongsvold-fjeldstue"
+},
+{
+"lat": 62.3072445,
+"lon": 9.6063765,
+"name": "Kongsvoll stasjon",
+"desc": "Flere daglige avganger til Oslo eller til Trondheim. Toalett på venterommet.",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kongsvold-stasjon"
+},
+{
+"lat": 62.30979,
+"lon": 9.61254,
+"name": "Hokleiva rasteplass og informasjonspunkt",
+"desc": "Koselig rasteplass, ca 750 m fra Kongsvold Fjeldstue.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/koselig-rasteplass-og-informasjonspunkt"
+},
+{
+"lat": 62.30979,
+"lon": 9.61254,
+"name": "Uteutstilling",
+"desc": "Velkommen til en unik uteutstilling !\n\nVi har plassert ut seks av de dyrene som bor og lever i - og rundt Drivdalen.\nDet unike er at du må lete etter ...",
+"sym": "",
+"type": "Skulptur eller kunst",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ute-utstilling"
+},
+{
+"lat": 62.3312137,
+"lon": 9.6212176,
+"name": "Vårstigen rasteplass med toalett",
+"desc": "",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-med-toalett"
+},
+{
+"lat": 62.3317539,
+"lon": 9.6219293,
+"name": "Vårstigen",
+"desc": "«det misligste Hovedveistykke i hele Riget»",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/varstigen"
+},
+{
+"lat": 62.354667,
+"lon": 9.636479,
+"name": "Drivstusætra",
+"desc": "En flott rasteplass eller teltplass med tilgang på vann.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/drivstusaetra"
+},
+{
+"lat": 62.3616499,
+"lon": 9.644967,
+"name": "Vårstigåa",
+"desc": "Den gamle seterveien til Vollasetra og Vårstigsetrene følger en rute brukt siden jernalderen",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/varstigaa"
+},
+{
+"lat": 62.3580119,
+"lon": 9.671917,
+"name": "Villrein i Knutshø",
+"desc": "Ferdsel langs Pilegrimsleden fra Vårstigen over Knutshø til Ryphusan frarådes også i den mest sårbare tiden for villreinen. Fra 1. april til 18. juni ...",
+"sym": "Park",
+"type": "Naturområde",
+"link": "https://www.pilegrimsleden.no/interessepunkter/villrein-i-knutsho"
+},
+{
+"lat": 62.3594681,
+"lon": 9.7191085,
+"name": "Haugtjønnene",
+"desc": "Spor etter varder og gravrøyser viser veien over Dovrefjell",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/haugtjonnene"
+},
+{
+"lat": 62.3790904,
+"lon": 9.7729082,
+"name": "Elgsjøhytta (for grupper)",
+"desc": "Meget flott beliggende ved Elgsjøen, i nærheten av Ryphusan, i Oppdal kommune. Passer for grupper. Hytta bookes på inatur.no for kr 1400,-pr natt.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/elgsjohytta-for-grupper"
+},
+{
+"lat": 62.4109763,
+"lon": 9.7178475,
+"name": "Ryin",
+"desc": "Vinstradalen, en tradisjonsrik seterdal kjent for sitt rike planteliv og verdifulle kulturlandskap",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ryin"
+},
+{
+"lat": 62.4205436,
+"lon": 9.7022623,
+"name": "Ryphusan",
+"desc": "Fjøset på Forbregdsetra fungerer nå som en hvileplass for reisende, med tak over hodet, matlagingsfasiliteter og madrasser for overnatting",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ryphusan-2"
+},
+{
+"lat": 62.4209662,
+"lon": 9.7025165,
+"name": "Ryphusan",
+"desc": "Forbregdsætra på Ryphusan er åpen for enkeltvandrere.\nStørre grupper bes benytte seg av andre alternativer.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ryphusan"
+},
+{
+"lat": 62.421698,
+"lon": 9.7018719,
+"name": "Alternativ for overnatting i Ryphusan - transport",
+"desc": "Ryphusan er forbeholdt enkeltvandrere på grunn av kapasitet på overnatting. Kommersielle/organiserte grupper bes benytte andre alternativer. ...",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/alternativ-for-overnatting-i-ryphusan-transport"
+},
+{
+"lat": 62.4722779,
+"lon": 9.6566391,
+"name": "Brustølen",
+"desc": "Brustølen, de eldste setrene i Vinstradalen fra 1657",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/brustolen"
+},
+{
+"lat": 62.4817188,
+"lon": 9.6482727,
+"name": "Limstenberga",
+"desc": "Den kalkrike berggrunnen i Austoella har gitt fruktbare beiteområder og råstoffer til kalkproduksjon, med gamle kalkovner i nærheten",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/limstenberga"
+},
+{
+"lat": 62.4970648,
+"lon": 9.5851056,
+"name": "Magalaupe camping",
+"desc": "Magalaupe Camping ligger langs den alternative ruten gjennom Drivdalen. Magalaupe kan tilby en unik opplevelse i vakre omgivelser. Med sitt fokus på ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/magalaupe-camping"
+},
+{
+"lat": 62.5172497,
+"lon": 9.6307397,
+"name": "Mikaelskapellet på Rise",
+"desc": "Nytt kapell for pilegrimer, vigslet på Mikaelsdagen, 29. september 2012.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/mikaelskapellet-pa-rise"
+},
+{
+"lat": 62.5176092,
+"lon": 9.6306109,
+"name": "Mikaelskapellet, rasteplass",
+"desc": "",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/st-michaels-kapellet-rasteplass"
+},
+{
+"lat": 62.5207054,
+"lon": 9.6256976,
+"name": "Gravfeltet på Rise",
+"desc": "Gravfeltet på Rise ligger i Kalvtrøa på Trenga, like sør for Risjære. Funn som er gjort her skriver seg fra ca. år 300 til år 1000. Gravfeltet besto ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gravfeltet-pa-rise"
+},
+{
+"lat": 62.521779,
+"lon": 9.6250838,
+"name": "Risjære herberge",
+"desc": "Koselig tun midt i leia, for rast eller overnatting.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/risjaere-herberge"
+},
+{
+"lat": 62.5254418,
+"lon": 9.6194578,
+"name": "Risegrenda",
+"desc": "Risegrenda, som lå samlet på platået nedenfor gravfeltet frem til 1870-årene, var et sentralt punkt for ferdsel fra Vinstradalen, Risberget og ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/risegrenda"
+},
+{
+"lat": 62.5342769,
+"lon": 9.6247091,
+"name": "Smegarden Camping",
+"desc": "Overnatting i hytte eller et sted å sette opp telt",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/smegarden-camping"
+},
+{
+"lat": 62.5309052,
+"lon": 9.6283373,
+"name": "Plassastoggo",
+"desc": "Plassastoggo ligger på Buvollen der Kongeveien over Dovrefjell krysser elva Vinstra. En gammel stue fra en husmannsplass er restaurert. Den nydelige ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/plasstoggo"
+},
+{
+"lat": 62.533353,
+"lon": 9.6323177,
+"name": "Lo",
+"desc": "Grenda nord for Vinstra, kalt Lo, har gamle røtter og var en gang hjemmet til en veitslehall og et kapell bygget av Håkon Håkonsson på midten av ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/lo"
+},
+{
+"lat": 62.5478528,
+"lon": 9.6287959,
+"name": "Granmo Camping",
+"desc": "Campingplass med en rekke hytter og leiligheter, samt mulighet for å sette opp telt.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/granmo-camping"
+},
+{
+"lat": 62.549796,
+"lon": 9.6347407,
+"name": "Gisingran",
+"desc": "I mange hundre år har Gisingran gard spilt en viktig rolle i å legge til rette for ferdsel over Dovrefjell, særlig ved å motta kongelig støtte i 1270 ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gisingran"
+},
+{
+"lat": 62.5670404,
+"lon": 9.6459851,
+"name": "Krossvegen",
+"desc": "Her kryssar pilegrimsleia E6, kjent som Krossvegen, et navn som stammer fra da den nye vegen rundt 1860 kom, og ikke fra pilegrimstida som noen ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/krossvegen"
+},
+{
+"lat": 62.5888158,
+"lon": 9.6447398,
+"name": "Ålma",
+"desc": "Ålma, en relativt ung bosetning der den gamle kongeveien krysser elva Ålma, utviklet seg til å bli et lokalt senter for handel og næring før veien ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/alma"
+},
+{
+"lat": 62.6013698,
+"lon": 9.6440649,
+"name": "Gravfeltet på Vang",
+"desc": "Norges største gravfelt",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/vangfeltet"
+},
+{
+"lat": 62.6033971,
+"lon": 9.6456,
+"name": "Holvegen",
+"desc": "De gamle ridevegene møters her i veikrysset ved gravfeltet.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/holvegen"
+},
+{
+"lat": 62.6074022,
+"lon": 9.6435048,
+"name": "Oppdal kirke",
+"desc": "Marit på Vang ligger fritt med vidt utsyn. Her var det gamle sentrum i Oppdalsbygda.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oppdal-kirke"
+},
+{
+"lat": 62.6079276,
+"lon": 9.6470261,
+"name": "Raulåna",
+"desc": "En av de mest interessante og verdifulle bygninger vi har i Norge fra 1600-tallet.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/raulana"
+},
+{
+"lat": 62.6075388,
+"lon": 9.6451618,
+"name": "Oppdal kyrkje",
+"desc": "Maret på Vang ligger fritt med vidt utsyn. Her var det gamle sentrum i Oppdalsbygda.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oppdal-kyrkje"
+},
+{
+"lat": 62.6073411,
+"lon": 9.6502876,
+"name": "Flætten",
+"desc": "Moderne skianlegg i Vangslia skaper en visuell kontrast til det historiske kulturlandskapet rundt gamle Vang.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/flaetten"
+},
+{
+"lat": 62.6072198,
+"lon": 9.6538442,
+"name": "Stenan",
+"desc": "Hans M. Arentz grunnla Norges første kursted, «Opdals Sanatorium», på garden Stenan i Oppdal.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stenan"
+},
+{
+"lat": 62.6034618,
+"lon": 9.6530342,
+"name": "Skjørdøla",
+"desc": "Elva Skjørdøla har vært livsnerven for grendene, med kvernbruk og elektrisitetsverk bygget av Rise-brødrene.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/skjordola"
+},
+{
+"lat": 62.6021147,
+"lon": 9.6638775,
+"name": "Gamle kongeveg",
+"desc": "Den gamle riksvegen, i bruk fram til 1862, har siden vært brukt til lokal trafikk.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gamle-kongeveg"
+},
+{
+"lat": 62.592473,
+"lon": 9.687468,
+"name": "Oppdal Gjestetun Hotell",
+"desc": "Moderne komfortable rom midt i Oppdal sentrum",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oppdal-gjestetun"
+},
+{
+"lat": 62.5965253,
+"lon": 9.6900994,
+"name": "Vekve hyttetun",
+"desc": "Overnatting i hytte, Oppdal sentrum",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/vekve-hyttetun"
+},
+{
+"lat": 62.594684,
+"lon": 9.691386,
+"name": "Oppdal",
+"desc": "Vakker fjellbygd med fantastisk natur, i kommune med samme navn",
+"sym": "",
+"type": "Sted",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oppdal"
+},
+{
+"lat": 62.5930413,
+"lon": 9.6928497,
+"name": "Oppdal Turisthotell",
+"desc": "Historisk sjarm og moderne komfort siden 1924.\nOpplev ekte fjellglede ved Oppdal Turisthotell!",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oppdal-turisthotell"
+},
+{
+"lat": 62.59315,
+"lon": 9.69404,
+"name": "Veien til pilegrimsleden via Oppdal museum",
+"desc": "Følg denne veien (rød) for å komme fra stasjonen til pilegrimsleden (oransje)",
+"sym": "",
+"type": "Sted",
+"link": "https://www.pilegrimsleden.no/interessepunkter/veien-til-pilegrimsleden-via-oppdal-museum"
+},
+{
+"lat": 62.59315,
+"lon": 9.69404,
+"name": "Oppdal stasjon",
+"desc": "",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oppdal-stasjon"
+},
+{
+"lat": 62.5994637,
+"lon": 9.7024597,
+"name": "Oppdalsmuseet",
+"desc": "Oppdalsmuseet ligger i naturskjønne omgivelser like ved sentrum. Her kan du få stempel, fylle vann og overnatte i hengekøye !",
+"sym": "Museum",
+"type": "Museum",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oppdalsmuseet"
+},
+{
+"lat": 62.6117061,
+"lon": 9.7374596,
+"name": "IMI Stølen",
+"desc": "Rimelig overnatting i naturskjønne omgivelser",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/imi-stolen"
+},
+{
+"lat": 62.6156865,
+"lon": 9.7304473,
+"name": "Stølen skisenter",
+"desc": "Stølgrenda, et nå populært turistsenter med skiheiser.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stolen-skisenter"
+},
+{
+"lat": 62.6176647,
+"lon": 9.7379483,
+"name": "Eldste kongeveg",
+"desc": "Den gamle kongevegen, nå en vernet kulturminne og idyllisk turveg",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/eldste-kongeveg"
+},
+{
+"lat": 62.6249186,
+"lon": 9.7557765,
+"name": "Guriberget",
+"desc": "En kjent og kjær rasteplass i Oppdal",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/guriberget"
+},
+{
+"lat": 62.6544352,
+"lon": 9.8025084,
+"name": "Stavåa",
+"desc": "Ved Stavåa sto et kapell i middelalderen, nå kjent for verdifulle bronsealderskatter.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stavaa"
+},
+{
+"lat": 62.654533,
+"lon": 9.8022494,
+"name": "Pilegrimsbenk Stavåa",
+"desc": "Du finner benken på venstre side, ved elva, på veg nordover",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbenk-stavaa"
+},
+{
+"lat": 62.657007,
+"lon": 9.881129,
+"name": "Oppdalsporten",
+"desc": "Motell med åtte dobbeltrom og fire leiligheter for selvhushold.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oppdalsporten"
+},
+{
+"lat": 62.6586943,
+"lon": 9.8846054,
+"name": "Stugguhaugen, Fagerhaug",
+"desc": "Enkel overnatting i stabbur fra 1780",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stabbur-i-oppdal-sentrum"
+},
+{
+"lat": 62.670056,
+"lon": 9.87812,
+"name": "Stuggu",
+"desc": "Garden Fjetlid har vært knyttet til ferdsla over Oppdalsskogen siden middelalderen.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stuggu"
+},
+{
+"lat": 62.6700562,
+"lon": 9.8781207,
+"name": "Pilegrimsbenk, Stuggu /Fagerhaug",
+"desc": "Du finner benken på høyre side av veien, på veg nordover!",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/nyhaug-fagerhaug-rasteplass"
+},
+{
+"lat": 62.7268177,
+"lon": 9.9358174,
+"name": "Langklopp Fjellgård",
+"desc": "Langklopp Fjellgård ligger høyt og fritt på 600 moh. med Trollheimen som nabo. Langklopp driver gårdsbruk, er et ridesenter og tar imot pilegrimer. ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/langklopp-fjellgard"
+},
+{
+"lat": 62.7641548,
+"lon": 9.9697226,
+"name": "Gjesteheim Havdal",
+"desc": "En tidligere skole er omgjort til et pensjonat og tar imot pilegrimer og andre gjester",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/havdal-gjesteheim"
+},
+{
+"lat": 62.823006,
+"lon": 10.014242,
+"name": "Berkåk stasjon",
+"desc": "Berkåk er et godt startpunkt hvis du ønsker å gå de siste 100 km til pilegrimsmålet Trondheim og Nidarosdomen, som kvalifiserer til Olavsbrevet.",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/berkak-stasjon"
+},
+{
+"lat": 62.82379,
+"lon": 9.9729,
+"name": "Gammelgrøva",
+"desc": "Holveg ned til Skjephaugen(HULVEG) - Her har du to alternativer. Kort og bratt / glatt eller følge bilvegen ned.",
+"sym": "Information",
+"type": "Turistinformasjon",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gammelgrova"
+},
+{
+"lat": 62.8280738,
+"lon": 10.0091312,
+"name": "Rennebu",
+"desc": "Rennebu er en kommune i Sør-Trøndelag med omtrent 2500 innbyggere",
+"sym": "",
+"type": "Sted",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rennebu"
+},
+{
+"lat": 62.834278,
+"lon": 10.000992,
+"name": "Mjuklia - overnatting på Berkåk",
+"desc": "Overnatting på gjestegård / leirsted",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/mjuklia-overnatting-i-rennebu"
+},
+{
+"lat": 62.8320523,
+"lon": 10.0108865,
+"name": "Berkåk Gjestegård",
+"desc": "Velkommen til Berkåk Gjestegård!\nDu finner oss midt i Berkåk sentrum, i Rennebu Kommune. \nVi er en familiedrevet destinasjon med gjestegård, ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/berkak-gjestegard"
+},
+{
+"lat": 62.839687,
+"lon": 9.9670076,
+"name": "Pilegrimsbenk Eggan - Slipran",
+"desc": "En velfortjent hvil etter en bratt oppstigning fra Skjepphaugen.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbenk-eggan-slipran"
+},
+{
+"lat": 62.8376744,
+"lon": 9.9411829,
+"name": "St. Olavskleiva",
+"desc": "Tre Olavsminner i Rennebu",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/st-olavskleiva"
+},
+{
+"lat": 62.8363881,
+"lon": 9.9313012,
+"name": "Nordstuggu Flå",
+"desc": "Nordstuggu Flå – en ladeplass langs Pilegrimsleden",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/nordstuggu-fla"
+},
+{
+"lat": 62.8476947,
+"lon": 9.8826163,
+"name": "Meslo Herberge",
+"desc": "Bo på et levende gårdsherberge!",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/meslo-herberge"
+},
+{
+"lat": 62.8497628,
+"lon": 9.8581054,
+"name": "Jutulstuggu på Stamnan",
+"desc": "Flott rasteplass med tilgang til wc og vann.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/jutulstuggu-pa-stamnan"
+},
+{
+"lat": 62.87354,
+"lon": 9.85685,
+"name": "Osphaugen utsiktspunkt og rasteplass",
+"desc": "",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/osphaugen-utsiktspunkt"
+},
+{
+"lat": 62.8719012,
+"lon": 9.8428057,
+"name": "Nørgar Voll",
+"desc": "Koselige rom i tradisjonsrikt tun",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/norgar-voll"
+},
+{
+"lat": 62.8768515,
+"lon": 9.839201,
+"name": "Gammelbua - pilegrimsinfo",
+"desc": "Museumsbutikken Rennebu Nedre Handelsforening",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gammelbua-pilegrimsinfo"
+},
+{
+"lat": 62.8752862,
+"lon": 9.8319912,
+"name": "Rennebu kirke",
+"desc": "Y-formen er sjelden, den finnes bare i Norge og Rennebu kirke er en av fem kirker med dette grunnplanet.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rennebu-kirke"
+},
+{
+"lat": 62.9225056,
+"lon": 9.7917186,
+"name": "Orangeriet pilegrimskafeteria",
+"desc": "Orangeriet pilegrimskafeteria tilbyr enkle lunsjretter, toast, kake, vafler, iskrem, kalde og varme drikker. Åpent fra 22.juni 2026",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/orangeriet-pilegrimskafeteria"
+},
+{
+"lat": 62.9226962,
+"lon": 9.7901916,
+"name": "Ry Gjestegård",
+"desc": "Nasjonalromantikk og retro. Hyggelig overnatting med pilegrimskafé langs leden.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ry-herberge"
+},
+{
+"lat": 62.9368578,
+"lon": 9.7696702,
+"name": "Grindal Salomon Lodge",
+"desc": "Nyt oppredd seng og 3-retters middag. Grindal Lodge tar seg av alt.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/grindal-salomon-lodge"
+},
+{
+"lat": 62.9382305,
+"lon": 9.7804137,
+"name": "Pilegrimsbenk langs Tverrdalsvegen",
+"desc": "En pust i bakken langs vegen",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbenk-langs-tverrdalsvegen"
+},
+{
+"lat": 62.9667335,
+"lon": 9.7962856,
+"name": "Jorlia",
+"desc": "Tusen år gammel gård med et særpreget tun.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/jorlia"
+},
+{
+"lat": 62.9913974,
+"lon": 9.765472,
+"name": "Segard Hoel",
+"desc": "Rom til leie i tradisjonsrikt våningshus",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/segard-hoel"
+},
+{
+"lat": 62.9851893,
+"lon": 9.7416467,
+"name": "Å-stuggu",
+"desc": "Trivelig kafé i Å sentrum, som driftes av Å grendalag.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/a-stuggu"
+},
+{
+"lat": 62.9848948,
+"lon": 9.7421944,
+"name": "Coop Prix Å",
+"desc": "Dagligvarebutikk i Å sentrum.",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/coop-marked-a"
+},
+{
+"lat": 63.0019589,
+"lon": 9.7290859,
+"name": "Pilegrimsbenk v/Orkla",
+"desc": "En hvil ved elva før stigning mot Ulberget",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbenk-2"
+},
+{
+"lat": 63.0131113,
+"lon": 9.7356774,
+"name": "Ulberget",
+"desc": "Ulberget er en nydelig gammel husmannsplass hvor man kan hvile og spise niste",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ulberget"
+},
+{
+"lat": 63.0452345,
+"lon": 9.7191238,
+"name": "Meldal kirke",
+"desc": "En ny kirke fra 1988 utformet etter mønster fra den gamle kirken fra 1651.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/meldal-kirke"
+},
+{
+"lat": 63.0457402,
+"lon": 9.7199821,
+"name": "Meldal prestegård",
+"desc": "Norges første potetkjeller",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/meldal-prestegard"
+},
+{
+"lat": 63.0463384,
+"lon": 9.7170317,
+"name": "Prestegårdshagen i Meldal",
+"desc": "Prestegårdshagen i Meldal, kanskje en av de vakreste rasteplassen langs leden",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/prestegardshagen-2"
+},
+{
+"lat": 63.0465353,
+"lon": 9.7088949,
+"name": "Coop Prix Meldal",
+"desc": "Dagligvarebutikk i Meldal sentrum",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/coop-marked-meldal"
+},
+{
+"lat": 63.0459976,
+"lon": 9.7130367,
+"name": "SPAR Meldal",
+"desc": "SPAR Meldal: dagligvarebutikk med ferskvareavdeling.\nHer kan man også ringe og bestille take-away pizza, meny finnes på nettsiden.",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/spar-meldal"
+},
+{
+"lat": 63.047919,
+"lon": 9.712329,
+"name": "Meldal",
+"desc": "Meldal var en kommune i Sør-Trøndelag med cirka 4000 innbyggere. Fra 1. januar 2020 ble Meldal en del av den nye storkommunen Orkland kommune.",
+"sym": "",
+"type": "Sted",
+"link": "https://www.pilegrimsleden.no/interessepunkter/meldal"
+},
+{
+"lat": 63.0465912,
+"lon": 9.7109163,
+"name": "Ner-Grefstad gard",
+"desc": "Koselig bur på tunet, midt i Meldal sentrum, med Oasen Pilegrimsrom. 2 nye rom m/bad.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ner-grefstad-gard"
+},
+{
+"lat": 63.0500774,
+"lon": 9.7127076,
+"name": "Meldal bygdemuseum",
+"desc": "Meldal bygdemuseum",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/meldal-bygdemuseum"
+},
+{
+"lat": 63.0654602,
+"lon": 9.6967996,
+"name": "Rasteplass Kråkhaugen - Olskastet",
+"desc": "Enjoy !",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-krakhaugen-olskastet"
+},
+{
+"lat": 63.077909,
+"lon": 9.6955974,
+"name": "Olskastet",
+"desc": "Olskastet sælehus, ubetjent hytte på pilegrimsleden.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/olskastet"
+},
+{
+"lat": 63.07848,
+"lon": 9.6971512,
+"name": "Olskjelda",
+"desc": "Spor etter Olav den hellige.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/olskjelda"
+},
+{
+"lat": 63.0880382,
+"lon": 9.6976233,
+"name": "Skogheim Pilegrimsherberge",
+"desc": "Overnattingsmulighet ved leden.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/skogheim-pilegrimsherberge"
+},
+{
+"lat": 63.124287,
+"lon": 9.704562,
+"name": "Bergmannshuset",
+"desc": "Overnatting i gruvehistorisk atmosfære",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sans-bergmannskroa"
+},
+{
+"lat": 63.1247456,
+"lon": 9.7031509,
+"name": "Orkla Gjestebolig",
+"desc": "Overnatting i herskapelig gjestebolig fra 1916",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/orkla-gjestebolig"
+},
+{
+"lat": 63.1244102,
+"lon": 9.7053714,
+"name": "Orkla Industrimuseum",
+"desc": "Orkla Industrimuseum tar utgangspunkt i 333 år med bergverksdrift på Løkken Verk, og ivaretar industrielle tekniske kulturminner i Orkland kommune. ...",
+"sym": "Museum",
+"type": "Museum",
+"link": "https://www.pilegrimsleden.no/interessepunkter/orkla-industrimuseum"
+},
+{
+"lat": 63.1249601,
+"lon": 9.7045755,
+"name": "Løkken Verk",
+"desc": "Gruvesamfunn med egen jernbane.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/lokken-verk"
+},
+{
+"lat": 63.1252257,
+"lon": 9.7050457,
+"name": "Thamshavnbanen",
+"desc": "3 dager i uken går det museumstog fra Løkken til Svorkmo.",
+"sym": "",
+"type": "Transport",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tamshavnbanen"
+},
+{
+"lat": 63.1266145,
+"lon": 9.7052383,
+"name": "Coop Extra Løkken Verk",
+"desc": "Dagligvarebutikk og post-i-butikk",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/coop-prix-lokken-verk"
+},
+{
+"lat": 63.1653416,
+"lon": 9.7524691,
+"name": "Svorkmo smeltehytte",
+"desc": "Tre smelteovner og to kirker.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/svorkmo-smeltehytte"
+},
+{
+"lat": 63.16531,
+"lon": 9.7524691,
+"name": "Smeltehytta Svorkmo, rasteplass",
+"desc": "Ta en pust i baken og les om smeltehytta og historien om området",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/smeltehytta-svorkmo-rasteplass"
+},
+{
+"lat": 63.1764144,
+"lon": 9.7727062,
+"name": "Gumdal gård",
+"desc": "Rimelig overnatting i stabbur og masstue",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gumdal"
+},
+{
+"lat": 63.1817883,
+"lon": 9.7981125,
+"name": "Svorkmo skytterhus",
+"desc": "Orkla skytterlag åpner opp sitt klubbhus for vandrende pilegrimer",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/svorkmo-skytterhus"
+},
+{
+"lat": 63.1872883,
+"lon": 9.8565492,
+"name": "Solsjøen - Rasteplass I",
+"desc": "Langs Solsjøen har vi laget 3 rasteplasser. Dette er første mulighet. Vil du ha bord og mer plass eller er klar for et bad, fortsett videre.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/solsjoen-rasteplass-i"
+},
+{
+"lat": 63.1865108,
+"lon": 9.8647779,
+"name": "Solsjøen - Rasteplass II",
+"desc": "Fin rasteplass ved Solsjøen. Fortsett til neste hvis du vil bade eller sette opp telt",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/solsjoen"
+},
+{
+"lat": 63.185352,
+"lon": 9.8646447,
+"name": "Solsjøen - Rasteplass III",
+"desc": "Nydelig rasteplass, hvor du også kan sette opp telt.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-ved-solsjoen"
+},
+{
+"lat": 63.1879637,
+"lon": 9.8919895,
+"name": "Gapahuk på Snøton",
+"desc": "Velkommen til en god rast før leden beveger seg ut i skogen mot Skaun.",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/gapahuk-pa-snoton"
+},
+{
+"lat": 63.1878731,
+"lon": 9.8922229,
+"name": "Snøton - toalett",
+"desc": "Velkommen til Snøton. Velforeningen drifter gapahuken. Kommunen har satt ut piknik-bord og toalett.",
+"sym": "Information",
+"type": "Turistinformasjon",
+"link": "https://www.pilegrimsleden.no/interessepunkter/snoton-toalett"
+},
+{
+"lat": 63.1954941,
+"lon": 9.9281403,
+"name": "Rasteplass ved Meskogsvatnet",
+"desc": "Kun 200 meter fra leden ligger en rasteplass idyllisk plassert ved Meskogsvatnet. En kort avstikker fra leden.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-ved-meskogsvatnet"
+},
+{
+"lat": 63.1951614,
+"lon": 9.9334323,
+"name": "Kvilstein",
+"desc": "",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kvilstein"
+},
+{
+"lat": 63.2024481,
+"lon": 9.9524653,
+"name": "Utedo | Mellingsætra",
+"desc": "Utedo ved Mellingsætra. Vannet er ikke drikkende.",
+"sym": "Information",
+"type": "Turistinformasjon",
+"link": "https://www.pilegrimsleden.no/interessepunkter/utedo-mellingsaetra"
+},
+{
+"lat": 63.2031864,
+"lon": 9.9562788,
+"name": "Mellingsætra",
+"desc": "Velstand på tross av små forhold",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/mellingsætra"
+},
+{
+"lat": 63.2065365,
+"lon": 9.9609652,
+"name": "Rasteplass ved Kvennåa",
+"desc": "Enkel benk ved pilegrimsleden",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/utedo-og-rasteplass"
+},
+{
+"lat": 63.2173301,
+"lon": 10.0000826,
+"name": "Benk ved Syrstadsætra",
+"desc": "Enkel benk ved Syrstadsætra, Like ved er det også et provisorisk skul for regn.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/benk-ved-syrstadsaetra"
+},
+{
+"lat": 63.2380965,
+"lon": 10.0329369,
+"name": "Rasteplass ved Buberg",
+"desc": "Rasteplass ved Buberg som gir ly for regn.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-ved-buberg"
+},
+{
+"lat": 63.2507377,
+"lon": 10.0501674,
+"name": "Servicehus ved Skaun kirke",
+"desc": "Vann, toalett og søppelhåndtering ved Skaun kirke",
+"sym": "Information",
+"type": "Turistinformasjon",
+"link": "https://www.pilegrimsleden.no/interessepunkter/vann-toalett-og-soppelhandtering-ved-skaun-kirke"
+},
+{
+"lat": 63.250999,
+"lon": 10.0515946,
+"name": "Skaun Kirke",
+"desc": "Skaun kirke er en vakker steinkirke fra omkring 1180. Den ligger fint til på Venn omkranset av gule kornåkrer og ikke langt fra kirkeruinene på ...",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/skaun-kirke"
+},
+{
+"lat": 63.2505676,
+"lon": 10.0524452,
+"name": "Skaun menighetshus",
+"desc": "Rimelig overnatting i sovesal like ved Skaun kirke.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/skaun-menighetshus"
+},
+{
+"lat": 63.251,
+"lon": 10.054,
+"name": "Coop Prix Skaun",
+"desc": "Dagligvarebutikk med post og kundetoalett",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/coop-prix-skaun"
+},
+{
+"lat": 63.259138,
+"lon": 10.0595911,
+"name": "Husaby",
+"desc": "Besøk de gamle ruinene til Einar Tambarskjelves hjem",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/husaby"
+},
+{
+"lat": 63.260957,
+"lon": 10.0643979,
+"name": "Skaun bygdemuseum",
+"desc": "Opplev lokal middelalderhistorie på Skaun bygdemuseum",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/skaun-bygdemuseum"
+},
+{
+"lat": 63.2760723,
+"lon": 10.1065542,
+"name": "Lavo og utedo ved Stormyra",
+"desc": "Lavo gir ly for vær og vind. Tilhørende utedo like ved",
+"sym": "Campground",
+"type": "Gapahuk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/lavo-og-utedo-ved-stormyra"
+},
+{
+"lat": 63.2780986,
+"lon": 10.136261,
+"name": "Rasteplass ved Djupdalen",
+"desc": "Nyt utsikten i stille omgivelser",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-ved-djupdalen"
+},
+{
+"lat": 63.299086,
+"lon": 10.159076,
+"name": "Kleivan gård",
+"desc": "Kleivan gård ligger idyllisk til, midt i pilegrimsleden, med utsikt mot Trondheimsfjorden. 28 km før Nidarosdomen. Perfekt for deg som ønsker å ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kleivan"
+},
+{
+"lat": 63.303324,
+"lon": 10.155423,
+"name": "Snefugl gård - Porten til Nidaros!",
+"desc": "Snefugl gård er fra gammelt av et naturlig stoppested ved Gamle Kongevei og pilegrimsleden midt i Kristin Lavransdatters rike.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/snefugl-gard"
+},
+{
+"lat": 63.3105752,
+"lon": 10.1690644,
+"name": "Rasteplass og rekreasjonsområde i Buvika",
+"desc": "Ved fjorden er det mange benker og rasteplasser som kan benyttes",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rasteplass-og-rekreasjonsomrade-i-buvika"
+},
+{
+"lat": 63.308,
+"lon": 10.175,
+"name": "Coop Extra Buvika",
+"desc": "Dagligvarebutikk med post. Siste matvarebutikk før Trondheim",
+"sym": "Shopping Center",
+"type": "Matbutikk",
+"link": "https://www.pilegrimsleden.no/interessepunkter/coop-extra-buvika"
+},
+{
+"lat": 63.3094831,
+"lon": 10.1872444,
+"name": "Buvik kirke",
+"desc": "Den fjerde kirka i Buvika er åttekantet med prekestolen plassert over alteret.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/buvik-kirke"
+},
+{
+"lat": 63.325602,
+"lon": 10.214319,
+"name": "Strandheimen Gjestehus",
+"desc": "Nyt den siste kvelden på Gudbrandsdalsleden ved hyggelige Strandheimen Gjestehus. Et steinkast fra sjøen.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/strandheimen-pilegrimsovernatting"
+},
+{
+"lat": 63.327096,
+"lon": 10.213337,
+"name": "Øysand Camping",
+"desc": "Øysand camping er sted for overnatting og badeliv i et vakkert friluftsområde.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/oysand-camping"
+},
+{
+"lat": 63.3403023,
+"lon": 10.2354859,
+"name": "Sundbåten",
+"desc": "Tradisjonen med å frakte pilegrimer og andre over elva Gaula i båt, er en levende tradisjon med røtter tilbake til 1100-tallet. Transport med ...",
+"sym": "",
+"type": "Båt",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sundbaten"
+},
+{
+"lat": 63.3451867,
+"lon": 10.2539145,
+"name": "Lerfald gård",
+"desc": "Nytt overnattingssted med båttransport 2026!",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/lerfald-gard"
+},
+{
+"lat": 63.3448022,
+"lon": 10.2859765,
+"name": "Stabburet på Skjefstad",
+"desc": "Velkommen til vårt sjarmerende stabbur på Leinstrand! Gården ligger vakkert til og er kun en dagsetappe fra Trondheim!",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/stabburdet-pa-skjefstad"
+},
+{
+"lat": 63.3857959,
+"lon": 10.2925533,
+"name": "Pilegrimsbenken ved Frøset Gård",
+"desc": "En hyggelig rasteplass i flott kulturlandskap med hyggelige husdyr i nærheten",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbenken-ved-froset-gard"
+},
+{
+"lat": 63.4029899,
+"lon": 10.3106368,
+"name": "Toalett | Lian",
+"desc": "Offentlig toalett på Lian. Like ved er det hyggelige hvilebenker",
+"sym": "Information",
+"type": "Turistinformasjon",
+"link": "https://www.pilegrimsleden.no/interessepunkter/toalett-lian"
+},
+{
+"lat": 63.4066207,
+"lon": 10.3438288,
+"name": "WC | Kyvannet",
+"desc": "Offentlig toalett ved Kyvannet",
+"sym": "Information",
+"type": "Turistinformasjon",
+"link": "https://www.pilegrimsleden.no/interessepunkter/offentlig-toalett-ved-kyvannet"
+},
+{
+"lat": 63.417886,
+"lon": 10.3552367,
+"name": "Haltdalen stavkirke",
+"desc": "Haltdalen stavkirke er over 800 år gammen og er en av 28 bevarte stavkirker i Norge.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/haltdalen-stavkirke"
+},
+{
+"lat": 63.4211699,
+"lon": 10.3569102,
+"name": "Sverresborg Trøndelag Folkemuseum",
+"desc": "Sverresborg er et av landets største kulturhistoriske museer med samlinger av bygninger og gjenstander, arkivmateriale og et omfattende historisk ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sverresborg-trondelag-folkemuseum"
+},
+{
+"lat": 63.4213499,
+"lon": 10.3570229,
+"name": "Borgstua | Sverresborg Trøndelag Folkemuseum",
+"desc": "Hyggelig kafe i publikumsbygget på Sverresborg",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sverresborg-kafe-borgstua"
+},
+{
+"lat": 63.4210715,
+"lon": 10.3710777,
+"name": "Utsikten | Feginsbrekka",
+"desc": "\"Utsikten\" like bortenfor pilegrimsleden er det beste stedet å se byen i sin helhet.",
+"sym": "Picnic Area",
+"type": "Rasteplass",
+"link": "https://www.pilegrimsleden.no/interessepunkter/feginsbrekka"
+},
+{
+"lat": 63.4319185,
+"lon": 10.3581359,
+"name": "Nidaros Massasjeterapi",
+"desc": "Hos Nidaros Massasjeterapi, lokalisert i Ilevollen Medisinske -tverrfaglige senter, kan en sertifisert massasjeterapeut med over 20 års erfaring ...",
+"sym": "",
+"type": "Aktivitet",
+"link": "https://www.pilegrimsleden.no/interessepunkter/nidaros-massasjeterapi"
+},
+{
+"lat": 63.4298911,
+"lon": 10.3763454,
+"name": "Ilen Kirke",
+"desc": "Opplev den vakre nygotiske steinkirken fra 1889.",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/ilen-kirke"
+},
+{
+"lat": 63.4338292,
+"lon": 10.3925436,
+"name": "Trondheim by Boat",
+"desc": "Trondheim by Boat tar deg med på vakre turer med historisk guiding langs Nidelva og fantastisk natur ute på Trondheimsfjorden! Her får du se byen fra ...",
+"sym": "",
+"type": "Aktivitet",
+"link": "https://www.pilegrimsleden.no/interessepunkter/trondheim-by-boat"
+},
+{
+"lat": 63.4274565,
+"lon": 10.385831,
+"name": "Tantes Hage",
+"desc": "En oase i byen - en bugnende og sjarmerende hage som frem til 1969 var et gartneri. Ta søndagsturen til Elvegata 3. Her kan du finne roen blant ...",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/tantes-hage"
+},
+{
+"lat": 63.4277648,
+"lon": 10.3922894,
+"name": "Comfort Hotel Park",
+"desc": "Comfort Hotel Park er et moderne og intimt hotell i Trondheim Sentrum. Dette er hotellet for deg som vil ha nærhet til alt som er verdt å se og gjøre ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/comfort-hotel-park"
+},
+{
+"lat": 63.430792,
+"lon": 10.3926562,
+"name": "Quality Hotel Augustin",
+"desc": "Quality Hotel Augustin ligger ved Trondheim Torg og er perfekt i forhold til det meste byen har å by på av severdigheter, shopping, restauranttilbud ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/quality-hotel-augustin"
+},
+{
+"lat": 63.4273206,
+"lon": 10.3912237,
+"name": "Norsk Døvemuseum",
+"desc": "Norsk Døvemuseum er et nasjonalt museum for døves og hørselshemmedes kultur, språk og historie. Museet er et kulturelt møtested mellom hørende og ...",
+"sym": "Museum",
+"type": "Museum",
+"link": "https://www.pilegrimsleden.no/interessepunkter/norsk-dovemuseum"
+},
+{
+"lat": 63.405809,
+"lon": 10.3924589,
+"name": "Trondheim Kajakk",
+"desc": "Trondheim Kajakk har gleden av å tilby deg en opplevelse utenom det vanlige, nemlig kajakk- og SUP-padling langs Nidelven. Opplev Trondheim fra et ...",
+"sym": "",
+"type": "Aktivitet",
+"link": "https://www.pilegrimsleden.no/interessepunkter/trondheim-kajakk"
+},
+{
+"lat": 63.42466,
+"lon": 10.39416,
+"name": "Olavskilden ved Hadrians plass",
+"desc": "Før man ankommer vandringens mål, må det gjøres et stopp ved parkområdet Marinen hvor Olavskilden er. Kilden ligger ved Hadrians plass, med kort ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hadrians-plass"
+},
+{
+"lat": 63.4259304,
+"lon": 10.4000283,
+"name": "Pilegrimsmottak",
+"desc": "I pilegrimsmottaket kan du få de siste stemplene i pilegrimspasset, motta Olavsbrevet og få pilegrimsreisen registrert. Mottaket ligger ved elva bak ...",
+"sym": "Information",
+"type": "Turistinformasjon",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsmottak-besokssenteret-ved-nidarosdomen"
+},
+{
+"lat": 63.426109,
+"lon": 10.3960061,
+"name": "Erkebispegården",
+"desc": "En av Norges største turistattraksjoner som huser flere historiske utstillinger, blant annet Riksregaliene. Uteområdet Borggården er en populær ...",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/erkebispegarden"
+},
+{
+"lat": 63.4265962,
+"lon": 10.3999933,
+"name": "Nidaros Pilegrimsgård Hotell og Café",
+"desc": "Opplev et unikt og autentisk opphold i hjertet av Trondheim – i den rolige og stemningsfulle delen av sentrum. Hotellet ligger idyllisk plassert med ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/hotell-og-cafe"
+},
+{
+"lat": 63.4268955,
+"lon": 10.4105906,
+"name": "Kristiansten festning",
+"desc": "På en høyde over Bakklandet og Møllenberg ruver dette festningsverket fra 1600-tallet. I dag er er området er populært rekreasjonsområde.",
+"sym": "",
+"type": "Kulturminne",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kristiansten-festning"
+},
+{
+"lat": 63.4269097,
+"lon": 10.3969374,
+"name": "Nidarosdomen",
+"desc": "Olav den Helliges gravkirke, Norges nasjonalhelligdom og kroningskirke. Pilegrimens endelige mål gjennom 1000 år.",
+"sym": "",
+"type": "Nøkkelsted",
+"link": "https://www.pilegrimsleden.no/interessepunkter/nidarosdomen"
+},
+{
+"lat": 63.430438,
+"lon": 10.395126,
+"name": "Pilegrimsbyen Trondheim",
+"desc": "Finn rabatterte hoteller, steder å spise og ting å oppleve i Pilegrimsbyen Trondheim!",
+"sym": "Information",
+"type": "Turistinformasjon",
+"link": "https://www.pilegrimsleden.no/interessepunkter/pilegrimsbyen_trondheim"
+},
+{
+"lat": 63.4301715,
+"lon": 10.3975414,
+"name": "Vår Frues Kirke",
+"desc": "En av byens gjenlevende middelalderkirker",
+"sym": "Church",
+"type": "Kirke",
+"link": "https://www.pilegrimsleden.no/interessepunkter/var-frues-kirke"
+},
+{
+"lat": 63.4340816,
+"lon": 10.4027444,
+"name": "Best Western Plus Hotel Bakeriet",
+"desc": "Hotel Bakeriet ligger i Trondheims eldste handelsgate. Herfra er byens viktigste attraksjoner, som Nidarosdomen, Munkholmen og Kristiansten-festning ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/best-western-plus-hotel-bakeriet"
+},
+{
+"lat": 63.4321086,
+"lon": 10.4068385,
+"name": "Scandic Bakklandet",
+"desc": "Bo på idylliske og sjarmerende Bakklandet. Et flott utgangspunkt for å utforske byen og populære severdigheter som Gamle Bybro og Nidarosdomen.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/scandic-bakklandet"
+},
+{
+"lat": 63.4329172,
+"lon": 10.4020713,
+"name": "Comfort Hotel Trondheim",
+"desc": "Sentralt i Trondheim sentrum finner du Comfort Hotel Trondheim, like ved Nidelva og rett ved Bakke Bru. Her får du gangavstand til nesten alt byen ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/comfort-hotel-trondheim"
+},
+{
+"lat": 63.4338031,
+"lon": 10.4038506,
+"name": "Clarion Collection Hotel Grand Olav",
+"desc": "Clarion Collection Hotel Grand Olav er et trendy hotell sentralt i Trondheim, omringet av byens kulturliv og nabo til Olavshallen.",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/clarion-collection-hotel-grand-olav"
+},
+{
+"lat": 63.4399761,
+"lon": 10.4018922,
+"name": "Clarion Hotel Trondheim",
+"desc": "Clarion Hotel Trondheim ligger på Brattøra ved Trondheim havn, der byen møter fjorden. I hotellets skybar kan du nyte spektakulær utsikt over fjorden ...",
+"sym": "Lodging",
+"type": "Overnatting",
+"link": "https://www.pilegrimsleden.no/interessepunkter/clarion-hotel-trondheim"
+},
+{
+"lat": 63.4337938,
+"lon": 10.3987906,
+"name": "To Rom og Kjøkken",
+"desc": "Restaurant midt i hjertet av Trondheim med fokus på å fremme lokale råvareprodusenter.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/to-rom-og-kjokken"
+},
+{
+"lat": 63.4410471,
+"lon": 10.4265762,
+"name": "E.C. Dahls Pub og Kjøkken",
+"desc": "E.C. Dahls Bryggeri er Trondheims lokale bryggeri med lang historie. Nyt et velsmakende måltid med god drikke i deres amerikansk-inspirerte ...",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/e-c-dahls-pub-og-kjokken"
+},
+{
+"lat": 63.4274331,
+"lon": 10.4034384,
+"name": "Baklandet Skydsstation",
+"desc": "Baklandet Skydsstation er en fredelig og idyllisk kafé hvor man kan nyte deilig mat og drikke i gammeldagse omgivelser",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/baklandet-skydsstation-2"
+},
+{
+"lat": 63.4321146,
+"lon": 10.3946912,
+"name": "Godt Brød",
+"desc": "Økologisk bakeverksted i hjertet av Trondheim.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/godt-brod"
+},
+{
+"lat": 63.433665,
+"lon": 10.4023816,
+"name": "Krambua Pub og Restaurant",
+"desc": "Krambua ligger i den eldste delen av Trondheim. Her ønskes du velkommen til en hyggelig matopplevelse",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/krambua-pub-og-restaurant"
+},
+{
+"lat": 63.4307008,
+"lon": 10.4005281,
+"name": "Sellanraa Bok & Bar",
+"desc": "Sellanraa Bok & Bar serverer bærekraftig og lokalprodusert mat i hyggelige omgivelser. Et sted for god mat, god litteratur og gode samtaler.",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/sellanraa-bok-bar"
+},
+{
+"lat": 63.4340348,
+"lon": 10.3979151,
+"name": "Visit Bjørn",
+"desc": "Stedet for en unik opplevelse som kombinerer velsmakende lokal mat med historier og underholdning av Bjørn Fjeldvær. Et \"home of Nordic flavours\".",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/visit-bjorn"
+},
+{
+"lat": 63.4313741,
+"lon": 10.4014334,
+"name": "Digs Café",
+"desc": "Digs Café ligger rett ved Klemenskirken og serverer deilig mat og drikke",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/digs-cafe"
+},
+{
+"lat": 63.4338031,
+"lon": 10.4038506,
+"name": "Olavstorget",
+"desc": "Olavstorget samler gode smaksopplevelser for deg. Nyt god mat og drikke fra alle deres fem konseptkjøkken. Gjør et besøk før, under, etter og utenom ...",
+"sym": "Restaurant",
+"type": "Spisested",
+"link": "https://www.pilegrimsleden.no/interessepunkter/olavstorget"
+},
+{
+"lat": 63.4316757,
+"lon": 10.4069171,
+"name": "Zenit Yoga",
+"desc": "Zenit Yoga har faste, ukentlige klasser og i tillegg arrangerer de kurs, workshops og utdannelser i yoga. Senteret tilbyr blant annet vinyasa, ...",
+"sym": "",
+"type": "Aktivitet",
+"link": "https://www.pilegrimsleden.no/interessepunkter/zenit-yoga"
+},
+{
+"lat": 63.4345763,
+"lon": 10.4052384,
+"name": "Trondhjems Sjøfartsmuseum",
+"desc": "Trondheims Sjøfartsmuseum synliggjør og formidler den maritime historien til Trondheim og omegn. Museet har også ansvaret for Seildamskipet Hansteen ...",
+"sym": "Museum",
+"type": "Museum",
+"link": "https://www.pilegrimsleden.no/interessepunkter/trondhjems-sjofartsmuseum"
+},
+{
+"lat": 63.4274932,
+"lon": 10.394816,
+"name": "Trondheim Kunstmuseum",
+"desc": "Trondheim kunstmuseum (TKM) viser både utstillinger av norsk og internasjonal kunst og samtidskunstutstillinger. Museet har to visningssteder: TKM ...",
+"sym": "Museum",
+"type": "Museum",
+"link": "https://www.pilegrimsleden.no/interessepunkter/trondheim-kunstmuseum"
+},
+{
+"lat": 63.4387296,
+"lon": 10.4017324,
+"name": "Rockheim",
+"desc": "Rockheim er det nasjonale museet for populærmusikk. Museet skal samle inn, ta vare på og videreformidle norsk populærmusikk fra 1950-tallet og frem ...",
+"sym": "Museum",
+"type": "Museum",
+"link": "https://www.pilegrimsleden.no/interessepunkter/rockheim"
+},
+{
+"lat": 63.428717,
+"lon": 10.3964583,
+"name": "Nordenfjeldske Kunstindustrimuseum",
+"desc": "Nordenfjeldske Kunstindustrimuseum er et nasjonalt museum for kunsthåndverk og design. Museets hovedbygning er midlertidig stengt, men tilbyr ...",
+"sym": "Museum",
+"type": "Museum",
+"link": "https://www.pilegrimsleden.no/interessepunkter/nordenfjeldske-kunstindustrimuseum"
+},
+{
+"lat": 63.4323189,
+"lon": 10.4027948,
+"name": "Kjøpmannsgata Ung Kunst, K-U-K",
+"desc": "Her kan du oppleve visuell kunst, samtaler, konserter og sceneopptredener. Du kan nyte gode måltider på Gubalari og treffe kjente. Her kan du besøke ...",
+"sym": "Museum",
+"type": "Museum",
+"link": "https://www.pilegrimsleden.no/interessepunkter/kjopmannsgata-ung-kunst-k-u-k"
+}
+]
