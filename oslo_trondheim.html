@@ -167,6 +167,10 @@ function renderCenterInfo(idx, anchorIdx) {
   let html = "";
   if (idx != null && idx >= 0) {
     const cum = stats.cumDist[idx];
+    const p = trackPoints[idx];
+    html += '<div class="info-line">' +
+      cell("Lat", p[0].toFixed(6)) +
+      cell("Lon", p[1].toFixed(6)) + '</div>';
     html += '<div class="info-line">' +
       cell("Oslo", formatKm(cum)) +
       cell("Nidaros", formatKm(stats.totalDist - cum)) + '</div>';
