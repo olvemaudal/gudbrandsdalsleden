@@ -174,16 +174,18 @@ function renderCenterInfo(idx, anchorIdx) {
       const along = Math.abs(cum - stats.cumDist[anchorIdx]);
       html += '<div class="info-line">' + cell("Anchor", formatDist(along)) + '</div>';
     } else {
-      // No anchor: distance since the last blue stop and to the next one.
-      let last = null, next = null;
+      // No anchor: current leg between blue stops, e.g. "Leg 3 21.20 km (19.16 2.04)".
+      let lastIdx = -1, nextIdx = -1;
       for (let i = 0; i < blueKmM.length; i++) {
-        if (blueKmM[i] <= cum) last = blueKmM[i];
-        if (next === null && blueKmM[i] >= cum) next = blueKmM[i];
+        if (blueKmM[i] <= cum) lastIdx = i;
+        if (nextIdx === -1 && blueKmM[i] >= cum) nextIdx = i;
       }
-      let line2 = "";
-      if (last !== null) line2 += cell("Last blue", formatDist(cum - last));
-      if (next !== null) line2 += cell("Next blue", formatDist(next - cum));
-      if (line2) html += '<div class="info-line">' + line2 + '</div>';
+      const last = lastIdx >= 0 ? blueKmM[lastIdx] : 0;
+      const next = nextIdx >= 0 ? blueKmM[nextIdx] : stats.totalDist;
+      const legNo = nextIdx >= 0 ? nextIdx + 1 : blueKmM.length;
+      const km2 = function (m) { return (m / 1000).toFixed(2); };
+      const leg = legNo + " " + km2(next - last) + " km (" + km2(cum - last) + " " + km2(next - cum) + ")";
+      html += '<div class="info-line">' + cell("Leg", leg) + '</div>';
     }
   }
   infoPanel.innerHTML = html;
