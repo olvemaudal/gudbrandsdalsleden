@@ -338,7 +338,7 @@ function addDotsToggleControl(map, toggle) {
     const div = L.DomUtil.create("div", "leaflet-bar locate-control");
     const a = L.DomUtil.create("a", "", div);
     a.href = "#";
-    a.title = "Cycle POI dots: blue, +red, +green, off";
+    a.title = "Cycle POI dots: blue, +red, +green, off (labels off)";
     a.setAttribute("role", "button");
     a.style.display = "block";
     a.style.width = "26px";
@@ -790,7 +790,8 @@ function initMap() {
   const bluePois = addBluePois(map);
   const poiMarkers = redPois.markers.concat(greenPois.markers, bluePois.markers);
   // Dots button cycles: 0 = none, 1 = blue, 2 = +red, 3 = +green.
-  let dotState = 0, labelsOn = false;
+  // At load: blue dots on with labels; every dots-button press turns labels off.
+  let dotState = 1, labelsOn = true;
   const cycleGroups = [bluePois.group, redPois.group, greenPois.group];
   const applyDots = function () {
     cycleGroups.forEach(function (g, i) {
@@ -811,7 +812,12 @@ function initMap() {
   addBasemapControl(map);
   // The map has no view until fitBounds below; enforce the initial OFF state once loaded.
   map.whenReady(function () { applyDots(); applyLabels(); });
-  addDotsToggleControl(map, function () { dotState = (dotState + 1) % 4; applyDots(); return dotState; });
+  addDotsToggleControl(map, function () {
+    dotState = (dotState + 1) % 4;
+    labelsOn = false;
+    applyDots(); applyLabels();
+    return dotState;
+  });
   addTagToggleControl(map, function () { labelsOn = !labelsOn; if (labelsOn) applyDots(); applyLabels(); return labelsOn; });
 
   const start = trackPoints[0];
