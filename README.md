@@ -12,4 +12,5 @@ A repo for maps and planning for walking Gudbrandsdalsleden Oslo to Trondheim
 ## CSV files
 
 - `gudbrandsdalsleden_poi.csv` — 2,822 POIs along the route (source of the green dots)
+- `pilegrimsleden_poi.csv` — the 552 official pilegrimsleden.no POIs with full details (source of the red dots)
 - `mytrip.csv` — proposed trip stops (source of the blue dots)
