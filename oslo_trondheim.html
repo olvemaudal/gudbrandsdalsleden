@@ -28,6 +28,19 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
 }
 .leaflet-tooltip.poi-label::before { display: none; }
 
+#crosshair {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 800;
+}
+#crosshair::before, #crosshair::after { content: ""; position: absolute; background: rgba(20, 20, 20, 0.55); }
+#crosshair::before { left: -12px; top: -1px; width: 24px; height: 2px; }
+#crosshair::after { left: -1px; top: -12px; width: 2px; height: 24px; }
+
 .info-panel {
   position: absolute;
   top: 10px;
@@ -152,6 +165,7 @@ const stats = computeStats(trackPoints);
 
 // ---- Info panel UI (top-right, shows along-track position of the path point nearest the map center) ----
 const infoPanel = document.getElementById("info-panel");
+let centerLL = null; // map center (crosshair) in lat/lng, set on every moveend
 
 function cell(label, value) {
   return '<span class="cell"><i>' + label + '</i>' + value + '</span>';
@@ -168,9 +182,11 @@ function renderCenterInfo(idx, anchorIdx) {
   if (idx != null && idx >= 0) {
     const cum = stats.cumDist[idx];
     const p = trackPoints[idx];
+    const lat = centerLL ? centerLL.lat : p[0];
+    const lon = centerLL ? centerLL.lng : p[1];
     html += '<div class="info-line">' +
-      cell("Lat", p[0].toFixed(6)) +
-      cell("Lon", p[1].toFixed(6)) + '</div>';
+      cell("Lat", lat.toFixed(6)) +
+      cell("Lon", lon.toFixed(6)) + '</div>';
     html += '<div class="info-line">' +
       cell("Oslo", formatKm(cum)) +
       cell("Nidaros", formatKm(stats.totalDist - cum)) + '</div>';
@@ -760,6 +776,11 @@ function addZoomLabel(map) {
 
 function initMap() {
   const map = L.map("map", { zoomControl: true, preferCanvas: true });
+  // Thin crosshair fixed at the screen center; the panel shows its GPS position.
+  const crosshair = document.createElement("div");
+  crosshair.id = "crosshair";
+  crosshair.style.pointerEvents = "none";
+  map.getContainer().appendChild(crosshair);
   const defaultBm = BASEMAPS.find(function (b) { return b.id === DEFAULT_BASEMAP; }) || BASEMAPS[0];
   map._currentBasemapId = defaultBm.id;
   map._tileLayer = new CachedTileLayer(defaultBm.url, {
@@ -837,7 +858,9 @@ function initMap() {
   // Cyan dot on the path point closest to the map center; updated on pan/zoom.
   let centerDot = null, centerIdx = null;
   function updateCenterDot() {
-    centerIdx = findNearest(trackPoints, map.getCenter());
+    const center = map.getCenter();
+    centerLL = { lat: center.lat, lng: center.lng };
+    centerIdx = findNearest(trackPoints, center);
     if (centerIdx < 0) return;
     const p = trackPoints[centerIdx];
     if (centerDot) centerDot.setLatLng([p[0], p[1]]);
