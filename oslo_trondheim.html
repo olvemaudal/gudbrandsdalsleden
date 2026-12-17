@@ -322,7 +322,7 @@ function addDotsToggleControl(map, toggle) {
     const div = L.DomUtil.create("div", "leaflet-bar locate-control");
     const a = L.DomUtil.create("a", "", div);
     a.href = "#";
-    a.title = "Show/hide POI dots";
+    a.title = "Cycle POI dots: blue, +red, +green, off";
     a.setAttribute("role", "button");
     a.style.display = "block";
     a.style.width = "26px";
@@ -772,12 +772,14 @@ function initMap() {
   const redPois = addPois(map);
   const greenPois = addGreenPois(map);
   const bluePois = addBluePois(map);
-  const poiGroups = [redPois.group, greenPois.group, bluePois.group];
   const poiMarkers = redPois.markers.concat(greenPois.markers, bluePois.markers);
-  let dotsOn = false, labelsOn = false;
+  // Dots button cycles: 0 = none, 1 = blue, 2 = +red, 3 = +green.
+  let dotState = 0, labelsOn = false;
+  const cycleGroups = [bluePois.group, redPois.group, greenPois.group];
   const applyDots = function () {
-    poiGroups.forEach(function (g) {
-      if (dotsOn) { if (!map.hasLayer(g)) g.addTo(map); }
+    cycleGroups.forEach(function (g, i) {
+      const show = dotState > i;
+      if (show) { if (!map.hasLayer(g)) g.addTo(map); }
       else if (map.hasLayer(g)) map.removeLayer(g);
     });
     // Permanent tooltips auto-open when markers are added; keep them off unless labels are on.
@@ -793,7 +795,7 @@ function initMap() {
   addBasemapControl(map);
   // The map has no view until fitBounds below; enforce the initial OFF state once loaded.
   map.whenReady(function () { applyDots(); applyLabels(); });
-  addDotsToggleControl(map, function () { dotsOn = !dotsOn; applyDots(); return dotsOn; });
+  addDotsToggleControl(map, function () { dotState = (dotState + 1) % 4; applyDots(); return dotState; });
   addTagToggleControl(map, function () { labelsOn = !labelsOn; if (labelsOn) applyDots(); applyLabels(); return labelsOn; });
 
   const start = trackPoints[0];
