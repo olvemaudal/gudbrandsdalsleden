@@ -578,14 +578,6 @@ function findNearest(points, ll) {
 // ---- Basemap definitions ----
 // Each basemap: id, name, url template, attribution, maxZoom, grayscale flag.
 const BASEMAPS = [
-  { id: "gray",     name: "Gray (default)",
-    url: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
-    attribution: "&copy; <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a>",
-    maxZoom: 19, grayscale: true },
-  { id: "color",    name: "Color",
-    url: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
-    attribution: "&copy; <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a>",
-    maxZoom: 19, grayscale: false },
   { id: "satellite", name: "Satellite",
     url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
     attribution: "&copy; Esri, Maxar, Earthstar Geographics",
@@ -594,16 +586,16 @@ const BASEMAPS = [
     url: "https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",
     attribution: "&copy; <a href='https://openstreetmap.org/copyright'>OpenStreetMap</a>, <a href='https://opentopomap.org'>OpenTopoMap</a> (CC-BY-SA)",
     maxZoom: 17, grayscale: false },
-  { id: "cycle",    name: "Cycle map",
-    url: "https://{s}.tile.thunderforest.com/cycle/{z}/{x}/{y}.png",
-    attribution: "&copy; <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a>, &copy; <a href='https://www.thunderforest.com'>Thunderforest</a>",
-    maxZoom: 19, grayscale: false },
   { id: "outdoors", name: "Outdoors",
     url: "https://{s}.tile.thunderforest.com/outdoors/{z}/{x}/{y}.png",
     attribution: "&copy; <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a>, &copy; <a href='https://www.thunderforest.com'>Thunderforest</a>",
-    maxZoom: 19, grayscale: false }
+    maxZoom: 19, grayscale: false },
+  { id: "gray",     name: "Gray",
+    url: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+    attribution: "&copy; <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a>",
+    maxZoom: 19, grayscale: true }
 ];
-const DEFAULT_BASEMAP = "gray";
+const DEFAULT_BASEMAP = "satellite";
 
 // ---- Offline tile cache (IndexedDB): per-basemap object stores ----
 const OFFLINE_MIN_Z = 10, OFFLINE_MAX_Z = 16;
