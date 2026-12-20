@@ -87,11 +87,8 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
   border-color: #e0e0e0;
   color: #e0e0e0;
 }
-/* When the info panel is visible, lift the horizontal ruler above it. */
-.leaflet-container.elev-on .leaflet-control-scale { margin-bottom: 155px; }
-@media (max-width: 600px) {
-  .leaflet-container.elev-on .leaflet-control-scale { margin-bottom: 115px; }
-}
+/* The horizontal ruler is always visible; JS lifts it above the info panel
+   (inline margin-bottom = panel height + gap) while the panel is visible. */
 
 </style>
 </head>
@@ -185,6 +182,7 @@ const stats = computeStats(trackPoints);
 const infoPanel = document.getElementById("info-panel");
 const infoLines = document.getElementById("info-lines");
 let centerLL = null; // map center (crosshair) in lat/lng, set on every moveend
+let curZoom = 0;
 
 function cell(label, value) {
   return '<span class="cell"><i>' + label + '</i>' + value + '</span>';
@@ -212,6 +210,11 @@ function legAt(cum) {
   };
 }
 
+function liftRuler() {
+  const sc = document.querySelector(".leaflet-control-scale");
+  if (sc) sc.style.marginBottom = infoPanel.classList.contains("visible") ? (infoPanel.offsetHeight + 12) + "px" : "";
+}
+
 function renderCenterInfo(idx, anchorIdx) {
   let html = "";
   if (idx != null && idx >= 0) {
@@ -221,7 +224,8 @@ function renderCenterInfo(idx, anchorIdx) {
     const lon = centerLL ? centerLL.lng : p[1];
     html += '<div class="info-line">' +
       cell("Lat", lat.toFixed(6)) +
-      cell("Lon", lon.toFixed(6)) + '</div>';
+      cell("Lon", lon.toFixed(6)) +
+      cell("Zoom", "z" + curZoom) + '</div>';
     html += '<div class="info-line">' +
       cell("Oslo", formatKm(cum)) +
       cell("Nidaros", formatKm(stats.totalDist - cum)) +
@@ -236,6 +240,7 @@ function renderCenterInfo(idx, anchorIdx) {
     }
   }
   infoLines.innerHTML = html;
+  liftRuler();
 }
 
 // ---- POI info (click a red dot to pin its details in the panel) ----
@@ -388,6 +393,7 @@ function drawElevProfile(centerIdx) {
     '<text x="' + pad + '" y="' + (H - 2) + '" class="elev-lbl">' + Math.round(minE) + " m</text>" +
     '<text x="' + (W - pad) + '" y="' + (H - 2) + '" class="elev-lbl" text-anchor="end">' + km2(span) + " km</text>" +
     '</svg>';
+  liftRuler();
 }
 
 // Left-side elevation button: click toggles the elevation profile of the current leg.
@@ -417,6 +423,7 @@ function addElevControl(map) {
         a.style.color = "#fff";
       }
       map.getContainer().classList.toggle("elev-on", infoPanel.classList.contains("visible"));
+      liftRuler();
     });
     L.DomEvent.on(a, "contextmenu", L.DomEvent.stop);
     return div;
@@ -849,24 +856,6 @@ function addBasemapControl(map) {
   ctrl.addTo(map);
 }
 
-function addZoomLabel(map) {
-  const ctrl = L.control({ position: "bottomright" });
-  ctrl.onAdd = function () {
-    const div = L.DomUtil.create("div", "leaflet-bar");
-    div.style.padding = "2px 8px";
-    div.style.background = "rgba(255,255,255,0.8)";
-    div.style.font = "12px sans-serif";
-    const update = function () {
-      div.textContent = "z" + map.getZoom();
-    };
-    map.on("zoomend", update);
-    update();
-    div._update = update;
-    return div;
-  };
-  ctrl.addTo(map);
-}
-
 function initMap() {
   const map = L.map("map", { zoomControl: true, preferCanvas: true });
   // Thin crosshair fixed at the screen center; the panel shows its GPS position.
@@ -899,7 +888,6 @@ function initMap() {
   }, 100);
 
   // Zoom level readout in the bottom-right corner.
-  addZoomLabel(map);
 
   drawTrack(map, trackPoints);
 
@@ -962,6 +950,7 @@ function initMap() {
   function updateCenterDot() {
     const center = map.getCenter();
     centerLL = { lat: center.lat, lng: center.lng };
+    curZoom = map.getZoom();
     centerIdx = findNearest(trackPoints, center);
     if (centerIdx < 0) return;
     const p = trackPoints[centerIdx];
