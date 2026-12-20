@@ -336,6 +336,25 @@ function addBluePois(map) {
   return { group: group, markers: markers };
 }
 
+// ---- Reset button: fit whole trail, default basemap, clear anchor/GPS marker ----
+function addResetControl(map, onReset) {
+  const ctrl = L.control({ position: "topleft" });
+  ctrl.onAdd = function () {
+    const div = L.DomUtil.create("div", "leaflet-bar locate-control");
+    const a = L.DomUtil.create("a", "", div);
+    a.href = "#";
+    a.title = "Reset view (whole trail, default map)";
+    a.setAttribute("role", "button");
+    a.innerHTML =
+      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+      'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+      '<path d="M3 12a9 9 0 1 0 3-6.7"/><polyline points="3 4 3 9 8 9"/></svg>';
+    L.DomEvent.on(a, "click", function (e) { L.DomEvent.stop(e); onReset(); });
+    return div;
+  };
+  ctrl.addTo(map);
+}
+
 // ---- Elevation profile of the current leg, shown while holding the button ----
 const elevPanel = document.getElementById("elev-panel");
 let elevCenterIdx = -1; // set by initMap's updateCenterDot
@@ -833,6 +852,7 @@ function addBasemapControl(map) {
         switchTo(bm);
       });
     });
+    map._switchToBasemap = switchTo;
     return div;
   };
   ctrl.addTo(map);
@@ -927,6 +947,14 @@ function initMap() {
   });
   addTagToggleControl(map, function () { labelsOn = !labelsOn; if (labelsOn) applyDots(); applyLabels(); return labelsOn; });
   addElevControl(map);
+  addResetControl(map, function () {
+    removeAnchor();
+    clearPosition();
+    const def = BASEMAPS.find(function (b) { return b.id === DEFAULT_BASEMAP; });
+    if (map._switchToBasemap) map._switchToBasemap(def);
+    const s = trackPoints[0], e = trackPoints[trackPoints.length - 1];
+    map.fitBounds([[s[0], s[1]], [e[0], e[1]]], { padding: [30, 30] });
+  });
 
   const start = trackPoints[0];
   const end = trackPoints[trackPoints.length - 1];
