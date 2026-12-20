@@ -74,11 +74,18 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
   padding: 6px 10px 4px;
   display: none;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+  max-width: calc(100vw - 16px);
 }
 .elev-panel.visible { display: block; }
-.elev-panel .elev-title { font-size: 12px; color: #e0e0e0; margin-bottom: 2px; }
+.elev-panel svg { display: block; width: 100%; height: auto; }
+.elev-panel .elev-title { font-size: 12px; color: #e0e0e0; margin-bottom: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .elev-panel .elev-title i { color: #e94560; font-style: normal; margin-right: 3px; }
 .elev-panel .elev-lbl { fill: #e0e0e0; font-size: 9px; }
+@media (max-width: 600px) {
+  .elev-panel { bottom: 8px; padding: 3px 6px 1px; }
+  .elev-panel .elev-title { font-size: 10px; }
+  .elev-panel .elev-lbl { font-size: 8px; }
+}
 
 .info-panel .poi-link:hover { text-decoration: underline; }
 
@@ -385,7 +392,7 @@ function drawElevProfile(centerIdx) {
     '" r="4" fill="#22d3ee" stroke="#0e7490" stroke-width="1"/>';
   elevPanel.innerHTML =
     '<div class="elev-title"><i>Leg</i>' + leg.no + " " + km2(span) + " km &middot; " + Math.round(minE) + "&ndash;" + Math.round(maxE) + " m</div>" +
-    '<svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '">' +
+    '<svg viewBox="0 0 ' + W + ' ' + H + '">' +
     '<path d="' + area + '" fill="rgba(233,69,96,0.25)"/>' +
     '<path d="' + d + '" fill="none" stroke="#e94560" stroke-width="1.5"/>' + dot +
     '<text x="' + pad + '" y="' + (pad + 8) + '" class="elev-lbl">' + Math.round(maxE) + " m</text>" +
