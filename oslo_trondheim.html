@@ -101,6 +101,33 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
   border-color: #e0e0e0;
   color: #e0e0e0;
 }
+/* When the elevation panel is on, lift the horizontal ruler above it. */
+.leaflet-container.elev-on .leaflet-control-scale { margin-bottom: 155px; }
+@media (max-width: 600px) {
+  .leaflet-container.elev-on .leaflet-control-scale { margin-bottom: 115px; }
+}
+
+/* Vertical distance ruler along the right edge. */
+.vscale {
+  margin: 10px;
+  padding: 6px 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  background: rgba(22, 33, 62, 0.85);
+  border: 1px solid #e94560;
+  border-radius: 4px;
+}
+.vscale-bar {
+  width: 8px;
+  background: transparent;
+  border-left: 2px solid #e0e0e0;
+  border-right: 2px solid #e0e0e0;
+  border-top: 2px solid #e0e0e0;
+  border-bottom: 2px solid #e0e0e0;
+}
+.vscale-lbl { color: #e0e0e0; font-size: 10px; white-space: nowrap; }
 
 </style>
 </head>
@@ -345,6 +372,31 @@ function addBluePois(map) {
   return { group: group, markers: markers };
 }
 
+// ---- Vertical distance ruler along the right edge (bottom-right corner) ----
+function addVerticalScale(map) {
+  const ctrl = L.control({ position: "bottomright" });
+  ctrl.onAdd = function () {
+    const div = L.DomUtil.create("div", "vscale");
+    div.innerHTML = '<div class="vscale-bar"></div><div class="vscale-lbl"></div>';
+    return div;
+  };
+  ctrl.addTo(map);
+  const update = function () {
+    const c = ctrl.getContainer();
+    const bar = c.querySelector(".vscale-bar");
+    const lbl = c.querySelector(".vscale-lbl");
+    const center = map.getCenter();
+    const mPerPx = 156543.03392804062 * Math.cos(center.lat * Math.PI / 180) / Math.pow(2, map.getZoom());
+    const rawM = 110 * mPerPx;
+    const pow = Math.pow(10, Math.floor(Math.log10(rawM)));
+    let step = pow;
+    for (const m of [1, 2, 5, 10]) { if (m * pow <= rawM) step = m * pow; }
+    bar.style.height = Math.max(10, step / mPerPx) + "px";
+    lbl.textContent = formatDist(step);
+  };
+  map.on("zoomend moveend load", update);
+}
+
 // ---- Reset button: fit whole trail, default basemap, clear anchor/GPS marker ----
 function addResetControl(map, onReset) {
   const ctrl = L.control({ position: "topleft" });
@@ -428,6 +480,7 @@ function addElevControl(map) {
         a.style.background = "#e94560";
         a.style.color = "#fff";
       }
+      map.getContainer().classList.toggle("elev-on", elevPanel.classList.contains("visible"));
     });
     L.DomEvent.on(a, "contextmenu", L.DomEvent.stop);
     return div;
@@ -899,6 +952,7 @@ function initMap() {
 
   // Scale ruler in the bottom-left corner (metric, updates with zoom).
   const scaleControl = L.control.scale({ position: "bottomleft", imperial: false, maxWidth: 160 }).addTo(map);
+  addVerticalScale(map);
   // Center the scale bar horizontally
   setTimeout(function() {
     const scaleEl = scaleControl.getContainer();
