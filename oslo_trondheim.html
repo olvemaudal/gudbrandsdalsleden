@@ -232,7 +232,8 @@ function renderCenterInfo(idx, anchorIdx) {
       cell("Lon", lon.toFixed(6)) + '</div>';
     html += '<div class="info-line">' +
       cell("Oslo", formatKm(cum)) +
-      cell("Nidaros", formatKm(stats.totalDist - cum)) + '</div>';
+      cell("Nidaros", formatKm(stats.totalDist - cum)) +
+      cell("Off trail", formatDist(haversine([lat, lon], [p[0], p[1]]))) + '</div>';
     if (anchorIdx != null && anchorIdx >= 0) {
       const along = Math.abs(cum - stats.cumDist[anchorIdx]);
       html += '<div class="info-line">' + cell("Anchor", formatDist(along)) + '</div>';
