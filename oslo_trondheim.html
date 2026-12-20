@@ -379,11 +379,15 @@ function drawElevProfile(centerIdx) {
   let d = "";
   pts.forEach(function (p, i) { d += (i ? "L" : "M") + x(p[0]).toFixed(1) + " " + y(p[1]).toFixed(1); });
   const area = d + "L" + x(leg.next).toFixed(1) + " " + (H - pad) + "L" + x(leg.last).toFixed(1) + " " + (H - pad) + "Z";
+  // cyan dot at the current crosshair position within this leg
+  const curE = trackPoints[centerIdx][2] || 0;
+  const dot = '<circle cx="' + x(cum).toFixed(1) + '" cy="' + y(curE).toFixed(1) +
+    '" r="4" fill="#22d3ee" stroke="#0e7490" stroke-width="1"/>';
   elevPanel.innerHTML =
     '<div class="elev-title"><i>Leg</i>' + leg.no + " " + km2(span) + " km &middot; " + Math.round(minE) + "&ndash;" + Math.round(maxE) + " m</div>" +
     '<svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '">' +
     '<path d="' + area + '" fill="rgba(233,69,96,0.25)"/>' +
-    '<path d="' + d + '" fill="none" stroke="#e94560" stroke-width="1.5"/>' +
+    '<path d="' + d + '" fill="none" stroke="#e94560" stroke-width="1.5"/>' + dot +
     '<text x="' + pad + '" y="' + (pad + 8) + '" class="elev-lbl">' + Math.round(maxE) + " m</text>" +
     '<text x="' + pad + '" y="' + (H - 2) + '" class="elev-lbl">' + Math.round(minE) + " m</text>" +
     '<text x="' + (W - pad) + '" y="' + (H - 2) + '" class="elev-lbl" text-anchor="end">' + km2(span) + " km</text>" +
