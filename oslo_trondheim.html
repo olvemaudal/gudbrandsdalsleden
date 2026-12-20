@@ -391,27 +391,31 @@ function drawElevProfile(centerIdx) {
   elevPanel.classList.add("visible");
 }
 
-// Left-side elevation button: profile is visible only while the button is held down.
+// Left-side elevation button: click toggles the elevation profile of the current leg.
 function addElevControl(map) {
   const ctrl = L.control({ position: "topleft" });
   ctrl.onAdd = function () {
     const div = L.DomUtil.create("div", "leaflet-bar locate-control");
     const a = L.DomUtil.create("a", "", div);
     a.href = "#";
-    a.title = "Hold to show elevation profile of current leg";
+    a.title = "Toggle elevation profile of current leg";
     a.setAttribute("role", "button");
     a.innerHTML =
       '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
       'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
       '<polyline points="2 18 8 8 12 13 16 5 22 18"/></svg>';
-    const show = function (e) { L.DomEvent.stop(e); drawElevProfile(elevCenterIdx); };
-    const hide = function (e) { L.DomEvent.stop(e); elevPanel.classList.remove("visible"); };
-    L.DomEvent.on(a, "mousedown", show);
-    L.DomEvent.on(a, "touchstart", show);
-    L.DomEvent.on(a, "mouseup", hide);
-    L.DomEvent.on(a, "mouseleave", hide);
-    L.DomEvent.on(a, "touchend", hide);
-    L.DomEvent.on(a, "touchcancel", hide);
+    L.DomEvent.on(a, "click", function (e) {
+      L.DomEvent.stop(e);
+      if (elevPanel.classList.contains("visible")) {
+        elevPanel.classList.remove("visible");
+        a.style.background = "";
+        a.style.color = "";
+      } else {
+        drawElevProfile(elevCenterIdx);
+        a.style.background = "#e94560";
+        a.style.color = "#fff";
+      }
+    });
     L.DomEvent.on(a, "contextmenu", L.DomEvent.stop);
     return div;
   };
