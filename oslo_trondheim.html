@@ -11,8 +11,8 @@
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html, body { height: 100%; width: 100%; overflow: hidden; }
-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #1a1a2e; color: #e0e0e0; }
-#map { position: fixed; top: 0; right: 0; bottom: 0; left: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #1a1a2e; color: #e0e0e0; display: flex; flex-direction: column; }
+#map { position: relative; flex: 1 1 auto; min-height: 0; width: 100%; }
 /* Grayscale is now applied per-tile in JS (see CachedTileLayer) so that
    different basemaps can have different color treatments. */
 
@@ -42,19 +42,12 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
 #crosshair::after { left: -1px; top: -12px; width: 2px; height: 24px; }
 
 .info-panel {
-  position: absolute;
-  bottom: 12px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 1000;
-  background: rgba(22, 33, 62, 0.92);
-  border: 1px solid #e94560;
-  border-radius: 6px;
-  padding: 6px 10px 4px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
-  width: min(560px, calc(100vw - 16px));
-  max-width: calc(100vw - 16px);
-  max-height: 45vh;
+  flex: 0 0 auto;
+  width: 100%;
+  background: rgba(22, 33, 62, 0.97);
+  border-top: 1px solid #e94560;
+  padding: 6px 10px 6px;
+  max-height: 42vh;
   overflow-y: auto;
   display: none;
 }
@@ -71,7 +64,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
 .info-panel .elev-title i { color: #e94560; font-style: normal; margin-right: 3px; }
 .info-panel .elev-lbl { fill: #e0e0e0; font-size: 9px; }
 @media (max-width: 600px) {
-  .info-panel { bottom: 8px; padding: 3px 6px 1px; }
+  .info-panel { padding: 4px 6px; max-height: 38vh; }
   .info-panel .elev-title { font-size: 10px; }
   .info-panel .elev-lbl { font-size: 8px; }
 }
@@ -210,11 +203,6 @@ function legAt(cum) {
   };
 }
 
-function liftRuler() {
-  const sc = document.querySelector(".leaflet-control-scale");
-  if (sc) sc.style.marginBottom = infoPanel.classList.contains("visible") ? (infoPanel.offsetHeight + 12) + "px" : "";
-}
-
 function renderCenterInfo(idx, anchorIdx) {
   let html = "";
   if (idx != null && idx >= 0) {
@@ -240,7 +228,6 @@ function renderCenterInfo(idx, anchorIdx) {
     }
   }
   infoLines.innerHTML = html;
-  liftRuler();
 }
 
 // ---- POI info (click a red dot to pin its details in the panel) ----
@@ -393,7 +380,6 @@ function drawElevProfile(centerIdx) {
     '<text x="' + pad + '" y="' + (H - 2) + '" class="elev-lbl">' + Math.round(minE) + " m</text>" +
     '<text x="' + (W - pad) + '" y="' + (H - 2) + '" class="elev-lbl" text-anchor="end">' + km2(span) + " km</text>" +
     '</svg>';
-  liftRuler();
 }
 
 // Left-side elevation button: click toggles the elevation profile of the current leg.
@@ -422,9 +408,8 @@ function addElevControl(map) {
         a.style.background = "#e94560";
         a.style.color = "#fff";
       }
-      map.getContainer().classList.toggle("elev-on", infoPanel.classList.contains("visible"));
-      liftRuler();
-    });
+      map.invalidateSize();
+        });
     L.DomEvent.on(a, "contextmenu", L.DomEvent.stop);
     return div;
   };
