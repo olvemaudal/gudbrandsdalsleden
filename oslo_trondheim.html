@@ -184,6 +184,7 @@ const infoPanel = document.getElementById("info-panel");
 const infoLines = document.getElementById("info-lines");
 let centerLL = null; // map center (crosshair) in lat/lng, set on every moveend
 let curZoom = 0;
+let refreshCenterOverlay = function () {}; // set by initMap to updateCenterDot
 
 function cell(label, value) {
   return '<span class="cell"><i>' + label + '</i>' + value + '</span>';
@@ -417,7 +418,8 @@ function addElevControl(map) {
         a.style.color = "#fff";
       }
       map.invalidateSize();
-        });
+      refreshCenterOverlay();
+    });
     L.DomEvent.on(a, "contextmenu", L.DomEvent.stop);
     return div;
   };
@@ -929,6 +931,7 @@ function initMap() {
 
   // Cyan dot on the path point closest to the map center; updated on pan/zoom.
   let centerDot = null, centerIdx = null;
+  refreshCenterOverlay = updateCenterDot;
   function updateCenterDot() {
     const center = map.getCenter();
     centerLL = { lat: center.lat, lng: center.lng };
@@ -936,11 +939,16 @@ function initMap() {
     centerIdx = findNearest(trackPoints, center);
     if (centerIdx < 0) return;
     const p = trackPoints[centerIdx];
+    // Cyan dot and crosshair are only visible while the info panel is on.
+    const show = infoPanel.classList.contains("visible");
+    crosshair.style.display = show ? "block" : "none";
     if (centerDot) centerDot.setLatLng([p[0], p[1]]);
-    else centerDot = L.marker([p[0], p[1]], { icon: makeDotIcon("#22d3ee") }).addTo(map);
+    else centerDot = L.marker([p[0], p[1]], { icon: makeDotIcon("#22d3ee") });
+    if (show && !map.hasLayer(centerDot)) centerDot.addTo(map);
+    if (!show && map.hasLayer(centerDot)) map.removeLayer(centerDot);
     renderCenterInfo(centerIdx, anchorIdx);
     elevCenterIdx = centerIdx;
-    if (infoPanel.classList.contains("visible")) drawElevProfile(centerIdx);
+    if (show) drawElevProfile(centerIdx);
   }
   map.on("moveend", updateCenterDot);
   map.on("click", function () { clearPosition(); });
