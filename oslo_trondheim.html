@@ -858,19 +858,8 @@ function initMap() {
     grayscale: defaultBm.grayscale
   }).addTo(map);
 
-  // Scale ruler in the bottom-left corner (metric, updates with zoom).
+  // Scale ruler in the bottom-left corner of the map (metric, updates with zoom).
   const scaleControl = L.control.scale({ position: "bottomleft", imperial: false, maxWidth: 160 }).addTo(map);
-  // Center the scale bar horizontally
-  setTimeout(function() {
-    const scaleEl = scaleControl.getContainer();
-    if (scaleEl) {
-      scaleEl.style.position = 'fixed';
-      scaleEl.style.left = '50%';
-      scaleEl.style.transform = 'translateX(-50%)';
-      scaleEl.style.bottom = '10px';
-      scaleEl.style.zIndex = '1000';
-    }
-  }, 100);
 
   // Zoom level readout in the bottom-right corner.
 
