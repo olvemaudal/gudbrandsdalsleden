@@ -318,7 +318,7 @@ function addPois(map) {
     m._layer = "red";
     m._group = groupOf(poi.type || "");
     m.bindTooltip(g.icon + " " + escapeHtml(poi.name), {
-      permanent: true, direction: "right", offset: [6, 0],
+      direction: "right", offset: [6, 0],
       className: "poi-label", opacity: 1
     });
     markers.push(m);
@@ -347,7 +347,7 @@ function addGreenPois(map) {
     m._layer = "green";
     m._group = groupOf(p[3] || "");
     m.bindTooltip(g.icon + " " + escapeHtml(p[2]), {
-      permanent: true, direction: "right", offset: [6, 0],
+      direction: "right", offset: [6, 0],
       className: "poi-label", opacity: 1
     });
     markers.push(m);
@@ -372,7 +372,7 @@ function addBluePois(map) {
     }).on("click", function () { showBluePoiInfo(p); });
     m._layer = "blue"; // always shown
     m.bindTooltip(escapeHtml(p[2]), {
-      permanent: true, direction: "right", offset: [6, 0],
+      direction: "right", offset: [6, 0],
       className: "poi-label", opacity: 1
     });
     markers.push(m);
@@ -520,7 +520,7 @@ function addLocateControl(map) {
 const POI_STATE_KEY = "poiStateV1";
 function defaultPoiGroups() {
   const o = {};
-  Object.keys(POI_GROUPS).forEach(function (k) { o[k] = true; });
+  Object.keys(POI_GROUPS).forEach(function (k) { o[k] = false; }); // default: only blue stops
   return o;
 }
 function loadPoiState() {
@@ -597,30 +597,6 @@ function addPoiMenuControl(map, poiState, onChange) {
   ctrl.addTo(map);
 }
 
-// Left-side tag button: toggles the labels next to the POI dots on/off.
-function addTagToggleControl(map, toggle) {
-  const ctrl = L.control({ position: "topleft" });
-  ctrl.onAdd = function () {
-    const div = L.DomUtil.create("div", "leaflet-bar locate-control");
-    const a = L.DomUtil.create("a", "", div);
-    a.href = "#";
-    a.title = "Show/hide POI labels";
-    a.setAttribute("role", "button");
-    a.innerHTML =
-      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
-      'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
-      '<path d="M20.59 13.41L11 3.83A2 2 0 0 0 9.59 3.24H4a1 1 0 0 0-1 1v5.59c0 .53.21 1.04.59 1.41l9.58 9.59a2 2 0 0 0 2.83 0l4.59-4.59a2 2 0 0 0 0-2.83z"/>' +
-      '<circle cx="7.5" cy="7.5" r="1.5" fill="currentColor"/></svg>';
-    L.DomEvent.on(a, "click", function (e) {
-      L.DomEvent.stop(e);
-      const on = toggle();
-      a.style.background = on ? "#e94560" : "";
-      a.style.color = on ? "#fff" : "";
-    });
-    return div;
-  };
-  ctrl.addTo(map);
-}
 
 // Left-side anchor button: places/moves the anchor at the current center-dot position.
 function addAnchorControl(map, onSet) {
@@ -983,7 +959,6 @@ function initMap() {
   const bluePois = addBluePois(map);
   const poiMarkers = bluePois.concat(redPois, greenPois);
   const poiState = loadPoiState();
-  let labelsOn = true;
   const applyDots = function () {
     poiMarkers.forEach(function (m) {
       let show;
@@ -993,21 +968,13 @@ function initMap() {
       if (show) { if (!map.hasLayer(m)) m.addTo(map); }
       else if (map.hasLayer(m)) map.removeLayer(m);
     });
-    // Permanent tooltips auto-open when markers are added; keep them off unless labels are on.
-    if (!labelsOn) poiMarkers.forEach(function (m) { m.closeTooltip(); });
-  };
-  const applyLabels = function () {
-    poiMarkers.forEach(function (m) {
-      if (labelsOn && map.hasLayer(m)) m.openTooltip(); else m.closeTooltip();
-    });
   };
   addLocateControl(map);
   addOfflineControl(map);
   addBasemapControl(map);
   // The map has no view until fitBounds below; enforce the initial OFF state once loaded.
-  map.whenReady(function () { applyDots(); applyLabels(); });
-  addPoiMenuControl(map, poiState, function () { applyDots(); applyLabels(); });
-  addTagToggleControl(map, function () { labelsOn = !labelsOn; if (labelsOn) applyDots(); applyLabels(); return labelsOn; });
+  map.whenReady(function () { applyDots(); });
+  addPoiMenuControl(map, poiState, function () { applyDots(); });
   addElevControl(map);
   addResetControl(map, function () {
     removeAnchor();
