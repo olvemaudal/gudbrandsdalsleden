@@ -17,6 +17,28 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
    different basemaps can have different color treatments. */
 
 /* POI name labels (shown at zoom >= 15) */
+.poi-menu-wrap { position: relative; }
+.poi-menu {
+  position: absolute;
+  top: 0;
+  left: 32px;
+  z-index: 1001;
+  width: 220px;
+  max-height: 60vh;
+  overflow-y: auto;
+  background: rgba(22, 33, 62, 0.97);
+  border: 1px solid #e94560;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 12px;
+  color: #e0e0e0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+.poi-menu h4 { margin: 6px 0 2px; font-size: 12px; }
+.poi-menu h4 label, .poi-menu-row { display: flex; align-items: center; gap: 5px; cursor: pointer; white-space: nowrap; }
+.poi-menu-row { padding: 1px 0 1px 12px; }
+.poi-menu .cnt { opacity: 0.6; margin-left: auto; }
+.poi-menu-note { opacity: 0.8; font-size: 11px; margin-bottom: 2px; }
 .leaflet-tooltip.poi-label {
   background: rgba(22, 33, 62, 0.85);
   border: none;
@@ -260,24 +282,48 @@ function showPoiInfo(poi) {
   infoLines.innerHTML = html;
 }
 
+// ---- POI categories: pilgrim-oriented grouping of raw types ----
+const POI_GROUPS = {
+  eat:    { icon: "\u{1F37D}", name: "Eat & drink" },
+  food:   { icon: "\u{1F6D2}", name: "Food & supplies" },
+  sleep:  { icon: "\u{1F6CF}", name: "Sleep" },
+  rest:   { icon: "\u{1F525}", name: "Rest & shelter" },
+  water:  { icon: "\u{1F4A7}", name: "Water & toilets" },
+  ride:   { icon: "\u{1F697}", name: "Fuel & transport" },
+  sights: { icon: "\u{26EA}", name: "Sights & help" },
+  other:  { icon: "\u{1F6E0}", name: "Other" }
+};
+const TYPE_TO_GROUP = {
+  "Spisested":"eat","Restaurant":"eat","Café":"eat","Fast food":"eat","Pub":"eat","Bar":"eat","Bakery":"eat","Butcher":"eat","Delicatessen":"eat","Ice cream":"eat","Pastry shop":"eat",
+  "Matbutikk":"food","Supermarket":"food","supermarket":"food","Convenience store":"food","convenience":"food","Kiosk":"food","kiosk":"food","General store":"food","general":"food","Variety store":"food","variety_store":"food","greengrocer":"food","Farm shop":"food",
+  "Overnatting":"sleep","Hotel":"sleep","Hostel":"sleep","Motel":"sleep","Guest house / B&B":"sleep","Camp site":"sleep","Cabin for rent":"sleep","Holiday apartment":"sleep","Mountain hut":"sleep","Wilderness hut":"sleep",
+  "Rasteplass":"rest","Picnic table":"rest","Picnic site":"rest","Picnic shelter":"rest","Gapahuk":"rest","Shelter":"rest","Lean-to shelter (gapahuk)":"rest","Basic hut":"rest","Barbecue / fire place":"rest","Fire pit":"rest","Gazebo / pavilion":"rest","Bathing place":"rest",
+  "Drinking water":"water","Water tap":"water","Water point":"water","Toilets":"water","Shower":"water",
+  "Fuel station":"ride","Fuel station (unmanned)":"ride","fuel":"ride","Train station":"ride","Metro station":"ride","Bus station":"ride","Ferry terminal":"ride","Taxi":"ride","Transport":"ride","Båt":"ride",
+  "Kirke":"sights","Church":"sights","Place of worship (sikh)":"sights","Place of worship (buddhist)":"sights","Place of worship (jewish)":"sights",
+  "Kulturminne":"sights","Museum":"sights","Attraction":"sights","Viewpoint":"sights","Naturområde":"sights","Sted":"sights","Nøkkelsted":"sights","Pilegrimssenter":"sights","Turistinformasjon":"sights","Aktivitet":"sights","Skulptur eller kunst":"sights",
+  "Pharmacy":"sights","pharmacy":"sights","Chemist / drugstore":"sights","Doctor":"sights","Dentist":"sights","Clinic":"sights","Hospital":"sights","Police":"sights"
+};
+function groupOf(type) { return TYPE_TO_GROUP[type] || "other"; }
+
 function addPois(map) {
-  const group = L.layerGroup();
   const markers = [];
   _pois.forEach(function (poi) {
     // bubblingMouseEvents:false keeps the dot click from also triggering the map click.
+    const g = POI_GROUPS[groupOf(poi.type || "")];
     const m = L.circleMarker([poi.lat, poi.lon], {
       radius: 4, color: "#fff", weight: 1, fillColor: "#e11d48", fillOpacity: 0.95,
       bubblingMouseEvents: false
-    }).on("click", function () { clearPosition(); showPoiInfo(poi); }).addTo(group);
-    // Name label, shown only in state 2 (dots + labels).
-    m.bindTooltip(escapeHtml(poi.name), {
+    }).on("click", function () { clearPosition(); showPoiInfo(poi); });
+    m._layer = "red";
+    m._group = groupOf(poi.type || "");
+    m.bindTooltip(g.icon + " " + escapeHtml(poi.name), {
       permanent: true, direction: "right", offset: [6, 0],
       className: "poi-label", opacity: 1
     });
     markers.push(m);
   });
-  // Dots and labels are toggled externally (dots button / tag button); off by default.
-  return { group: group, markers: markers };
+  return markers;
 }
 
 // ---- Extended POI list (from gudbrandsdalsleden_poi.csv): unofficial green dots
@@ -291,21 +337,22 @@ function showGreenPoiInfo(p) {
 }
 
 function addGreenPois(map) {
-  const group = L.layerGroup();
   const markers = [];
   _greenPois.forEach(function (p) {
+    const g = POI_GROUPS[groupOf(p[3] || "")];
     const m = L.circleMarker([p[0], p[1]], {
       radius: 4, color: "#fff", weight: 1, fillColor: "#16a34a", fillOpacity: 0.95,
       bubblingMouseEvents: false
-    }).on("click", function () { showGreenPoiInfo(p); }).addTo(group);
-    m.bindTooltip(escapeHtml(p[2]), {
+    }).on("click", function () { showGreenPoiInfo(p); });
+    m._layer = "green";
+    m._group = groupOf(p[3] || "");
+    m.bindTooltip(g.icon + " " + escapeHtml(p[2]), {
       permanent: true, direction: "right", offset: [6, 0],
       className: "poi-label", opacity: 1
     });
     markers.push(m);
   });
-  // Dots and labels are toggled externally (dots button / tag button); off by default.
-  return { group: group, markers: markers };
+  return markers;
 }
 
 // ---- Proposed trip (mytrip.csv): blue dots, part of the dots toggle ----
@@ -317,20 +364,20 @@ function showBluePoiInfo(p) {
 }
 
 function addBluePois(map) {
-  const group = L.layerGroup();
   const markers = [];
   _bluePois.forEach(function (p) {
     const m = L.circleMarker([p[0], p[1]], {
       radius: 5, color: "#fff", weight: 1, fillColor: "#3b82f6", fillOpacity: 0.95,
       bubblingMouseEvents: false
-    }).on("click", function () { showBluePoiInfo(p); }).addTo(group);
+    }).on("click", function () { showBluePoiInfo(p); });
+    m._layer = "blue"; // always shown
     m.bindTooltip(escapeHtml(p[2]), {
       permanent: true, direction: "right", offset: [6, 0],
       className: "poi-label", opacity: 1
     });
     markers.push(m);
   });
-  return { group: group, markers: markers };
+  return markers;
 }
 
 // ---- Reset button: fit whole trail, default basemap, clear anchor/GPS marker ----
@@ -468,13 +515,33 @@ function addLocateControl(map) {
 }
 
 // Left-side button with three dots (red/green/blue): toggles all POI dots on/off.
-function addDotsToggleControl(map, toggle) {
+// POI category menu: click the dots button to open a popup with per-layer,
+// per-group checkboxes. Blue stops are always shown. State persists in localStorage.
+const POI_STATE_KEY = "poiStateV1";
+function defaultPoiGroups() {
+  const o = {};
+  Object.keys(POI_GROUPS).forEach(function (k) { o[k] = true; });
+  return o;
+}
+function loadPoiState() {
+  try {
+    const st = JSON.parse(localStorage.getItem(POI_STATE_KEY));
+    if (st && st.redGroups && st.greenGroups) return st;
+  } catch (e) { /* ignore */ }
+  return { redGroups: defaultPoiGroups(), greenGroups: defaultPoiGroups() };
+}
+function savePoiState(st) {
+  try { localStorage.setItem(POI_STATE_KEY, JSON.stringify(st)); } catch (e) { /* ignore */ }
+}
+
+function addPoiMenuControl(map, poiState, onChange) {
   const ctrl = L.control({ position: "topleft" });
   ctrl.onAdd = function () {
-    const div = L.DomUtil.create("div", "leaflet-bar locate-control");
+    const wrap = L.DomUtil.create("div", "poi-menu-wrap");
+    const div = L.DomUtil.create("div", "leaflet-bar locate-control", wrap);
     const a = L.DomUtil.create("a", "", div);
     a.href = "#";
-    a.title = "Cycle POI dots: blue, +red, +green, off (labels off)";
+    a.title = "POI categories";
     a.setAttribute("role", "button");
     a.style.display = "block";
     a.style.width = "26px";
@@ -483,13 +550,49 @@ function addDotsToggleControl(map, toggle) {
       '<div style="background:#e11d48;width:6px;height:6px;border-radius:50%"></div>' +
       '<div style="background:#16a34a;width:6px;height:6px;border-radius:50%"></div>' +
       '<div style="background:#3b82f6;width:6px;height:6px;border-radius:50%"></div></div>';
+    const menu = L.DomUtil.create("div", "poi-menu", wrap);
+    menu.style.display = "none";
+
+    const counts = { red: {}, green: {} };
+    _pois.forEach(function (poi) { const g = groupOf(poi.type || ""); counts.red[g] = (counts.red[g] || 0) + 1; });
+    _greenPois.forEach(function (poi) { const g = groupOf(poi[3] || ""); counts.green[g] = (counts.green[g] || 0) + 1; });
+
+    let html = '<div class="poi-menu-note">\u{1F4CD} My stops (' + _bluePois.length + ') — always shown</div>';
+    [["red", "#e11d48", "Official pilegrimsleden.no"], ["green", "#16a34a", "Other (OSM)"]].forEach(function (sec) {
+      const layer = sec[0];
+      html += '<h4><label><input type="checkbox" data-layer="' + layer + '" data-master="1"' +
+        ' checked> <span style="color:' + sec[1] + '">\u25CF</span> ' + sec[2] + '</label></h4>';
+      Object.keys(POI_GROUPS).forEach(function (g) {
+        html += '<label class="poi-menu-row"><input type="checkbox" data-layer="' + layer + '" data-group="' + g + '"' +
+          (poiState[layer + "Groups"][g] ? " checked" : "") + '> ' + POI_GROUPS[g].icon + " " + POI_GROUPS[g].name +
+          ' <span class="cnt">' + (counts[layer][g] || 0) + '</span></label>';
+      });
+    });
+    menu.innerHTML = html;
+
+    L.DomEvent.on(menu, "change", function (e) {
+      const t = e.target;
+      if (!t.dataset || !t.dataset.layer) return;
+      if (t.dataset.master) {
+        menu.querySelectorAll('input[data-layer="' + t.dataset.layer + '"][data-group]').forEach(function (c) { c.checked = t.checked; });
+        Object.keys(POI_GROUPS).forEach(function (g) { poiState[t.dataset.layer + "Groups"][g] = t.checked; });
+      } else {
+        poiState[t.dataset.layer + "Groups"][t.dataset.group] = t.checked;
+        const boxes = menu.querySelectorAll('input[data-layer="' + t.dataset.layer + '"][data-group]');
+        menu.querySelector('input[data-layer="' + t.dataset.layer + '"][data-master]').checked =
+          Array.prototype.every.call(boxes, function (c) { return c.checked; });
+      }
+      savePoiState(poiState);
+      onChange();
+    });
     L.DomEvent.on(a, "click", function (e) {
       L.DomEvent.stop(e);
-      const on = toggle();
-      a.style.background = on ? "#e94560" : "";
-      a.style.color = on ? "#fff" : "";
+      menu.style.display = menu.style.display === "none" ? "block" : "none";
+      a.style.background = menu.style.display === "block" ? "#e94560" : "";
+      a.style.color = menu.style.display === "block" ? "#fff" : "";
     });
-    return div;
+    L.DomEvent.disableClickPropagation(menu);
+    return wrap;
   };
   ctrl.addTo(map);
 }
@@ -878,23 +981,24 @@ function initMap() {
   const redPois = addPois(map);
   const greenPois = addGreenPois(map);
   const bluePois = addBluePois(map);
-  const poiMarkers = redPois.markers.concat(greenPois.markers, bluePois.markers);
-  // Dots button cycles: 0 = none, 1 = blue, 2 = +red, 3 = +green.
-  // At load: blue dots on with labels; every dots-button press turns labels off.
-  let dotState = 1, labelsOn = true;
-  const cycleGroups = [bluePois.group, redPois.group, greenPois.group];
+  const poiMarkers = bluePois.concat(redPois, greenPois);
+  const poiState = loadPoiState();
+  let labelsOn = true;
   const applyDots = function () {
-    cycleGroups.forEach(function (g, i) {
-      const show = dotState > i;
-      if (show) { if (!map.hasLayer(g)) g.addTo(map); }
-      else if (map.hasLayer(g)) map.removeLayer(g);
+    poiMarkers.forEach(function (m) {
+      let show;
+      if (m._layer === "blue") show = true; // plan stops always shown
+      else if (m._layer === "red") show = !!poiState.redGroups[m._group];
+      else show = !!poiState.greenGroups[m._group];
+      if (show) { if (!map.hasLayer(m)) m.addTo(map); }
+      else if (map.hasLayer(m)) map.removeLayer(m);
     });
     // Permanent tooltips auto-open when markers are added; keep them off unless labels are on.
     if (!labelsOn) poiMarkers.forEach(function (m) { m.closeTooltip(); });
   };
   const applyLabels = function () {
     poiMarkers.forEach(function (m) {
-      if (labelsOn) m.openTooltip(); else m.closeTooltip();
+      if (labelsOn && map.hasLayer(m)) m.openTooltip(); else m.closeTooltip();
     });
   };
   addLocateControl(map);
@@ -902,12 +1006,7 @@ function initMap() {
   addBasemapControl(map);
   // The map has no view until fitBounds below; enforce the initial OFF state once loaded.
   map.whenReady(function () { applyDots(); applyLabels(); });
-  addDotsToggleControl(map, function () {
-    dotState = (dotState + 1) % 4;
-    labelsOn = false;
-    applyDots(); applyLabels();
-    return dotState;
-  });
+  addPoiMenuControl(map, poiState, function () { applyDots(); applyLabels(); });
   addTagToggleControl(map, function () { labelsOn = !labelsOn; if (labelsOn) applyDots(); applyLabels(); return labelsOn; });
   addElevControl(map);
   addResetControl(map, function () {
