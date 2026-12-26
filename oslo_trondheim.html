@@ -441,6 +441,31 @@ function drawElevProfile(centerIdx) {
     '</svg>';
 }
 
+// Tag button: toggle all POI labels on (permanent) / off (hover only).
+function addTagToggleControl(map, toggle) {
+  const ctrl = L.control({ position: "topleft" });
+  ctrl.onAdd = function () {
+    const div = L.DomUtil.create("div", "leaflet-bar locate-control");
+    const a = L.DomUtil.create("a", "", div);
+    a.href = "#";
+    a.title = "Show/hide all POI labels";
+    a.setAttribute("role", "button");
+    a.innerHTML =
+      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+      'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+      '<path d="M20.59 13.41 11 3H4v7l9.59 9.59a2 2 0 0 0 2.82 0l4.18-4.18a2 2 0 0 0 0-2.82z"/>' +
+      '<circle cx="7.5" cy="7.5" r="0.5" fill="currentColor"/></svg>';
+    L.DomEvent.on(a, "click", function (e) {
+      L.DomEvent.stop(e);
+      const on = toggle();
+      a.style.background = on ? "#e94560" : "";
+      a.style.color = on ? "#fff" : "";
+    });
+    return div;
+  };
+  ctrl.addTo(map);
+}
+
 // Left-side elevation button: click toggles the elevation profile of the current leg.
 function addElevControl(map) {
   const ctrl = L.control({ position: "topleft" });
@@ -962,6 +987,13 @@ function initMap() {
   const bluePois = addBluePois(map);
   const poiMarkers = bluePois.concat(redPois, greenPois);
   const poiState = loadPoiState();
+  let labelsOn = false;
+  const applyLabels = function () {
+    poiMarkers.forEach(function (m) {
+      if (!map.hasLayer(m)) return;
+      if (labelsOn) m.openTooltip(); else m.closeTooltip();
+    });
+  };
   const applyDots = function () {
     poiMarkers.forEach(function (m) {
       let show;
@@ -976,8 +1008,9 @@ function initMap() {
   addOfflineControl(map);
   addBasemapControl(map);
   // The map has no view until fitBounds below; enforce the initial OFF state once loaded.
-  map.whenReady(function () { applyDots(); });
-  addPoiMenuControl(map, poiState, function () { applyDots(); });
+  map.whenReady(function () { applyDots(); applyLabels(); });
+  addPoiMenuControl(map, poiState, function () { applyDots(); applyLabels(); });
+  addTagToggleControl(map, function () { labelsOn = !labelsOn; applyLabels(); return labelsOn; });
   addElevControl(map);
   addResetControl(map, function () {
     removeAnchor();
