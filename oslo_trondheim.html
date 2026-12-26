@@ -65,15 +65,17 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
 
 .info-panel {
   flex: 0 0 auto;
-  width: 100%;
+  width: min(640px, 100%);
+  margin: 0 auto;
   background: rgba(22, 33, 62, 0.97);
   border-top: 1px solid #e94560;
   padding: 6px 10px 6px;
   max-height: 42vh;
   overflow-y: auto;
-  display: none;
 }
-.info-panel.visible { display: block; }
+.elev-chart { display: none; }
+.info-panel.chart-on .elev-chart { display: block; }
+.info-panel .elev-chart svg { max-height: 150px; }
 .info-lines { font-size: 12px; line-height: 1.5; color: #e0e0e0; }
 .info-lines .info-line { display: flex; flex-wrap: wrap; gap: 10px; white-space: nowrap; }
 .info-lines .cell i { color: #e94560; font-style: normal; margin-right: 3px; }
@@ -244,6 +246,7 @@ function renderCenterInfo(idx, anchorIdx) {
     html += '<div class="info-line">' +
       cell("Lat", lat.toFixed(6)) +
       cell("Lon", lon.toFixed(6)) +
+      cell("Elev", Math.round(trackPoints[idx][2] || 0) + " m") +
       cell("Zoom", "z" + curZoom) + '</div>';
     html += '<div class="info-line">' +
       cell("Oslo", formatKm(cum)) +
@@ -453,13 +456,13 @@ function addElevControl(map) {
       '<polyline points="2 18 8 8 12 13 16 5 22 18"/></svg>';
     L.DomEvent.on(a, "click", function (e) {
       L.DomEvent.stop(e);
-      if (infoPanel.classList.contains("visible")) {
-        infoPanel.classList.remove("visible");
+      if (infoPanel.classList.contains("chart-on")) {
+        infoPanel.classList.remove("chart-on");
         elevChart.innerHTML = "";
         a.style.background = "";
         a.style.color = "";
       } else {
-        infoPanel.classList.add("visible");
+        infoPanel.classList.add("chart-on");
         drawElevProfile(elevCenterIdx);
         a.style.background = "#e94560";
         a.style.color = "#fff";
@@ -1005,16 +1008,13 @@ function initMap() {
     centerIdx = findNearest(trackPoints, center);
     if (centerIdx < 0) return;
     const p = trackPoints[centerIdx];
-    // Cyan dot and crosshair are only visible while the info panel is on.
-    const show = infoPanel.classList.contains("visible");
-    crosshair.style.display = show ? "block" : "none";
+    crosshair.style.display = "block";
     if (centerDot) centerDot.setLatLng([p[0], p[1]]);
     else centerDot = L.marker([p[0], p[1]], { icon: makeDotIcon("#22d3ee") });
-    if (show && !map.hasLayer(centerDot)) centerDot.addTo(map);
-    if (!show && map.hasLayer(centerDot)) map.removeLayer(centerDot);
+    if (!map.hasLayer(centerDot)) centerDot.addTo(map);
     renderCenterInfo(centerIdx, anchorIdx);
     elevCenterIdx = centerIdx;
-    if (show) drawElevProfile(centerIdx);
+    if (infoPanel.classList.contains("chart-on")) drawElevProfile(centerIdx);
   }
   map.on("moveend", updateCenterDot);
   map.on("click", function () { clearPosition(); });
