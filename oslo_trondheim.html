@@ -985,7 +985,7 @@ function initMap() {
   const redPois = addPois(map);
   const greenPois = addGreenPois(map);
   const bluePois = addBluePois(map);
-  const poiMarkers = bluePois.concat(redPois, greenPois);
+  const poiMarkers = redPois.concat(greenPois, bluePois); // blue last = rendered on top
   const poiState = loadPoiState();
   let labelsOn = false;
   const applyLabels = function () {
